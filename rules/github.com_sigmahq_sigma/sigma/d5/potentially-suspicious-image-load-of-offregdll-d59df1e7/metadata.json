@@ -1,0 +1,24 @@
+{
+  "uuid": "d59df1e7-d3eb-4d47-a1bc-fea32b09e364",
+  "title": "Potentially Suspicious Image Load of Offreg.dll",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects potentially suspicious loading of the Offline Registry Library (offreg.dll).\nOffreg.dll enables direct read/write access to offline registry hives without invoking the Windows Registry API,\nbypassing its associated audit logging and telemetry. Attackers may abuse this to stealthily modify registry hives\nwhile evading detection mechanisms that rely on standard registry event logs.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.defense-impairment",
+    "attack.persistence",
+    "attack.t1112"
+  ],
+  "attack_techniques": [
+    "T1112"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771366"
+}

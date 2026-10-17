@@ -1,0 +1,29 @@
+{
+  "uuid": "46fd1e01-64f7-48a3-9819-ff084a77778d",
+  "title": "Cisco FMC package_info.pl Root Execution Via license.tmp - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the exact sudo indicator published by Cisco for CVE-2026-20316 exploitation, the low-privilege www account invoking package_info.pl as root against license.tmp on a Secure Firewall Management Center appliance. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte l'indicateur sudo exact publie par Cisco pour l'exploitation de CVE-2026-20316 : le compte bas-privilege www qui invoque package_info.pl en tant que root avec /var/tmp/license.tmp sur une appliance Secure Firewall Management Center. Cisco presente cette combinaison directement comme un indicateur de compromission dans son avis officiel : sa presence dans /var/log/messages ne correspond a aucun usage legitime documente. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.privilege-escalation",
+    "attack.t1078",
+    "attack.t1548",
+    "cve.2026-20316"
+  ],
+  "attack_techniques": [
+    "T1078",
+    "T1548"
+  ],
+  "cve": [
+    "CVE-2026-20316"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771434"
+}

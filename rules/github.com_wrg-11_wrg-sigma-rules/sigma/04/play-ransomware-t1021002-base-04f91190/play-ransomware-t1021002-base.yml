@@ -1,0 +1,27 @@
+title: Play Ransomware — T1021.002 (base)
+id: ae84d470-e68f-5cf2-85f2-475f8d18a8ba
+name: wrg_ae84d470e68f5cf2
+status: test
+description: Breach intel signature for actor play, MITRE technique T1021.002. Derived from observed incident reporting; see references.
+author: WinstonRedGuard -- sigma plugin observed rules
+date: '2026-06-04'
+logsource:
+  product: windows
+  service: security
+detection:
+  selection_admin_share:
+    EventID: 5140
+    ShareName|contains:
+    - ADMIN$
+    - C$
+    - IPC$
+  filter_local_machine_account:
+    AccountName|endswith: $
+  condition: selection_admin_share and not filter_local_machine_account
+level: medium
+tags:
+- attack.t1021.002
+- wrg.observed
+- wrg.observed.actor.play
+- wrg.severity.medium
+- wrg.correlation

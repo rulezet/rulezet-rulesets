@@ -1,0 +1,25 @@
+title: ShinyHunters -- T1213 (base)
+name: shinyhunters_t1213_repo_access_base
+id: 6c2104c1-a153-53f9-adf7-649e0c180d3a
+status: test
+description: Base event match for the ShinyHunters T1213 repository-access burst correlation
+  below -- a single repo/API request, on its own, is not the alert.
+author: WinstonRedGuard -- sigma plugin observed rules (derived from breach corpus)
+date: '2026-05-12'
+logsource:
+  category: webserver
+  product: windows
+detection:
+  selection_repo_access:
+    cs-uri-stem|contains:
+    - /_api/
+    - /sites/
+    - /wiki/
+    - /confluence/
+    sc-status:
+    - 200
+    - 206
+  condition: selection_repo_access
+level: informational
+tags:
+- attack.t1213

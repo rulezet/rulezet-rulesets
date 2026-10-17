@@ -1,0 +1,25 @@
+title: RemControl Android Banking Trojan C2 Communication
+id: 5a71829e-4b21-487a-9a14-871920fcb182
+status: experimental
+description: Detects network traffic or DNS resolutions connecting to RemControl C2 proxy infrastructure (bnbnhura.top, definatelynoone.com).
+references:
+    - https://www.group-ib.com/blog/remcontrol-android-banking-trojan/
+author: Dragon-ThreatResearchHQ
+date: 2026-09-24
+tags:
+    - attack.command_and_control
+    - attack.t1437
+logsource:
+    category: dns
+    product: zeek
+detection:
+    selection:
+        query|endswith:
+            - 'bnbnhura.top'
+            - 'definatelynoone.com'
+            - 'tvtap-hd.app'
+            - 'tvtap-liveapp.com'
+    condition: selection
+falsepositives:
+    - None
+level: high

@@ -1,0 +1,22 @@
+title: DragonForce -- T1003 (base)
+name: dragonforce_t1003_lsass_access_base
+id: f32606e6-ae37-5445-a0e3-f1f632b7a2c4
+status: test
+description: Base event match for the DragonForce T1003 LSASS-access burst correlation
+  below -- a single LSASS memory read, on its own, is not the alert.
+author: WinstonRedGuard -- sigma plugin observed rules (derived from breach corpus)
+date: '2026-06-05'
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_lsass:
+    TargetImage|endswith: \lsass.exe
+    GrantedAccess:
+    - '0x1010'
+    - '0x1410'
+    - '0x1438'
+  condition: selection_lsass
+level: informational
+tags:
+- attack.t1003

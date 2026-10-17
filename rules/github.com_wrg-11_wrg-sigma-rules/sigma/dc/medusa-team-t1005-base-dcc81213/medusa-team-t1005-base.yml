@@ -1,0 +1,30 @@
+title: Medusa Team -- T1005 (base)
+name: medusa_t1005_archive_staging_base
+id: eec23eae-8ab5-51ca-ab6d-d2719e710732
+status: test
+description: Base event match for the Medusa Team T1005 archive-staging burst correlation
+  below -- a single archive-utility invocation, on its own, is not the alert.
+author: WinstonRedGuard -- sigma plugin observed rules (derived from breach corpus)
+date: '2023-11-28'
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_archive_staging:
+    Image|endswith:
+    - \7z.exe
+    - \rar.exe
+    - \winrar.exe
+    - \powershell.exe
+    CommandLine|contains:
+    - \Users\
+    - \Documents\
+    - \Desktop\
+    - .pst
+    - .docx
+    - .xlsx
+    - .pdf
+  condition: selection_archive_staging
+level: informational
+tags:
+- attack.t1005

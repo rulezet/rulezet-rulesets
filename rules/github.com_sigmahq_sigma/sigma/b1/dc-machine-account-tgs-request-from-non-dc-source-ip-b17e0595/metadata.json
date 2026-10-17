@@ -1,0 +1,27 @@
+{
+  "uuid": "b17e0595-5680-42a1-891c-45261c79a8b8",
+  "title": "DC Machine Account TGS Request from Non-DC Source IP",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Kerberos service ticket request (Event 4769) targeting a Domain Controller\nmachine account's service (e.g. DRSUAPI) originating from an IP address that is not a\nknown Domain Controller. Service tickets for DC machine accounts should only be requested\nby other DCs during legitimate replication operations.\n\nAn attacker with a valid TGT (obtained via PKINIT, overpass-the-hash, or stolen TGT)\ntargeting a DC machine account's service from a workstation IP indicates preparation for\nDCSync or impersonation of a DC. Unlike Silver Ticket attacks (which forge the TGS and\nbypass this event), this rule catches attacks that go through the KDC legitimately.\n\nThis rule requires %dc_machine_accounts% and %dc_ip_addresses% to be populated with\nall known DC machine account names and DC IP addresses respectively.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.credential-access",
+    "attack.lateral-movement",
+    "attack.t1550.003",
+    "attack.t1558.003",
+    "cve.2026-54121"
+  ],
+  "attack_techniques": [
+    "T1550.003",
+    "T1558.003"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771377"
+}

@@ -1,0 +1,28 @@
+{
+  "uuid": "7626feae-66af-41d5-9fd4-b35862185194",
+  "title": "Age of Empires II DE Suspicious Child Process - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects Age of Empires II Definitive Edition spawning a shell, script host, or download-capable utility, indicating high-confidence post-exploitation behavior potentially associated with CVE-2026-50663. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte Age of Empires II Definitive Edition lançant un interpréteur, un moteur de script ou un utilitaire de téléchargement, comportement post-exploitation haute confiance potentiellement associé à CVE-2026-50663. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059",
+    "attack.t1204.002",
+    "cve.2026-50663"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1204.002"
+  ],
+  "cve": [
+    "CVE-2026-50663"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771477"
+}

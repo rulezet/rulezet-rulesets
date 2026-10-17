@@ -1,0 +1,23 @@
+{
+  "uuid": "20e49f42-90ee-418b-87d0-91e8523986a7",
+  "title": "Approval Fatigue - Excessive Require-Approval Verdicts in Session",
+  "format": "sigma",
+  "author": "AgentShield",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects sessions with an unusually high number of medium-severity alerts,\nwhich may indicate an attacker deliberately generating many require_approval\nverdicts to exhaust human attention. This is a key vector in the\n\"Human-in-the-Loop Traps\" category identified by Franklin et al. (2026),\nwhere approval fatigue leads humans to rubber-stamp dangerous actions.\n",
+  "source": "https://github.com/agentshield-ai/sigma-ai",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.defense-impairment",
+    "attack.t1204"
+  ],
+  "attack_techniques": [
+    "T1204"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771343"
+}

@@ -1,0 +1,25 @@
+{
+  "uuid": "30892fbb-dd13-41ed-a714-a94016dc1959",
+  "title": "MediaWiki Special:Import Serialized PHP Object Injection - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a POST to MediaWiki Special:Import or the import API carrying a log item with a PHP serialized object marker in the params field, consistent with CVE-2026-58025 deserialization exploitation. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nLa règle signale un comportement potentiellement suspect. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1190"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2026-58025"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771402"
+}

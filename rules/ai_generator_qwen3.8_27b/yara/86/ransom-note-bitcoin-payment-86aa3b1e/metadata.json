@@ -1,0 +1,21 @@
+{
+  "uuid": "86aa3b1e-8e89-4539-a4a7-b025e9a7ebca",
+  "title": "Ransom_Note_Bitcoin_Payment",
+  "format": "yara",
+  "author": "Rulezet Creator 🛡️​",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "This rule detects text files that contain the specific phrase 'your files have been encrypted' (case-insensitive) combined with either a valid Bitcoin address pattern (legacy or Bech32) or general payment-related keywords. This combination strongly indicates a ransom note demanding cryptocurrency payment.",
+  "source": "AI Generator (qwen3.8:27b)",
+  "tags": [
+    "ai",
+    "ai-computer-assisted:review-level=\"ai-reviewed\"",
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-10-15",
+  "last_modified": "2026-10-15",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771339"
+}

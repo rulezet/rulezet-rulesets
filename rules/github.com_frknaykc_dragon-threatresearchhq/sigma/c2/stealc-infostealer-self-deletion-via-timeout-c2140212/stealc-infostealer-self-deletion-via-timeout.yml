@@ -1,0 +1,31 @@
+title: Stealc Infostealer Self Deletion via Timeout
+id: e4b29c18-7d43-4c91-9128-48b9f10a8c42
+status: experimental
+description: Detects Stealc infostealer self-deletion commands spawned via cmd.exe utilizing the timeout command to delete its payload from temporary directories.
+references:
+    - https://malpedia.caad.fkie.fraunhofer.de/details/win.stealc
+author: Dragon Threat Intelligence
+date: 2026/03/24
+tags:
+    - attack.defense_evasion
+    - attack.t1070.004
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_cmd:
+        Image|endswith: '\cmd.exe'
+        CommandLine|contains|all:
+            - 'timeout'
+            - '/t'
+            - 'del'
+            - '/f'
+            - '/q'
+    selection_parent:
+        ParentImage|contains:
+            - '\AppData\Local\Temp\'
+            - '\AppData\Roaming\'
+    condition: selection_cmd and selection_parent
+falsepositives:
+    - Rare third-party custom uninstallation scripts
+level: high

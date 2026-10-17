@@ -1,0 +1,29 @@
+{
+  "uuid": "e893a12b-14b9-4129-b2d0-021958ab5230",
+  "title": "Potential Windows IKEEXT Crash Following IKE Traffic - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Alerts when Windows records an Application Error event for ikeext.dll or an unexpected termination of the IKEEXT service. This may indicate an attempted exploitation of CVE-2026-33824, but the crash or service stop alone does not prove compromise and can result from VPN drivers, maintenance, corrupted files, or resource exhaustion. SOC L1 should verify preceding IKE traffic on UDP ports 500 or 4500, host patch status, exception and module details, service restart history, and suspicious process or network activity near the event time.\nDéclenche une alerte lorsque Windows enregistre un événement Application Error pour ikeext.dll ou un arrêt inattendu du service IKEEXT. Cela peut indiquer une tentative d’exploitation de la CVE-2026-33824, mais le crash ou l’arrêt du service seul ne prouve pas une compromission et peut résulter de pilotes VPN, d’une maintenance, de fichiers corrompus ou d’un épuisement des ressources. Le SOC L1 doit vérifier le trafic IKE antérieur sur les ports UDP 500 ou 4500, l’état des correctifs de l’hôte, les détails de l’exception et du module, l’historique des redémarrages du service ainsi que les activités processus ou réseau suspectes proches de l’heure de l’événement.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.impact",
+    "attack.t1499.004",
+    "cve.2026-33824"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1499.004"
+  ],
+  "cve": [
+    "CVE-2026-33824"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771480"
+}

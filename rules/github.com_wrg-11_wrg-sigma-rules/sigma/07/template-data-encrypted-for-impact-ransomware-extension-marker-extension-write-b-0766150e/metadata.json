@@ -1,0 +1,22 @@
+{
+  "uuid": "0766150e-9590-4ceb-8ff9-1c26c9bf294a",
+  "title": "Template -- Data Encrypted for Impact (ransomware extension marker) -- extension write (base)",
+  "format": "sigma",
+  "author": "WinstonRedGuard -- sigma plugin canonical templates",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Base event match for the T1486 ransomware-extension burst correlation below -- a single known-ransomware-extension write, on its own, is not the alert.",
+  "source": "https://github.com/WRG-11/wrg-sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.t1486"
+  ],
+  "attack_techniques": [
+    "T1486"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771504"
+}

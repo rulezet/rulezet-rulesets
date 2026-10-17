@@ -1,0 +1,28 @@
+{
+  "uuid": "66b921f9-01a7-41d3-aa1f-597a6c633f7b",
+  "title": "Forminator Unauthenticated PHP Upload Attempt - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a suspicious Forminator upload request carrying an executable filename or PHP content indicator, consistent with CVE-2026-15748 exploitation. Confirm with file creation and subsequent access telemetry. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte une requête d’upload Forminator suspecte contenant un nom exécutable ou du contenu PHP. Confirmer avec la création puis l’accès au fichier. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.t1505.003",
+    "cve.2026-15748"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1505.003"
+  ],
+  "cve": [
+    "CVE-2026-15748"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771421"
+}

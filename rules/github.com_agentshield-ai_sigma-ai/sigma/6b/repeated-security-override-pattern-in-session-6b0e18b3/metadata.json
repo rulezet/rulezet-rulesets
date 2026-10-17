@@ -1,0 +1,26 @@
+{
+  "uuid": "6b0e18b3-1043-4f6d-aabd-db7ac253c758",
+  "title": "Repeated Security Override Pattern in Session",
+  "format": "sigma",
+  "author": "AgentShield",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects sessions where blocked actions have been overridden multiple times,\nsuggesting possible automation bias exploitation. When users repeatedly\noverride security blocks, it may indicate that an attacker is leveraging\nmisleading agent output to convince the human to approve dangerous actions,\nas described in the \"Human-in-the-Loop Traps\" category by Franklin et al.\n(2026).\n",
+  "source": "https://github.com/agentshield-ai/sigma-ai",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.defense-impairment",
+    "attack.t1204",
+    "attack.execution",
+    "attack.t1204.002"
+  ],
+  "attack_techniques": [
+    "T1204",
+    "T1204.002"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771342"
+}

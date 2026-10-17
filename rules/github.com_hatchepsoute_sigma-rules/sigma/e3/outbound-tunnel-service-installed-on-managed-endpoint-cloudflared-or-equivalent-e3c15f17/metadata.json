@@ -1,0 +1,33 @@
+{
+  "uuid": "e3c15f17-19dd-42c2-b221-1de2334ea7cc",
+  "title": "Outbound Tunnel Service Installed On Managed Endpoint (Cloudflared Or Equivalent) - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects installation of an outbound tunnel service (Cloudflared or an equivalent tool such as ngrok, frp, chisel, or an SSH reverse tunnel), consistent with post-exploitation persistence observed after N-able N-central authentication bypass CVE-2026-18556/CVE-2026-18577. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte l'installation d'un service de tunnel sortant (Cloudflared ou un outil equivalent comme ngrok, frp, chisel, ou un tunnel inverse SSH), coherente avec la persistance observee apres exploitation du contournement d'authentification N-able N-central CVE-2026-18556/CVE-2026-18577. Les intrusions documentees enregistrent un tunnel Cloudflare comme service Windows pour maintenir un canal sortant qui survit au redemarrage, depuis un endpoint atteint via la fonctionnalite Take Control apres prise de controle du serveur N-central. CORRECTION (red team interne) : la version initiale de cette regle ne couvrait que le binaire cloudflared.exe par son nom. Un attaquant conscient de cette detection precise n'a qu'a utiliser un outil de tunnel different (ngrok, frp, chisel, tunnel inverse SSH/plink) pour obtenir le meme objectif de persistance sans jamais toucher aux selections existantes. Des branches couvrant ces outils equivalents ont ete ajoutees. La presence de l'un de ces binaires ou services n'est pas malveillante en soi si l'organisation l'utilise deliberement pour un acces zero trust ou une administration a distance : voir falsepositives. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.command-and-control",
+    "attack.t1136",
+    "attack.t1543.003",
+    "attack.t1572",
+    "cve.2026-18556",
+    "cve.2026-18577"
+  ],
+  "attack_techniques": [
+    "T1136",
+    "T1543.003",
+    "T1572"
+  ],
+  "cve": [
+    "CVE-2026-18556",
+    "CVE-2026-18577"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771399"
+}

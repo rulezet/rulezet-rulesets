@@ -1,0 +1,26 @@
+{
+  "uuid": "c8b0be97-ae7b-4c7f-927e-b52b07d9c5ef",
+  "title": "Successful Unauthenticated SharePoint Privileged Action - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a successful state-changing request without an authenticated identity to a privileged SharePoint surface, a high-risk pattern consistent with CVE-2026-56164. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte une requête de modification réussie sans identité authentifiée vers une surface SharePoint privilégiée, comportement à haut risque compatible avec CVE-2026-56164. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "cve.2026-56164"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2026-56164"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771447"
+}

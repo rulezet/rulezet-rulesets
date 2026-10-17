@@ -1,0 +1,23 @@
+{
+  "uuid": "88faf575-1cf4-460d-bca0-263340fd1bed",
+  "title": "Komari RMM Process Activity",
+  "format": "sigma",
+  "author": "Daniel Koifman (Koifsec)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects potential processes activity of Komari RMM tool\n",
+  "source": "https://github.com/magicsword-io/LOLRMM",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1219"
+  ],
+  "attack_techniques": [
+    "T1219"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771351"
+}

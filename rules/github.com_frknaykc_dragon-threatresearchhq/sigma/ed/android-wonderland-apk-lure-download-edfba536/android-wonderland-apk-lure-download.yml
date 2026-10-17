@@ -1,0 +1,26 @@
+title: Android Wonderland APK Lure Download
+id: 6a92841b-d184-4c81-9b12-871920fcb931
+status: experimental
+description: Detects proxy or gateway requests downloading Android APKs associated with the Wonderland / TrickyWonders campaign in Uzbekistan.
+references:
+    - https://www.group-ib.com/blog/mobile-malware-uzbekistan/
+author: Dragon-ThreatResearchHQ
+date: 2026-09-24
+tags:
+    - attack.initial_access
+    - attack.t1476
+logsource:
+    category: proxy
+    product: zeek
+detection:
+    selection:
+        uri|endswith: '.apk'
+        uri|contains:
+            - 'Sud_Qarori'
+            - 'Toy_Video'
+            - 'Toyga_Taklifnoma'
+            - 'TashkentGirls'
+    condition: selection
+falsepositives:
+    - None
+level: medium

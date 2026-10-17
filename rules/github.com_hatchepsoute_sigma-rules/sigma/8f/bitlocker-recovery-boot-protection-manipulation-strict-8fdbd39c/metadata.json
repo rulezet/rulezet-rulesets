@@ -1,0 +1,26 @@
+{
+  "uuid": "8fdbd39c-d4ae-4539-8fc8-315fcc8d605d",
+  "title": "BitLocker Recovery Boot Protection Manipulation - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects local commands that weaken BitLocker protection or redirect the next boot into recovery, which may precede a physical security-feature bypass such as CVE-2026-50661. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte des commandes locales affaiblissant BitLocker ou redirigeant le prochain démarrage vers la récupération, préparation possible d'un contournement physique tel que CVE-2026-50661. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.impact",
+    "attack.t1490",
+    "cve.2026-50661"
+  ],
+  "attack_techniques": [
+    "T1490"
+  ],
+  "cve": [
+    "CVE-2026-50661"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771438"
+}

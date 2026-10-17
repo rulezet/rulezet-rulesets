@@ -1,0 +1,26 @@
+{
+  "uuid": "5fff672f-3f47-49f9-aeae-54a3dfa0da9e",
+  "title": "WIREFIRE Web Shell Execution on Linux Appliance (UNC5221)",
+  "format": "sigma",
+  "author": "Dragon Threat Intelligence",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects Python process executing encoded or uncompressed commands inside Ivanti SQL/web directories, characteristic of WIREFIRE web shells.",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.t1505.003",
+    "attack.execution",
+    "attack.t1059.006"
+  ],
+  "attack_techniques": [
+    "T1059.006",
+    "T1505.003"
+  ],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771256"
+}

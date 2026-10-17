@@ -1,0 +1,23 @@
+{
+  "uuid": "cca8ce93-d094-456c-88bc-a6aee7e4d280",
+  "title": "Add Authorized Applications to Microsoft Defender Firewall via Registry",
+  "format": "sigma",
+  "author": "frack113",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the degradation of the system firewall security by the creation or re-enabling of per-application\nexceptions via registry writes to the AuthorizedApplications\\List keys under FirewallPolicy, which grants\nthe targeted executable network access and can be abused by malware to bypass network restrictions.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.defense-impairment",
+    "attack.t1686.003"
+  ],
+  "attack_techniques": [
+    "T1686.003"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771356"
+}

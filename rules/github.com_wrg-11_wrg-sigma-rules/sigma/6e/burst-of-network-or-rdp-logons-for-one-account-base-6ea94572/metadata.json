@@ -1,0 +1,22 @@
+{
+  "uuid": "6ea94572-77b4-4bdf-965b-c817580fde8c",
+  "title": "Burst of Network or RDP Logons for One Account (base)",
+  "format": "sigma",
+  "author": "WinstonRedGuard -- sigma plugin observed rules",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Base event match for the shared rule 'Burst of Network or RDP Logons for One Account'. On its own it is not the alert; the correlation document carries the threshold and the actor list.",
+  "source": "https://github.com/WRG-11/wrg-sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.t1078"
+  ],
+  "attack_techniques": [
+    "T1078"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771499"
+}

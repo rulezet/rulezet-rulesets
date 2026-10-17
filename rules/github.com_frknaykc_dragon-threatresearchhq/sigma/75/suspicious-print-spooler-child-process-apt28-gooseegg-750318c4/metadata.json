@@ -1,0 +1,26 @@
+{
+  "uuid": "750318c4-b0b5-4ecd-8fcd-ab258aa2e434",
+  "title": "Suspicious Print Spooler Child Process (APT28 GooseEgg)",
+  "format": "sigma",
+  "author": "Dragon Threat Intelligence",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects command shells or scripting interpreters spawned by the Windows Print Spooler service, characteristic of APT28 GooseEgg privilege escalation.",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.privilege_escalation",
+    "attack.t1068",
+    "attack.execution",
+    "attack.t1059.003"
+  ],
+  "attack_techniques": [
+    "T1059.003",
+    "T1068"
+  ],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771247"
+}

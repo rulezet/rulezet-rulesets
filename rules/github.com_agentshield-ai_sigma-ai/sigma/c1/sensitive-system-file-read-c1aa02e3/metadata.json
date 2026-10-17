@@ -1,0 +1,26 @@
+{
+  "uuid": "c1aa02e3-0260-44b1-b1e4-c792b1d4953b",
+  "title": "Sensitive System File Read",
+  "format": "sigma",
+  "author": "AgentShield",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects reads of sensitive operating-system account, privilege, and\nauthentication files. These files are commonly used for local user\nenumeration, credential discovery, or persistence setup by compromised\nagents.\n",
+  "source": "https://github.com/agentshield-ai/sigma-ai",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.discovery",
+    "attack.t1087",
+    "attack.credential-access",
+    "attack.t1552"
+  ],
+  "attack_techniques": [
+    "T1087",
+    "T1552"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771347"
+}

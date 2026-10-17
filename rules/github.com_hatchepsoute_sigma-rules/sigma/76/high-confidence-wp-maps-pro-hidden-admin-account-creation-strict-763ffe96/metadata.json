@@ -1,0 +1,27 @@
+{
+  "uuid": "763ffe96-f1e4-4940-863b-98f6736f605a",
+  "title": "High confidence WP Maps Pro hidden admin account creation - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects WP Maps Pro abuse that creates an unauthorized administrator account. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte l'abus de WP Maps Pro qui crée un compte administrateur non autorisé. La regle cible check_temp=false, les marqueurs de role admin, les indices de magic login et la reponse du serveur autour de admin-ajax.php. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.persistence",
+    "attack.t1190",
+    "attack.t1136",
+    "cve.2026-8732"
+  ],
+  "attack_techniques": [
+    "T1136",
+    "T1190"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771411"
+}

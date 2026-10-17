@@ -1,0 +1,36 @@
+title: Iran-nexus Tortoiseshell (Imperial Kitten / TA456) recruitment-deception cluster
+  — T1585.001 (base)
+name: wrg_d4723922d1075327
+id: d4723922-d107-5327-af14-fac7c50ba104
+status: test
+description: Base event match for Breach intel signature for actor iran_nexus_tortoiseshell,
+  MITRE technique T1585.001. Derived from observed incident reporting (see references); the correlation document carries the alert threshold.
+author: WinstonRedGuard -- sigma plugin observed rules
+date: '2021-07-08'
+logsource:
+  category: proxy
+  product: windows
+detection:
+  selection_social_media_signup:
+    cs-host|contains:
+    - x.com
+    - twitter.com
+    - facebook.com
+    - instagram.com
+    - linkedin.com
+    - tiktok.com
+    cs-uri-stem|contains:
+    - /signup
+    - /register
+    - /i/flow/signup
+    - /accounts/emailsignup/
+    - /checkpoint/
+  filter_known_marketing_or_security_tooling:
+    cs-user-agent|contains:
+    - SecurityScanner
+    - BrandProtection
+    - SocialMediaManager
+  condition: selection_social_media_signup and not filter_known_marketing_or_security_tooling
+level: informational
+tags:
+- attack.t1585.001

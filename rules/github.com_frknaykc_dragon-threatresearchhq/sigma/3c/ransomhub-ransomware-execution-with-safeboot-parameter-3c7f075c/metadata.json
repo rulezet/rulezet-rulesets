@@ -1,0 +1,26 @@
+{
+  "uuid": "3c7f075c-c5a7-48b9-8275-62bf4aa1b418",
+  "title": "RansomHub Ransomware Execution with SafeBoot Parameter",
+  "format": "sigma",
+  "author": "Dragon Threat Intelligence",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects RansomHub ransomware execution attempting to configure Windows Safe Mode or passing characteristic command-line passcode parameters.",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.impact",
+    "attack.t1486",
+    "attack.defense_evasion",
+    "attack.t1562.009"
+  ],
+  "attack_techniques": [
+    "T1486",
+    "T1562.009"
+  ],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771248"
+}

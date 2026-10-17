@@ -1,0 +1,26 @@
+{
+  "uuid": "7c2d9024-6807-4b03-9518-39ef906053c3",
+  "title": "Potential Configuration Manager AdminService Chunked Extension Upload - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects POST requests to the Configuration Manager AdminService chunked console-extension upload action outside the expected console application context, an early signal of CVE-2026-47301 exploitation. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte les requêtes POST vers les actions AdminService.UploadExtensionInChunks ou AdminService.UploadExtension utilisées par la chaîne publique CVE-2026-47301, lorsque les journaux ne portent pas l'identité applicative attendue de la console Configuration Manager. Cette règle BROAD fournit une alerte précoce avant l'écriture arbitraire. Elle doit être ajustée avec les comptes, postes et outils d'administration autorisés de l'organisation. Les champs ApplicationName et UserAgent sont facultatifs selon le pipeline ; leur absence conserve volontairement l'alerte. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.privilege-escalation",
+    "attack.t1068",
+    "cve.2026-47301"
+  ],
+  "attack_techniques": [
+    "T1068"
+  ],
+  "cve": [
+    "CVE-2026-47301"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771472"
+}

@@ -1,0 +1,28 @@
+{
+  "uuid": "3b909201-67e6-4cf1-b5bd-055eb526d80b",
+  "title": "Rails Active Storage Disk Upload With MATLAB Header Disguised As Image - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the file bytes uploaded to a Rails Active Storage disk service endpoint carrying the MATLAB level 5 file header, consistent with CVE-2026-66066 KindaRails2Shell arbitrary file read exploitation. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte les octets uploades vers l'endpoint disk service d'Active Storage Rails portant l'en-tete de fichier MATLAB niveau 5 (\"MATLAB 5.0\"), coherent avec l'exploitation de CVE-2026-66066 (KindaRails2Shell). CORRECTION IMPORTANTE (red team interne) : la premiere version de cette regle cherchait la signature MATLAB dans le meme corps de requete que la declaration content_type sur /rails/active_storage/direct_uploads. C'est techniquement incorrect : ce endpoint ne recoit que des metadonnees JSON (filename, byte_size, checksum, content_type), jamais les octets du fichier. Les octets reels sont envoyes dans une requete PUT separee vers le service de stockage local (/rails/active_storage/disk/) pour les deploiements sur disque, ou directement vers un stockage cloud (S3/GCS/Azure) invisible dans les logs Rails pour les deploiements cloud. Cette version cible donc la requete PUT vers le disk service, ou la signature MATLAB a reellement une chance d'etre visible. Voir README_ANGLES_MORTS.md pour la limite residuelle sur le stockage cloud. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.t1005",
+    "cve.2026-66066"
+  ],
+  "attack_techniques": [
+    "T1005",
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2026-66066"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771449"
+}

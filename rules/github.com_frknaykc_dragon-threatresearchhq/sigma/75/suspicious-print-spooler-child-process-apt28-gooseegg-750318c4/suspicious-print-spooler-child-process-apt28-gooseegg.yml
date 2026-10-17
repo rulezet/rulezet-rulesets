@@ -1,0 +1,31 @@
+title: Suspicious Print Spooler Child Process (APT28 GooseEgg)
+id: c304d596-9783-4cfd-ef23-140596873241
+status: experimental
+description: Detects command shells or scripting interpreters spawned by the Windows Print Spooler service, characteristic of APT28 GooseEgg privilege escalation.
+references:
+    - https://www.microsoft.com/security/blog/2024/04/22/analyzing-forest-blizzards-custom-post-compromise-tool-for-exploitation-of-cve-2022-38028-to-escalate-privileges/
+author: Dragon Threat Intelligence
+date: 2026/03/24
+tags:
+    - attack.privilege_escalation
+    - attack.t1068
+    - attack.execution
+    - attack.t1059.003
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_parent:
+        ParentImage|endswith: '\spoolsv.exe'
+    selection_child:
+        Image|endswith:
+            - '\cmd.exe'
+            - '\powershell.exe'
+            - '\pwsh.exe'
+            - '\cscript.exe'
+            - '\wscript.exe'
+            - '\rundll32.exe'
+    condition: selection_parent and selection_child
+falsepositives:
+    - Legitimate third-party printer drivers that execute shell scripts during installation (rare)
+level: critical

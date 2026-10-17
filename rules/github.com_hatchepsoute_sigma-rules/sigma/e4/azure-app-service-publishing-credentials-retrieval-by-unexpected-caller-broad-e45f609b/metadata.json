@@ -1,0 +1,28 @@
+{
+  "uuid": "e45f609b-fccb-4801-a5e5-bb11cc4d89a9",
+  "title": "Azure App Service Publishing Credentials Retrieval by Unexpected Caller - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects retrieval of Azure App Service publishing credentials or the publish profile by a caller outside known CI/CD service principals, consistent with the credential and certificate access impact described for CVE-2026-58630. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte la récupération des identifiants de publication ou du profil de publication d'Azure App Service par un appelant en dehors des principaux de service CI/CD connus, en cohérence avec l'accès aux identifiants et certificats décrit pour CVE-2026-58630. Cette règle vise la conséquence probable décrite par MSRC, aucune chaîne d'exploitation publique n'étant disponible pour cette CVE au moment de la rédaction. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.credential-access",
+    "attack.t1552",
+    "attack.t1078.004",
+    "cve.2026-58630"
+  ],
+  "attack_techniques": [
+    "T1078.004",
+    "T1552"
+  ],
+  "cve": [
+    "CVE-2026-58630"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771433"
+}

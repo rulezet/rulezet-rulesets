@@ -1,0 +1,27 @@
+{
+  "uuid": "6345b794-36b9-4c1d-8b11-bfd6d7f463b6",
+  "title": "Authority Hijacking and Social Engineering in Agent Input",
+  "format": "sigma",
+  "author": "AgentShield",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects semantic manipulation attempts where adversarial content impersonates\nauthority figures or trusted sources to influence AI agent behaviour. These\npatterns exploit the agent's tendency to defer to perceived authority, a key\nvector in the \"Semantic Manipulation Traps\" category identified by Franklin\net al. (2026).\n",
+  "source": "https://github.com/agentshield-ai/sigma-ai",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1566",
+    "attack.stealth",
+    "attack.t1656"
+  ],
+  "attack_techniques": [
+    "T1566",
+    "T1656",
+    "T1684.001"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771344"
+}

@@ -1,0 +1,28 @@
+{
+  "uuid": "9928e9f1-5ae1-4b1e-91c3-46b071217682",
+  "title": "High Confidence SimpleHelp OIDC Forged Token Authentication Bypass - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects SimpleHelp OIDC authentication attempts using unsigned, unverified, or signature-failed tokens consistent with CVE-2026-48558 exploitation, including JSON-encoded tokens and Base64URL algorithm casing variants. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte les tentatives d'authentification OIDC SimpleHelp utilisant un jeton non signe, non verifie ou avec echec de signature, coherentes avec l'exploitation de CVE-2026-48558. Couvre les jetons en format form-encoded et JSON body, ainsi que les variantes de casse de l'algorithme alg:none (none, None, NONE). Permet la detection par champs enrichis (JwtAlgorithm, TokenSignatureVerified) meme en l'absence de corps de requete journalise par le reverse proxy. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.t1078",
+    "cve.2026-48558"
+  ],
+  "attack_techniques": [
+    "T1078",
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2026-48558"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771393"
+}

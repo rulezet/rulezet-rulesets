@@ -1,0 +1,24 @@
+{
+  "uuid": "007143b1-b15e-4c35-a132-1235f29bfcfc",
+  "title": "Potential SimpleHelp Suspicious Technician Session After OIDC Login - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects suspicious successful SimpleHelp technician or admin portal sessions after OIDC or SSO activity, including additional portal paths not covered in the initial rule. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte des sessions reussies vers les interfaces technicien ou administration SimpleHelp apres activite OIDC/SSO suspecte. Cette regle BROAD est utile lorsque les details de verification du jeton ne sont pas journalises. Les chemins couverts incluent les consoles d'administration et portails technicien alternatifs de SimpleHelp (/console, /toolkit, /helpdesk, /manager) en plus des chemins initiaux. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1078",
+    "cve.2026-48558"
+  ],
+  "attack_techniques": [
+    "T1078"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771394"
+}

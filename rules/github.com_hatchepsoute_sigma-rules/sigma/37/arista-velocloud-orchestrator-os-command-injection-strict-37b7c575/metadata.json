@@ -1,0 +1,26 @@
+{
+  "uuid": "37b7c575-7ad4-4f3b-937b-83ebc8b361c8",
+  "title": "Arista VeloCloud Orchestrator OS Command Injection - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects an untrusted VeloCloud Orchestrator request carrying encoded command-injection syntax and a shell utility indicator. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte une requête VeloCloud non fiable contenant une syntaxe d'injection encodée associée à un utilitaire shell. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.execution",
+    "attack.t1059",
+    "attack.t1190"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1190"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771458"
+}

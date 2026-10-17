@@ -1,0 +1,31 @@
+{
+  "uuid": "917ded96-308f-4afe-9bec-a34e02e3eb97",
+  "title": "DC Machine Account Network Logon from Non-DC Source IP",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Domain Controller machine account authenticating from a source IP that is not\na known Domain Controller. DC machine accounts should only authenticate locally or from other DCs during\nreplication operations. Any logon event for a DC account from a workstation or non-DC host is anomalous and\nindicates one of the following:\n\n  - Silver Ticket: attacker forged a Kerberos TGS for a DC machine account without\n    requesting a TGT\n  - Pass-the-Ticket: attacker is replaying a captured DC machine account TGS from\n    a non-DC host\n  - Overpass-the-Hash: attacker converted a stolen DC machine account hash into a\n    Kerberos ticket and is authenticating from a non-DC host\n  - Exploitation of certain vulnerabilities such as CVE-2026-54121 (Certighost):\n    attacker obtained a DC certificate via ADCS CDC-chase\n    abuse, authenticates via PKINIT as the DC from their own host, then performs DCSync\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.credential-access",
+    "attack.lateral-movement",
+    "attack.t1550.003",
+    "attack.t1558.002",
+    "attack.t1649",
+    "cve.2026-54121"
+  ],
+  "attack_techniques": [
+    "T1550.003",
+    "T1558.002",
+    "T1649"
+  ],
+  "cve": [
+    "CVE-2026-54121"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771375"
+}

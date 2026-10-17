@@ -1,0 +1,29 @@
+{
+  "uuid": "a1ff79e6-089f-4eec-9947-40d876d3ae76",
+  "title": "Citrix NetScaler saml/login Repeated Request From Same Source - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Base selection of POST requests to the NetScaler SAML login endpoint, used as input for a correlation rule that flags an abnormal request volume from the same source, a behavioral proxy for CVE-2026-3055 memory extraction on saml/login where the malformed SAMLRequest payload itself cannot be inspected. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nSelection de base des requetes POST vers l'endpoint SAML login de NetScaler, utilisee comme entree d'une regle de correlation qui signale un volume de requetes anormal depuis la meme source. C'est un proxy comportemental pour l'exploitation de CVE-2026-3055 sur /saml/login, endpoint dont le payload SAMLRequest malforme ne peut pas etre inspecte directement car transmis encode en base64 (voir README_ANGLES_MORTS.md du lab). L'exploitation par memory overread necessite de repeter la requete de nombreuses fois pour accumuler des fragments memoire exploitables : ce volume repete, lui, reste observable sans decoder le contenu. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.credential-access",
+    "attack.t1190",
+    "attack.t1212",
+    "cve.2026-3055"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1212"
+  ],
+  "cve": [
+    "CVE-2026-3055"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771388"
+}

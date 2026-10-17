@@ -1,0 +1,31 @@
+{
+  "uuid": "b18be595-1c81-48fc-b858-42f3cdb9d0bd",
+  "title": "Veeam Backup Service Spawns Child Process Via Deserialization Gadget - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a child process spawned by Veeam.Backup.Service.exe, consistent with CVE-2026-44963 BinaryFormatter deserialization RCE via the ObjectDataProvider/Process.Start gadget chain. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte un processus enfant lance par Veeam.Backup.Service.exe, coherent avec l'exploitation de CVE-2026-44963. Un utilisateur de domaine authentifie bas-privilege peut atteindre trois appels WCF sequentiels sur l'endpoint /trigger (port TCP 8000) du service Veeam Backup pour declencher une deserialisation BinaryFormatter d'un objet System.Data.DataSet, qui n'est pas couvert par la liste noire RestrictedSerializationBinder. Le gadget utilise les proprietes ObjectDataProvider (ObjectInstance, MethodName, MethodParameters) pour invoquer Process.Start() depuis le contexte SYSTEM du service. Cette exploitation ne concerne que les serveurs de sauvegarde joints a un domaine Active Directory. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.privilege-escalation",
+    "attack.t1059",
+    "attack.t1059.001",
+    "attack.t1068",
+    "cve.2026-44963"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1059.001",
+    "T1068"
+  ],
+  "cve": [
+    "CVE-2026-44963"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771461"
+}

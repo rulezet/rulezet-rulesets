@@ -1,0 +1,31 @@
+{
+  "uuid": "d8b2e8df-d648-450b-becc-369f9eccf572",
+  "title": "ADCS - Certighost Ghost Machine Account Creation",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the creation of a machine account whose name starts with 'GHOST', which is the\nnaming convention used by the CVE-2026-54121 (Certighost) exploit tooling.\n\nThe public proof-of-concept for Certighost creates a temporary machine account with a\nname of the form GHOST<random>$ before enrolling for a DC certificate via the cdc chase\npath. The attacker-controlled machine account is used as the requester identity in the\ncertificate request; the cdc attribute then redirects the CA to a rogue host that returns\na forged Domain Controller identity. The resulting certificate carries the DC's SID and\nDNS name, enabling full PKINIT authentication as the targeted DC followed by DCSync.\n\nA machine account creation event (4741) where TargetUserName starts with 'GHOST' and\nends with '$' is a high-fidelity indicator of this attack tool's execution. Legitimate\nenvironments very rarely provision machine accounts with this prefix.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.privilege-escalation",
+    "attack.credential-access",
+    "attack.persistence",
+    "attack.t1136.002",
+    "attack.t1649",
+    "cve.2026-54121",
+    "detection.emerging-threats"
+  ],
+  "attack_techniques": [
+    "T1136.002",
+    "T1649"
+  ],
+  "cve": [
+    "CVE-2026-54121"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771370"
+}

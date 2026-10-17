@@ -1,0 +1,79 @@
+title: Check Point SmartConsole Application Token Administrative Login - STRICT
+id: 7d2e9d6a-9f40-4b65-a9ef-2e2c3dc2e5a1
+status: experimental
+description: |
+  Detects a successful SmartConsole administrative login using an application token from an untrusted source, consistent with CVE-2026-16232 exploitation. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.
+  Détecte une connexion administrative SmartConsole réussie par jeton applicatif depuis une source non approuvée, compatible avec CVE-2026-16232. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.
+references:
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-16232
+  - https://github.com/WadesWeaponShed/Check-Point-Trusted-Access-Review
+  - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+author: Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a
+date: 2026-07-25
+logsource:
+  product: checkpoint
+  service: smartconsole_audit
+detection:
+  selection_successful_login:
+    Action:
+      - 'Log In'
+      - 'login'
+      - 'SmartConsole login'
+    Result:
+      - 'success'
+      - 'successful'
+      - 'accepted'
+  selection_application_token_field:
+    AuthenticationMethod|contains:
+      - 'application token'
+      - 'application_token'
+      - 'application-token'
+  selection_application_token_message:
+    Message|contains:
+      - 'Authentication method: application token'
+      - 'authentication method: application_token'
+  selection_smartconsole_context_field:
+    Application|contains:
+      - 'SmartConsole'
+      - 'smartconsole'
+  selection_smartconsole_context_message:
+    Message|contains:
+      - 'SmartConsole'
+  selection_untrusted_source_client:
+    SourceTrustedClient:
+      - 'false'
+      - 'False'
+      - 0
+  selection_untrusted_source_reputation:
+    SourceIpReputation:
+      - 'external'
+      - 'internet'
+      - 'untrusted'
+  selection_untrusted_source_message:
+    Message|contains:
+      - 'Trusted Client: false'
+      - 'source is untrusted'
+  filter_main_authorized_automation_source:
+    SourceIp:
+      - '192.0.2.50'
+      - '192.0.2.51'
+  condition: selection_successful_login and (1 of selection_application_token_*) and (1 of selection_smartconsole_context_*) and (1 of selection_untrusted_source_*) and not filter_main_authorized_automation_source
+fields:
+  - Timestamp
+  - ManagementServer
+  - Administrator
+  - SourceIp
+  - SourceTrustedClient
+  - SourceIpReputation
+  - Message
+  - Application
+  - Action
+  - AuthenticationMethod
+  - Result
+  - SessionId
+level: critical
+tags:
+  - attack.initial-access
+  - attack.privilege-escalation
+  - attack.t1078
+  - cve.2026-16232

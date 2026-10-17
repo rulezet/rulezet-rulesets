@@ -1,0 +1,27 @@
+{
+  "uuid": "3706307f-b1ea-464f-a562-9bd59a907876",
+  "title": "SharePoint IIS Worker Webshell Write - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the SharePoint IIS worker writing an active server-side script into a web-accessible SharePoint directory, a high-confidence post-exploitation effect consistent with CVE-2026-58644. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte le worker IIS de SharePoint écrivant un script serveur actif dans un répertoire SharePoint exposé par IIS, effet post-exploitation haute confiance compatible avec CVE-2026-58644. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.execution",
+    "attack.t1505.003",
+    "cve.2026-58644"
+  ],
+  "attack_techniques": [
+    "T1505.003"
+  ],
+  "cve": [
+    "CVE-2026-58644"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771479"
+}

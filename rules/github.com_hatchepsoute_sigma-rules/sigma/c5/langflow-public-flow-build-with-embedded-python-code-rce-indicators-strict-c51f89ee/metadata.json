@@ -1,0 +1,31 @@
+{
+  "uuid": "c51f89ee-42b4-4c1c-b417-7104234dcf85",
+  "title": "Langflow Public Flow Build With Embedded Python Code RCE Indicators - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects high confidence CVE-2026-33017 exploitation attempts using attacker supplied Langflow flow data with embedded Python code execution indicators. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte les tentatives haute confiance d'exploitation CVE-2026-33017 lorsque l'endpoint build_public_tmp recoit des donnees de flow contenant un node avec du code Python suspect, comme import os, subprocess, os.popen, socket, importlib, __import__ ou une tentative de lecture de secrets runtime. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.execution",
+    "attack.t1190",
+    "attack.t1059",
+    "attack.t1059.006",
+    "cve.2026-33017"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1059.006",
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2026-33017"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771430"
+}

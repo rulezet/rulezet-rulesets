@@ -1,0 +1,36 @@
+{
+  "uuid": "80d39219-d5f1-45f9-828c-7bfbaa989edc",
+  "title": "Web server or PHP process spawning shell after WordPress XSS2Shell RCE chain - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects web server or PHP runtime processes, on Linux or Windows/IIS, spawning shells or common post-exploitation tools, consistent with command execution through a malicious plugin webshell dropped after the CVE-2026-64638 (XSS2Shell) chain reaches its final stage: an authenticated Application Password, stolen via the login-page XSS and a Same Origin Method Execution (SOME) pivot, used to upload a plugin ZIP whose PHP files land directly under wp-content/plugins/ and are executable without activation. Confirmation signal on a different surface than the web-layer rules, independent of whether the log pipeline captures RequestBody on wp-login.php or the Application Password authorization flow. This rule merges what were previously two OS-specific STRICT rules (Linux and Windows/IIS) into a single cross-platform process_creation rule: the hosting platform does not change the nature of this confirmation signal, and Sigma's process_creation field vocabulary (Image, CommandLine, ParentImage, ParentCommandLine, User) is shared across both OS ecosystems. The suspicious-path check covers the entire wp-content/wp-content\\ tree, not only plugins/uploads, so a renamed binary dropped under mu-plugins, a theme directory or a caching plugin's cache directory is not missed on filename alone. The maintenance/admin exemption is voided whenever a maintenance keyword (e.g. \"wp-cron.php\") co-occurs with a shell-chaining or obfuscation metacharacter, closing a decoy-keyword bypass where an attacker pads a malicious command with an innocuous maintenance substring purely to suppress the alert. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte un processus web ou PHP, sous Linux ou Windows/IIS, qui lance un shell ou un outil de post-exploitation, cohérent avec l'exécution de commande via le webshell plugin déposé au terme de la chaîne CVE-2026-64638 (XSS2Shell) : un Application Password authentifié, volé via le XSS de la page de login et un pivot SOME (Same Origin Method Execution), est utilisé pour uploader un plugin ZIP dont les fichiers PHP atterrissent directement sous wp-content/plugins/ et sont exécutables sans activation. Signal de confirmation sur une couche différente des règles web, utile que le pipeline de logs capture ou non le corps de requête sur wp-login.php ou le flux d'autorisation d'Application Password. Cette règle fusionne deux anciennes règles STRICT spécifiques à un OS (Linux et Windows/IIS) en une seule règle process_creation cross-plateforme, sur demande explicite de l'utilisateur visant à réduire le nombre de règles du pack de 6 à 4 : la plateforme d'hébergement ne change pas la nature de ce signal de confirmation, et le vocabulaire de champs Sigma pour process_creation (Image, CommandLine, ParentImage, ParentCommandLine, User) est partagé entre les deux écosystèmes OS. Ce pattern cross-plateforme sans champ product existe déjà ailleurs dans ce dépôt (ex : CVE-2026-41089_Windows_Netlogon_RCE/rules/proc_creation_netlogon_cldap_poc_tooling_cve_2026_41089_broad.yml). La vérification de chemin suspect couvre tout l'arbre wp-content/wp-content\\, pas seulement plugins/uploads, pour ne pas manquer un binaire renommé déposé sous mu-plugins, un thème ou le répertoire cache d'un plugin de cache. L'exemption de maintenance/administration est invalidée dès qu'un mot-clé de maintenance (par exemple \"wp-cron.php\") coexiste avec un métacaractère de chaînage ou d'obfuscation, fermant un contournement par mot-clé leurre où un attaquant remplit une commande malveillante d'une sous-chaîne de maintenance anodine dans le seul but de supprimer l'alerte. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059.004",
+    "attack.t1059.001",
+    "attack.t1059.003",
+    "attack.persistence",
+    "attack.t1505.003",
+    "attack.command-and-control",
+    "attack.t1105",
+    "cve.2026-64638"
+  ],
+  "attack_techniques": [
+    "T1059.001",
+    "T1059.003",
+    "T1059.004",
+    "T1105",
+    "T1505.003"
+  ],
+  "cve": [
+    "CVE-2026-64638"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771406"
+}

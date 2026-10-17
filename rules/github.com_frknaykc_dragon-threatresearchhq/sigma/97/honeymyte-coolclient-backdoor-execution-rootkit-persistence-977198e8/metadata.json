@@ -1,0 +1,29 @@
+{
+  "uuid": "977198e8-b107-45ac-84f0-7da27fc55b92",
+  "title": "HoneyMyte CoolClient Backdoor Execution & Rootkit Persistence",
+  "format": "sigma",
+  "author": "Dragon-ThreatResearchHQ",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects process execution patterns, service installations, and command-line parameters associated with the HoneyMyte / RedDelta CoolClient backdoor and its kernel-mode rootkit driver msagent.sys.",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.defense_evasion",
+    "attack.persistence",
+    "attack.privilege_escalation",
+    "attack.t1574.002",
+    "attack.t1543.003",
+    "attack.t1014"
+  ],
+  "attack_techniques": [
+    "T1014",
+    "T1543.003",
+    "T1574.002"
+  ],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771235"
+}

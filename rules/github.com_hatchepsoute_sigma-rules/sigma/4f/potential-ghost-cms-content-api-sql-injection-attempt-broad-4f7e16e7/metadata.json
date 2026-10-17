@@ -1,0 +1,29 @@
+{
+  "uuid": "4f7e16e7-bc91-4353-be67-42797b1e6833",
+  "title": "Potential Ghost CMS Content API SQL Injection Attempt - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects SQL injection attempts against the Ghost CMS Content API via the filter parameter. Covers boolean-based blind SQLi patterns including CASE WHEN, IF(), CHAR_LENGTH, EXP(), GTID_SUBSET and EXTRACTVALUE, all illegitimate in Ghost NQL filter syntax. BROAD. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte les tentatives d'injection SQL contre l'API Content de Ghost CMS via le paramètre filter. Couvre les patterns SQLi boolean-based blind incluant CASE WHEN, IF(), CHAR_LENGTH, EXP(), GTID_SUBSET et EXTRACTVALUE, tous illégitimes dans la syntaxe NQL du filtre Ghost. Toute présence de ces fonctions SQL dans le paramètre filter de l'API Content est suspecte. Règle BROAD : couvre les variants d'évasion (AM2) et les outils de scan automatisés. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.credential-access",
+    "attack.t1552",
+    "attack.t1552.001",
+    "cve.2026-26980"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1552",
+    "T1552.001"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771444"
+}

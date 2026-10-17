@@ -1,0 +1,31 @@
+{
+  "uuid": "9fea7766-cd1e-4269-b462-cc992426455e",
+  "title": "Ruby Rails Worker Spawns Suspicious Child Process After Active Storage Representation Request - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a shell or discovery process spawned by a Ruby/Puma/Passenger Rails worker, consistent with the CVE-2026-66066 KindaRails2Shell RCE stage where a forged Active Storage variation dispatches Kernel#spawn. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte un processus shell ou de reconnaissance lance par un worker Ruby/Puma/Passenger, coherent avec le stade RCE de CVE-2026-66066 (KindaRails2Shell). Une fois secret_key_base recupere par lecture de fichier arbitraire, l'attaquant forge une variation Active Storage JSON signee de la forme {\"send\":[\"spawn\",\"/bin/sh\",\"-c\",\"id\"]}. Cette variation atteint Chainable#apply qui invoque builder.public_send(name, *argument) : le nom de methode \"send\" declenche Kernel#spawn, qui cree un veritable processus enfant au niveau du systeme d'exploitation. Ce stade RCE ne fonctionne que si l'application est configuree avec config.active_support.message_serializer = :json ; voir README_ANGLES_MORTS.md pour les limites de cette couverture. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.discovery",
+    "attack.t1059",
+    "attack.t1059.004",
+    "attack.t1082",
+    "cve.2026-66066"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1059.004",
+    "T1082"
+  ],
+  "cve": [
+    "CVE-2026-66066"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771448"
+}

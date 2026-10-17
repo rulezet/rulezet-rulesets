@@ -1,0 +1,32 @@
+title: Head Mare PhantomGraph Service Installation & Execution
+id: 3c8e7192-5b8d-4b8a-a438-6619a924cd01
+status: experimental
+description: Detects service creation or command execution referencing Head Mare's PhantomGraph modules SysExcSvc and SysReadSvc or TrueConf installer tampering.
+references:
+    - https://securelist.com/tr/head-mare-targets-trueconf-server-with-phantomcore/120988/
+author: Dragon-ThreatResearchHQ
+date: 2026-09-24
+tags:
+    - attack.persistence
+    - attack.command_and_control
+    - attack.t1543.003
+    - attack.t1102.002
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_services:
+        CommandLine|contains:
+            - 'SysExcSvc'
+            - 'SysReadSvc'
+            - 'graphi-refresh.dat'
+            - '0340F119-A598-4ed9-B0AC-6F6A12D3E755'
+    selection_cmd:
+        CommandLine|contains:
+            - 'cmd_cmd_'
+        CommandLine|endswith:
+            - '.bat'
+    condition: selection_services or selection_cmd
+falsepositives:
+    - None known
+level: high

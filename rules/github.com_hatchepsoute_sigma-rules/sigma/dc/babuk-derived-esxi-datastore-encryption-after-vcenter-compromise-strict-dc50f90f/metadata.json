@@ -1,0 +1,24 @@
+{
+  "uuid": "dc50f90f-9d83-424a-a95d-14d977760830",
+  "title": "Babuk-Derived ESXi Datastore Encryption After vCenter Compromise - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Alerts when a file with a .babyk or .babuk extension is created under an ESXi datastore path beginning with /vmfs/volumes/. This is a critical file-encryption impact signal associated with Babuk-derived ransomware activity reported after vCenter compromise, but the extension alone does not prove that file contents were encrypted. SOC L1 should identify the creating process and user, inspect simultaneous datastore changes and virtual-machine availability, exclude an approved canary test, and immediately escalate unexplained activity for ransomware response.\nDéclenche une alerte lorsqu’un fichier portant l’extension .babyk ou .babuk est créé dans un chemin de datastore ESXi commençant par /vmfs/volumes/. Il s’agit d’un signal critique d’impact lié au chiffrement de fichiers et associé à une activité de rançongiciel dérivée de Babuk signalée après une compromission de vCenter, mais l’extension seule ne prouve pas que le contenu du fichier a été chiffré. Le SOC L1 doit identifier le processus et l’utilisateur à l’origine de la création, examiner les modifications simultanées du datastore et la disponibilité des machines virtuelles, exclure un test canari approuvé et escalader immédiatement toute activité inexpliquée pour déclencher la réponse au rançongiciel.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.impact",
+    "attack.t1486",
+    "cve.2026-59310"
+  ],
+  "attack_techniques": [
+    "T1486"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771416"
+}

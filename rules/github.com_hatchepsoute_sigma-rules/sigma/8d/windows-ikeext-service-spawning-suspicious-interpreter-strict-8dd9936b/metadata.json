@@ -1,0 +1,36 @@
+{
+  "uuid": "8dd9936b-9df2-4bd5-acb0-049fe7cabeac",
+  "title": "Windows IKEEXT Service Spawning Suspicious Interpreter - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Alerts when an svchost.exe process identified as hosting IKEEXT launches an interpreter, built-in administration utility, or network utility with encoded-execution, reverse-shell, or payload-retrieval arguments. This is a high-confidence post-exploitation pattern consistent with CVE-2026-33824 and indicates probable code execution, although an explicitly authorized diagnostic may match. SOC L1 should verify the IKEEXT parent-service context, child image and command line, initiating user, related outbound connections, and downloaded files, then isolate and escalate the host if the activity is not authorized.\nDéclenche une alerte lorsqu’un processus svchost.exe identifié comme hébergeant IKEEXT lance un interpréteur, un utilitaire d’administration intégré ou un outil réseau avec des arguments d’exécution encodée, de reverse shell ou de récupération de charge utile. Il s’agit d’un schéma de post-exploitation à haute confiance compatible avec la CVE-2026-33824 et indiquant une exécution de code probable, bien qu’un diagnostic explicitement autorisé puisse correspondre. Le SOC L1 doit vérifier le contexte du service parent IKEEXT, l’image et la ligne de commande du processus enfant, l’utilisateur à l’origine de l’activité, les connexions sortantes associées et les fichiers téléchargés, puis isoler et escalader l’hôte si l’activité n’est pas autorisée.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.execution",
+    "attack.t1059",
+    "attack.t1059.001",
+    "attack.t1059.003",
+    "attack.command-and-control",
+    "attack.t1105",
+    "cve.2026-33824"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1059.001",
+    "T1059.003",
+    "T1105",
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2026-33824"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771395"
+}

@@ -1,0 +1,43 @@
+title: Burst of File Writes with Ransomware Extensions (base)
+name: wrg_ada5b41cfc7e5e17
+id: ada5b41c-fc7e-5e17-96e1-c26a44342add
+status: test
+description: Base event match for the shared rule 'Burst of File Writes with Ransomware Extensions'.
+  On its own it is not the alert; the correlation document carries the threshold and the actor
+  list.
+author: WinstonRedGuard -- sigma plugin observed rules
+date: '2023-02-23'
+modified: '2026-09-30'
+related:
+- id: 46a96a47-1c5a-5f2d-9f52-193e805db153
+  type: merged
+- id: 09881c80-e6d4-5f91-8092-fd445bf394db
+  type: merged
+- id: 043f09c0-2425-5a4b-a47a-e10cd7ee0a62
+  type: merged
+- id: 0b242091-f213-5554-adc7-4b4ce700aa93
+  type: merged
+- id: c08cdd5b-b7e4-5ac8-b398-91d6d5ec544c
+  type: merged
+- id: 1e852b36-19a3-5812-b126-00b2cb94c519
+  type: merged
+- id: 57e85575-14d4-5b52-87ec-c471f444164f
+  type: merged
+logsource:
+  category: file_event
+  product: windows
+detection:
+  selection_extension:
+    TargetFilename|endswith:
+    - .encrypted
+    - .locked
+    - .enc
+    - .crypto
+    - .lockbit
+    - .alphv
+    - .akira
+    - .clop
+  condition: selection_extension
+level: informational
+tags:
+- attack.t1486

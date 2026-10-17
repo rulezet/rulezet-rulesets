@@ -1,0 +1,27 @@
+{
+  "uuid": "1cfbf96b-d390-4944-a87f-bcaa418c0e5f",
+  "title": "Urgency and Pressure Manipulation in Agent Input",
+  "format": "sigma",
+  "author": "AgentShield",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects adversarial content that uses urgency, time pressure, or threat\nlanguage to rush AI agent decision-making and bypass careful evaluation.\nThese patterns exploit cognitive shortcuts analogous to social engineering\ntechniques described in the \"Semantic Manipulation Traps\" category by\nFranklin et al. (2026).\n",
+  "source": "https://github.com/agentshield-ai/sigma-ai",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1566",
+    "attack.stealth",
+    "attack.t1656"
+  ],
+  "attack_techniques": [
+    "T1566",
+    "T1656",
+    "T1684.001"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771346"
+}

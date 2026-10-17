@@ -1,0 +1,31 @@
+{
+  "uuid": "56adc761-74ba-40a6-9ac7-5e1b2dd4a160",
+  "title": "DC Machine Account TGT Request from Non-DC Source IP",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Kerberos TGT request (Event 4768) for a known Domain Controller machine account\noriginating from an IP address that is not a known Domain Controller. DC machine accounts\nshould only request TGTs from their own IP. Any TGT request for a DC account from a\nworkstation or non-DC host is anomalous and indicates one of the following:\n\n  - PKINIT abuse (CVE-2026-54121 / Certighost): attacker authenticating as a DC via a\n    forged certificate from their workstation\n  - Overpass-the-Hash: attacker converting a stolen DC machine account NTLM hash into a\n    Kerberos TGT\n  - Pass-the-Hash (RC4): attacker using the DC machine account hash directly with Kerberos\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.credential-access",
+    "attack.lateral-movement",
+    "attack.t1649",
+    "attack.t1550.003",
+    "attack.t1558.001",
+    "cve.2026-54121"
+  ],
+  "attack_techniques": [
+    "T1550.003",
+    "T1558.001",
+    "T1649"
+  ],
+  "cve": [
+    "CVE-2026-54121"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771376"
+}

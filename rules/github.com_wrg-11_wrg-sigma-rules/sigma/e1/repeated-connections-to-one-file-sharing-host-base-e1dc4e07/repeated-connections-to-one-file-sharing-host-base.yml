@@ -1,0 +1,55 @@
+title: Repeated Connections to One File-Sharing Host (base)
+name: wrg_dd85979f4400558d
+id: dd85979f-4400-558d-ba48-c3655c20beb0
+status: test
+description: Base event match for the shared rule 'Repeated Connections to One File-Sharing
+  Host'. On its own it is not the alert; the correlation document carries the threshold and
+  the actor list.
+author: WinstonRedGuard -- sigma plugin observed rules
+date: '2025-03-14'
+modified: '2026-09-30'
+related:
+- id: 02450934-9742-5d77-a854-5332f29a4deb
+  type: merged
+- id: 3a419e63-8b87-52b2-8d6c-737487faf742
+  type: merged
+- id: fcb8d015-f3b1-5c98-b66e-fca5821fb993
+  type: merged
+- id: 4de4546f-b08a-5b0b-a017-6d7a1fed2152
+  type: merged
+- id: 5513072e-a8ee-56cf-a9bc-e8edb29bacfa
+  type: merged
+- id: 998e8128-509b-5337-b885-14a980828947
+  type: merged
+- id: 59097843-fef0-5cab-a5c2-4a64921fb1b5
+  type: merged
+- id: 548abbf2-b176-5f88-a3bf-371fd47422f3
+  type: merged
+- id: 1707f599-cc25-5b87-b7c6-86bcaed942ca
+  type: merged
+- id: dac629d0-ecb2-567c-a7b8-eb909510312a
+  type: merged
+- id: 4de06249-8c4f-5330-84f6-fad1a27c8aa4
+  type: merged
+- id: e028bab0-8943-5829-9159-a9a867f0e147
+  type: merged
+- id: 1a9a728c-5333-52b2-89de-091b99e2d675
+  type: merged
+- id: 0904bcd4-26f6-5d95-b9d4-5bb6989ba889
+  type: merged
+logsource:
+  category: network_connection
+  product: windows
+detection:
+  selection_exfil_host:
+    DestinationHostname|contains:
+    - mega.nz
+    - anonfiles.com
+    - transfer.sh
+    - send.bitwarden.com
+    - file.io
+  condition: selection_exfil_host
+level: informational
+tags:
+- attack.t1567
+- attack.t1567.002

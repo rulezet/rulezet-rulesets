@@ -1,0 +1,32 @@
+title: Process Execution from SYSVOL via GPO Task
+id: e8a12904-712c-4c12-912a-385012dc8f91
+status: experimental
+description: Detects processes spawned directly from the Active Directory SYSVOL share or executing known PAYLOAD ransomware artifacts (killer.exe, kill.exe, README-payload.txt).
+references:
+    - https://securelist.com/tr/payload-ransomware-via-group-policy/121335/
+author: Dragon-ThreatResearchHQ
+date: 2026-09-24
+tags:
+    - attack.execution
+    - attack.lateral_movement
+    - attack.t1053.005
+    - attack.t1484.001
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_sysvol:
+        CommandLine|contains:
+            - '\SYSVOL\'
+        CommandLine|endswith:
+            - '.exe'
+            - '.bat'
+    selection_artifacts:
+        CommandLine|contains:
+            - 'killer.exe'
+            - 'kill.exe'
+            - 'README-payload.txt'
+    condition: selection_sysvol or selection_artifacts
+falsepositives:
+    - Legitimate administrative startup scripts published in SYSVOL (verify parent process and signature)
+level: high

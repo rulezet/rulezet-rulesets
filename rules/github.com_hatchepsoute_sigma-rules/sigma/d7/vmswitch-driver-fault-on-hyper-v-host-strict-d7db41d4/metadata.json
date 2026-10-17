@@ -1,0 +1,26 @@
+{
+  "uuid": "d7db41d4-f0a3-48d6-9427-9a36acb9450a",
+  "title": "VMSwitch Driver Fault on Hyper-V Host - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Windows Error Reporting event naming vmswitch.sys on a Hyper-V host, a high-priority fault pattern compatible with attempted CVE-2026-57092 exploitation. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte un événement Windows Error Reporting citant vmswitch.sys sur un hôte Hyper-V, anomalie prioritaire compatible avec une tentative d'exploitation de CVE-2026-57092. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.privilege-escalation",
+    "attack.t1068",
+    "cve.2026-57092"
+  ],
+  "attack_techniques": [
+    "T1068"
+  ],
+  "cve": [
+    "CVE-2026-57092"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771476"
+}

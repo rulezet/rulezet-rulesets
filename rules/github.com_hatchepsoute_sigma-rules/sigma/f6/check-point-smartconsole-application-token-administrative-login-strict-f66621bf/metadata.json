@@ -1,0 +1,27 @@
+{
+  "uuid": "f66621bf-9558-4b05-84f3-77abb8e0b226",
+  "title": "Check Point SmartConsole Application Token Administrative Login - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a successful SmartConsole administrative login using an application token from an untrusted source, consistent with CVE-2026-16232 exploitation. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte une connexion administrative SmartConsole réussie par jeton applicatif depuis une source non approuvée, compatible avec CVE-2026-16232. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.privilege-escalation",
+    "attack.t1078",
+    "cve.2026-16232"
+  ],
+  "attack_techniques": [
+    "T1078"
+  ],
+  "cve": [
+    "CVE-2026-16232"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771424"
+}

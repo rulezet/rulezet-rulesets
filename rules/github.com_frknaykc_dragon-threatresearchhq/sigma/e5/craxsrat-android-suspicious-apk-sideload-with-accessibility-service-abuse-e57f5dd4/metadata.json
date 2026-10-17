@@ -1,0 +1,25 @@
+{
+  "uuid": "e57f5dd4-bec5-4e6b-8617-1bdbbedfc4f4",
+  "title": "CraxsRAT Android - Suspicious APK Sideload with Accessibility Service Abuse",
+  "format": "sigma",
+  "author": "Dragon-ThreatResearchHQ",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects potential CraxsRAT Android RAT activity based on sideloaded APK patterns\nwith Accessibility Service abuse observed in the Malaysia 2024 campaign.\nCraxsRAT impersonates Malaysian consumer brands (food, retail, delivery) and\nwas found in 190+ unique samples. Typical attack timeline: T+5min credential theft,\nT+20min unauthorized bank transfer.\nSource: Group-IB - Beware CraxsRAT: Android Remote Access malware strikes in Malaysia (2024-07-31)\n",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial_access",
+    "attack.t1476",
+    "attack.credential_access",
+    "attack.t1417.001",
+    "attack.collection",
+    "attack.t1513"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771232"
+}

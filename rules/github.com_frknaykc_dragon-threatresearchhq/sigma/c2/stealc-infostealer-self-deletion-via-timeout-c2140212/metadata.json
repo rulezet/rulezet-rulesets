@@ -1,0 +1,23 @@
+{
+  "uuid": "c2140212-23f8-47a8-8751-6e3323379221",
+  "title": "Stealc Infostealer Self Deletion via Timeout",
+  "format": "sigma",
+  "author": "Dragon Threat Intelligence",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects Stealc infostealer self-deletion commands spawned via cmd.exe utilizing the timeout command to delete its payload from temporary directories.",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.defense_evasion",
+    "attack.t1070.004"
+  ],
+  "attack_techniques": [
+    "T1070.004"
+  ],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771238"
+}

@@ -1,0 +1,28 @@
+{
+  "uuid": "4b5fa27c-0a24-4b32-9e52-a1285b439a6b",
+  "title": "External macOS Screen Sharing Access - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Alerts when a firewall allows an external source to connect to a destination on TCP port 5900, the standard macOS Screen Sharing port. This shows external exposure or access and may precede CVE-2026-65400 exploitation, but it does not prove an authentication bypass or host compromise. SOC L1 should confirm that the destination is a Mac with Screen Sharing enabled, validate whether the source is an approved support or VPN address, check patch status, and correlate with Screen Sharing and endpoint process activity.\nDéclenche une alerte lorsqu’un pare-feu autorise une source externe à se connecter à une destination sur le port TCP 5900, port standard de Screen Sharing sur macOS. Cela montre une exposition ou un accès externe et peut précéder une exploitation de la CVE-2026-65400, mais ne prouve ni un contournement de l’authentification ni une compromission de l’hôte. Le SOC L1 doit confirmer que la destination est un Mac sur lequel Screen Sharing est activé, vérifier si la source est une adresse de support ou de VPN approuvée, contrôler l’état des correctifs et corréler avec l’activité Screen Sharing et les processus du terminal.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1133",
+    "attack.t1210",
+    "cve.2026-65400"
+  ],
+  "attack_techniques": [
+    "T1133",
+    "T1210"
+  ],
+  "cve": [
+    "CVE-2026-65400"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771474"
+}

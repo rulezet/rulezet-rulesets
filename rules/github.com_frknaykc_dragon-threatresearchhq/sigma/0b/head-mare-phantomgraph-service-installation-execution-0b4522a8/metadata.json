@@ -1,0 +1,26 @@
+{
+  "uuid": "0b4522a8-5ad3-40e6-b9e5-d715ab6df42b",
+  "title": "Head Mare PhantomGraph Service Installation & Execution",
+  "format": "sigma",
+  "author": "Dragon-ThreatResearchHQ",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects service creation or command execution referencing Head Mare's PhantomGraph modules SysExcSvc and SysReadSvc or TrueConf installer tampering.",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.command_and_control",
+    "attack.t1543.003",
+    "attack.t1102.002"
+  ],
+  "attack_techniques": [
+    "T1102.002",
+    "T1543.003"
+  ],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771236"
+}

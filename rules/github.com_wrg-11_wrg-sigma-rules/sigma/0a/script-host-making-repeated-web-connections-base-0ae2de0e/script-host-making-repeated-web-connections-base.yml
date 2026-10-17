@@ -1,0 +1,37 @@
+title: Script Host Making Repeated Web Connections (base)
+name: wrg_6a4307542696575c
+id: 6a430754-2696-575c-b2e8-e1e24cc62953
+status: test
+description: Base event match for the shared rule 'Script Host Making Repeated Web Connections'.
+  On its own it is not the alert; the correlation document carries the threshold and the actor
+  list.
+author: WinstonRedGuard -- sigma plugin observed rules
+date: '2026-05-18'
+modified: '2026-09-30'
+related:
+- id: 53d1b353-e232-59ea-b873-9df419eac70a
+  type: merged
+- id: 7591b320-62a5-5682-869a-6c304ce0ddc2
+  type: merged
+- id: 9b77e269-9a4c-5224-927e-93d344524a26
+  type: merged
+logsource:
+  category: network_connection
+  product: windows
+detection:
+  selection_c2_http:
+    DestinationPort:
+    - 80
+    - 443
+    - 8080
+    - 8443
+    Image|endswith:
+    - \powershell.exe
+    - \cmd.exe
+    - \wscript.exe
+    - \mshta.exe
+    - \rundll32.exe
+  condition: selection_c2_http
+level: informational
+tags:
+- attack.t1071

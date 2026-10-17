@@ -1,0 +1,23 @@
+{
+  "uuid": "0418052f-5116-43e0-a632-b3740cf60a72",
+  "title": "Black Basta AuKill BYOVD Process Termination",
+  "format": "sigma",
+  "author": "Dragon Threat Intelligence",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects AuKill BYOVD driver loader or process terminating major EDR agents associated with Black Basta ransomware operations.",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.defense_evasion",
+    "attack.t1562.001"
+  ],
+  "attack_techniques": [
+    "T1562.001"
+  ],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771241"
+}

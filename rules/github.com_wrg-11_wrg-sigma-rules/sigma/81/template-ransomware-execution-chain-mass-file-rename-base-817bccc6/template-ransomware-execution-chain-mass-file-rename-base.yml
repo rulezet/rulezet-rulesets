@@ -1,0 +1,22 @@
+title: Template -- Ransomware execution chain -- mass file rename (base)
+name: t1486_mass_file_rename_base
+id: 96994bf5-0e59-5023-8b73-f47ed9fcabc3
+status: experimental
+description: Base event match for the ransomware-chain correlation below -- a file
+  rename to an unusual extension alone is not the alert.
+author: WinstonRedGuard -- sigma plugin canonical templates
+date: '2026-07-29'
+logsource:
+  category: file_event
+  product: windows
+detection:
+  selection_encrypted_extension:
+    TargetFilename|endswith:
+    - .locked
+    - .encrypted
+    - .crypt
+    - .enc
+  condition: selection_encrypted_extension
+level: informational
+tags:
+- attack.t1486

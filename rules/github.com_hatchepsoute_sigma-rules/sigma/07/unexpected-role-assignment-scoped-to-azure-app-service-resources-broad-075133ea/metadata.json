@@ -1,0 +1,28 @@
+{
+  "uuid": "075133ea-3a6f-4822-b1be-89c32f31f384",
+  "title": "Unexpected Role Assignment Scoped to Azure App Service Resources - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a new directory role or Azure RBAC role assignment scoped to Azure App Service (Microsoft.Web/sites or serverfarms) resources, consistent with the privilege escalation impact described for CVE-2026-58630. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte une nouvelle attribution de rôle Azure RBAC ou de répertoire ciblant des ressources Azure App Service (Microsoft.Web/sites ou serverfarms), en cohérence avec l'élévation de privilèges décrite pour CVE-2026-58630. Cette règle vise la conséquence probable décrite par MSRC, aucune chaîne d'exploitation publique n'étant disponible pour cette CVE au moment de la rédaction. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.privilege-escalation",
+    "attack.t1098",
+    "attack.t1484",
+    "cve.2026-58630"
+  ],
+  "attack_techniques": [
+    "T1098",
+    "T1484"
+  ],
+  "cve": [
+    "CVE-2026-58630"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771432"
+}

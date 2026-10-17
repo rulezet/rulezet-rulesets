@@ -1,0 +1,36 @@
+{
+  "uuid": "3c50d12b-c9a6-4e5c-b3b6-b7369176d1f2",
+  "title": "IIS or PHP on Windows spawning command shell after WordPress wp2shell RCE chain - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects IIS, PHP-CGI or PHP runtime processes on Windows spawning command shells or common post-exploitation tools, consistent with command execution through the plugin webshell dropped after CVE-2026-63030 / CVE-2026-60137 (wp2shell) exploitation on Windows/IIS-hosted WordPress. Confirmation signal on a different surface than the web-layer rule. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte IIS, php-cgi.exe ou php.exe lançant cmd.exe, PowerShell ou des outils de post-exploitation sur Windows, cohérent avec l'exécution de commande via le webshell plugin déposé après exploitation de CVE-2026-63030 / CVE-2026-60137 (wp2shell) sur un WordPress hébergé sous Windows/IIS. Couvre l'angle mort des hébergements Windows non couvert par la règle Linux. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059.001",
+    "attack.t1059.003",
+    "attack.persistence",
+    "attack.t1505.003",
+    "attack.command-and-control",
+    "attack.t1105",
+    "cve.2026-63030",
+    "cve.2026-60137"
+  ],
+  "attack_techniques": [
+    "T1059.001",
+    "T1059.003",
+    "T1105",
+    "T1505.003"
+  ],
+  "cve": [
+    "CVE-2026-60137",
+    "CVE-2026-63030"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771436"
+}

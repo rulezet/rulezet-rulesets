@@ -1,0 +1,26 @@
+{
+  "uuid": "92c3929a-69a2-4773-9dfe-0f596ca3bfce",
+  "title": "Mythic Apollo Named Pipe or Mesh Activity",
+  "format": "sigma",
+  "author": "Dragon-ThreatResearchHQ",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects command-line parameters or process execution referencing default Mythic Apollo named pipes and mesh communication endpoints.",
+  "source": "https://github.com/frknaykc/Dragon-ThreatResearchHQ",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.command_and_control",
+    "attack.t1572",
+    "attack.lateral_movement",
+    "attack.t1021.002"
+  ],
+  "attack_techniques": [
+    "T1021.002",
+    "T1572"
+  ],
+  "cve": [],
+  "created_at": "2026-10-10",
+  "last_modified": "2026-10-10",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771234"
+}

@@ -1,0 +1,26 @@
+{
+  "uuid": "20cd3d1c-79a7-4fb0-bba8-022e72d31c67",
+  "title": "Successful SharePoint Forged JWT Authentication Bypass - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Alerts when a SharePoint application programming interface endpoint returns a successful HTTP status to a Bearer token whose JSON Web Token header declares the unsigned none algorithm. This combination is consistent with a successful CVE-2026-55040 authentication bypass and is high confidence, but an authorized test token or incorrect reverse-proxy parsing must be excluded. SOC L1 should preserve and decode the raw token header, verify the requested endpoint and response status, identify the source IP address and user agent, review actions tied to the request identifier, and escalate if the request was not authorized testing.\nDéclenche une alerte lorsqu’un point de terminaison de l’interface de programmation SharePoint renvoie un statut HTTP de succès à un jeton Bearer dont l’en-tête JSON Web Token déclare l’algorithme non signé none. Cette combinaison est compatible avec un contournement réussi de l’authentification par la CVE-2026-55040 et présente un niveau de confiance élevé, mais un jeton de test autorisé ou une analyse incorrecte par le proxy inverse doivent être exclus. Le SOC L1 doit conserver et décoder l’en-tête brut du jeton, vérifier le point de terminaison demandé et le statut de la réponse, identifier l’adresse IP source et l’agent utilisateur, examiner les actions liées à l’identifiant de requête et escalader si la requête ne correspond pas à un test autorisé.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "cve.2026-55040"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2026-55040"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771453"
+}

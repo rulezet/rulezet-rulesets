@@ -1,0 +1,29 @@
+{
+  "uuid": "df5c349a-9e7b-4383-9b1f-c5280cd17ffb",
+  "title": "Svchost Executable Running Outside System32 On Managed Endpoint - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a process named svchost.exe executing outside the legitimate Windows system directories, consistent with the malicious binary dropped in user Documents folders after N-able N-central authentication bypass CVE-2026-18556/CVE-2026-18577. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDetecte un processus nomme svchost.exe execute en dehors des repertoires systeme Windows legitimes. Les intrusions documentees liees a CVE-2026-18556/CVE-2026-18577 deposent un binaire nomme svchost.exe dans le dossier Documents de l'utilisateur sur les endpoints geres, apres pivot depuis le serveur N-central compromis via Take Control. Le veritable svchost.exe legitime de Windows s'execute uniquement depuis C:\\Windows\\System32 ou C:\\Windows\\SysWOW64 : toute autre localisation est un signal fort de mascarade, independamment de cette campagne specifique. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.t1036",
+    "attack.t1036.005",
+    "cve.2026-18556",
+    "cve.2026-18577"
+  ],
+  "attack_techniques": [
+    "T1036",
+    "T1036.005"
+  ],
+  "cve": [
+    "CVE-2026-18556",
+    "CVE-2026-18577"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771398"
+}

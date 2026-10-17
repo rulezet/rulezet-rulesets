@@ -1,0 +1,22 @@
+{
+  "uuid": "640b4c76-0c16-4721-ba2f-f0e81e675122",
+  "title": "Iran-nexus Tortoiseshell (Imperial Kitten / TA456) recruitment-deception cluster — T1684.001 (base)",
+  "format": "sigma",
+  "author": "WinstonRedGuard -- sigma plugin observed rules",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Base event match for Breach intel signature for actor iran_nexus_tortoiseshell, MITRE technique T1684.001. Derived from observed incident reporting (see references); the correlation document carries the alert threshold.",
+  "source": "https://github.com/WRG-11/wrg-sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.t1684.001"
+  ],
+  "attack_techniques": [
+    "T1684.001"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771486"
+}

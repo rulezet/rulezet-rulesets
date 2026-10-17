@@ -1,0 +1,28 @@
+title: LAPSUS$ — T1556 (base)
+id: 7753566a-7b67-5fab-99ee-d9a4761cb177
+name: wrg_7753566a7b675fab
+status: test
+description: Breach intel signature for actor lapsus, MITRE technique T1556. Derived from observed incident reporting; see references.
+author: WinstonRedGuard -- sigma plugin observed rules
+date: '2026-05-10'
+logsource:
+  product: windows
+  service: security
+detection:
+  selection_auth_mod:
+    EventID:
+    - 4670
+    - 4738
+    - 4720
+    ObjectName|contains:
+    - MFA
+    - MultiFactor
+    - Authenticator
+  condition: selection_auth_mod
+level: high
+tags:
+- attack.t1556
+- wrg.observed
+- wrg.observed.actor.lapsus
+- wrg.severity.high
+- wrg.correlation

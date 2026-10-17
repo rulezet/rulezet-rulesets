@@ -1,0 +1,26 @@
+{
+  "uuid": "933062c6-ec76-45f1-8939-8ead6a676b00",
+  "title": "Certificate Services Outbound SMB or LDAP Connection",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the Windows Certificate Services process (certsrv.exe) initiating an outbound\nnetwork connection on port 445 (SMB) or 389 (LDAP) to a non-DC host. This behaviour is\ninherently suspicious: under normal operation the CA resolves subject identities via local\nRPC against the domain and never initiates outbound SMB or LDAP connections to arbitrary\nhosts. Any such connection indicates the CA is being coerced into performing a remote\nidentity lookup against an attacker-controlled host.\n\nThe most direct known trigger is the CA chase fallback (EDITF_ENABLECHASECLIENTDC) where\na requester-supplied 'cdc' attribute causes the CA to open SMB and LDAP to a specified\naddress. CVE-2026-54121 (Certighost) exploits this path to redirect the CA to rogue LSA\nand LDAP services that return a DC's identity, resulting in a forged DC certificate.\nThis rule is not limited to Certighost — any future vulnerability or misconfiguration\nthat causes certsrv.exe to make outbound SMB or LDAP connections is covered.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.privilege-escalation",
+    "attack.credential-access",
+    "attack.t1649"
+  ],
+  "attack_techniques": [
+    "T1649"
+  ],
+  "cve": [
+    "CVE-2026-54121"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771378"
+}

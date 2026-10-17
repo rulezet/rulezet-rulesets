@@ -1,0 +1,22 @@
+{
+  "uuid": "65cc9783-c9ea-47ea-9bba-60960e306437",
+  "title": "Miasma npm worm -- T1195.002 gyp-rebuild step (base)",
+  "format": "sigma",
+  "author": "WinstonRedGuard -- sigma plugin observed rules (derived from breach corpus)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Base event match for the Miasma binding.gyp correlation below -- a node-gyp rebuild/configure step spawned by an npm-family package manager, on its own, is not the alert.",
+  "source": "https://github.com/WRG-11/wrg-sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.t1195.002"
+  ],
+  "attack_techniques": [
+    "T1195.002"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771500"
+}

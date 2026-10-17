@@ -1,0 +1,26 @@
+{
+  "uuid": "fe1de808-5ea4-4008-884d-5d92eedadbf2",
+  "title": "vCenter Appliance Outbound SSH to External Destination - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Alerts when a firewall allows SSH traffic from an asset identified as vCenter or VMware management to an external destination. This is an early-warning signal for reverse SSH persistence, but it does not by itself prove compromise because approved vendor support, backup, or export workflows may use SSH. SOC L1 should validate the source asset role and destination ownership, confirm that the connection is approved, review transferred bytes and session duration, and correlate with root processes, suspicious syslog children, or new persistence on the appliance.\nDéclenche une alerte lorsqu’un pare-feu autorise du trafic SSH depuis un actif identifié comme vCenter ou infrastructure de gestion VMware vers une destination externe. Il s’agit d’un signal précoce de persistance par reverse SSH, mais il ne prouve pas à lui seul une compromission, car des opérations approuvées de support fournisseur, de sauvegarde ou d’export peuvent utiliser SSH. Le SOC L1 doit valider le rôle de l’actif source et le propriétaire de la destination, confirmer que la connexion est approuvée, examiner le volume d’octets transférés et la durée de la session, puis corréler avec les processus root, les processus enfants suspects de syslog ou une nouvelle persistance sur l’appliance.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.command-and-control",
+    "attack.t1090",
+    "attack.t1572",
+    "cve.2026-59310"
+  ],
+  "attack_techniques": [
+    "T1090",
+    "T1572"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771417"
+}

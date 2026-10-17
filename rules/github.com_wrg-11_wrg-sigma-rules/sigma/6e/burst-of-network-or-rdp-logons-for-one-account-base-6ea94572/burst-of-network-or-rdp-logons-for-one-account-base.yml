@@ -1,0 +1,57 @@
+title: Burst of Network or RDP Logons for One Account (base)
+name: wrg_cbfc4deaf9fa5a47
+id: cbfc4dea-f9fa-5a47-b349-3ea823d02b44
+status: test
+description: Base event match for the shared rule 'Burst of Network or RDP Logons for One
+  Account'. On its own it is not the alert; the correlation document carries the threshold
+  and the actor list.
+author: WinstonRedGuard -- sigma plugin observed rules
+date: '2025-03-14'
+modified: '2026-09-30'
+related:
+- id: 541c9329-ea0d-5f4a-b8e2-5499a8402f15
+  type: merged
+- id: 74454a20-763d-5183-a70d-a9d1b14b398e
+  type: merged
+- id: 990e144c-4ea5-59a9-9785-83b779c562b5
+  type: merged
+logsource:
+  product: windows
+  service: security
+detection:
+  selection_logon:
+    EventID:
+    - 4624
+    - 4625
+    LogonType:
+    - 3
+    - 10
+  filter_service_accounts:
+    TargetUserName|startswith: svc_
+  # false-positive fix (first tuning cycle): legitimate admin
+  # interactive RDP (LogonType 10) tripped the rule). Authorized
+  # admin operators routinely access servers via RDP for maintenance;
+  # the rule fired on legit_rdp_logon (admin_dave / LogonType 10).
+  #
+  # Narrow exclusion (chosen over a broader filter):
+  # exclude interactive RDP (LogonType 10) by admin-prefixed accounts.
+  # Filter requires BOTH conditions (selection-shape: multi-clause
+  # within one filter block = AND).
+  #
+  # A logon built from selection_logon's first values (EventID=4624,
+  # LogonType=3, no TargetUserName) does NOT match LogonType=10, so the
+  # filter does not suppress the rule's basic positive case.
+  #
+  # Known tradeoff: the filter is a SINGLE-EVENT precision narrow. The
+  # lapsus actor signature is multi-host admin-credential reuse within
+  # a short window -- proper detection requires correlation (count()
+  # by account across hosts over time). The correlation below counts
+  # events per account but does not require distinct hosts; the filter
+  # only keeps benign admin RDP logons out of that count.
+  filter_legit_admin_interactive_rdp:
+    LogonType: 10
+    TargetUserName|startswith: admin_
+  condition: selection_logon and not filter_service_accounts and not filter_legit_admin_interactive_rdp
+level: informational
+tags:
+- attack.t1078

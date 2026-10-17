@@ -1,0 +1,29 @@
+{
+  "uuid": "f8aff314-6de7-4801-9c7d-88ddc8f7389a",
+  "title": "High confidence Citrix NetScaler CitrixBleed memory overread via oversized Host header - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the CVE-2023-4966 CitrixBleed exploitation primitive: a GET request to either the IdP or RP NetScaler Gateway/AAA OpenID Connect Discovery endpoint carrying an abnormally long Host header, or a response from that same endpoint far larger than the legitimate discovery document, consistent with a buffer overread in the nsppe binary leaking uninitialized memory including valid NSC_AAAC session cookies. No legitimate client or DNS-resolvable hostname produces a Host header anywhere near this length. Also matches the HTTP/2 \":authority\" pseudo-header when a log pipeline captures it separately from Host. SOC L1 should verify the source, affected host, user, process or request fields, timing, and related activity.\nDétecte la primitive d'exploitation de CVE-2023-4966 (CitrixBleed) : une requête GET vers l'endpoint OpenID Connect Discovery IdP ou RP de Citrix NetScaler Gateway/AAA avec un en-tête Host anormalement long, ou une réponse de ce même endpoint bien plus volumineuse que le document de découverte légitime, cohérent avec une lecture hors limites dans le binaire nsppe qui fuit de la mémoire non initialisée incluant des cookies de session NSC_AAAC valides. Aucun client légitime ni nom d'hôte résolvable en DNS ne produit un en-tête Host de cette longueur. Couvre également le pseudo-en-tête HTTP/2 \":authority\" lorsqu'un pipeline de logs le capture séparément du champ Host. Le SOC L1 doit vérifier la source, l’hôte affecté, l’utilisateur, les champs de processus ou de requête, la chronologie et les activités associées.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.credential-access",
+    "attack.t1190",
+    "attack.t1550.004",
+    "cve.2023-4966"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1550.004"
+  ],
+  "cve": [
+    "CVE-2023-4966"
+  ],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771452"
+}

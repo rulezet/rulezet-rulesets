@@ -1,0 +1,26 @@
+{
+  "uuid": "9a4fb3bb-21be-4a53-affd-45ca7aaeaa25",
+  "title": "Suspicious Cross-User Process Spawn",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects suspicious spawning of a process under a different user context than the parent process.\nProcesses such as notepad.exe, calculator etc. are generally spawned under the same user context and\nalso they are often targeted as sacrificial process or decoy process to check successful privilege escalation.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.privilege-escalation",
+    "attack.stealth",
+    "attack.t1055",
+    "attack.t1134"
+  ],
+  "attack_techniques": [
+    "T1055",
+    "T1134"
+  ],
+  "cve": [],
+  "created_at": "2026-10-16",
+  "last_modified": "2026-10-16",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771363"
+}

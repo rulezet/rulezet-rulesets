@@ -1,0 +1,27 @@
+title: Mythic Apollo Named Pipe or Mesh Activity
+id: 61fa3829-0bc9-47aa-a631-289cf0012ba4
+status: experimental
+description: Detects command-line parameters or process execution referencing default Mythic Apollo named pipes and mesh communication endpoints.
+references:
+    - https://github.com/MythicAgents/apollo
+author: Dragon-ThreatResearchHQ
+date: 2024-05-20
+modified: 2026-03-01
+tags:
+    - attack.command_and_control
+    - attack.t1572
+    - attack.lateral_movement
+    - attack.t1021.002
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_pipe:
+        CommandLine|contains:
+            - 'apollo_smb'
+            - 'mythic_mesh'
+            - '\\pipe\apollo'
+    condition: selection_pipe
+falsepositives:
+    - Unlikely outside of authorized red team or adversary emulation engagements.
+level: high

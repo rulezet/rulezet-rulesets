@@ -1,0 +1,23 @@
+title: Iran-nexus Tortoiseshell (Imperial Kitten / TA456) recruitment-deception cluster
+  — T1585 (base)
+name: wrg_7b41f2029401532d
+id: 7b41f202-9401-532d-a625-2d86380623d5
+status: test
+description: Base event match for Breach intel signature for actor iran_nexus_tortoiseshell,
+  MITRE technique T1585. Derived from observed incident reporting (see references);
+  the correlation document carries the alert threshold.
+author: WinstonRedGuard -- sigma plugin observed rules
+date: '2021-07-08'
+logsource:
+  product: windows
+  service: security
+detection:
+  selection_anomalous_account_creation_burst:
+    EventID:
+    - 4720
+    - 4722
+    - 4738
+  condition: selection_anomalous_account_creation_burst
+level: informational
+tags:
+- attack.t1585

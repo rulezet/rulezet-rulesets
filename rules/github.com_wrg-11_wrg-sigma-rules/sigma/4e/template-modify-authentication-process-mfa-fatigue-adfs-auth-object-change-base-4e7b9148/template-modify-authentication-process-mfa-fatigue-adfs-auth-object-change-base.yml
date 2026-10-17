@@ -1,0 +1,25 @@
+title: Template -- Modify Authentication Process (MFA fatigue / ADFS) -- auth object change (base)
+name: t1556_mfa_auth_mod_base
+id: 1013ba3d-c827-5ee3-8604-3c73daad1ed1
+status: experimental
+description: Base event match for the T1556 MFA-fatigue burst correlation below --
+  a single MFA/auth object modification, on its own, is not the alert.
+author: WinstonRedGuard -- sigma plugin canonical templates
+date: '2026-05-21'
+logsource:
+  category: authentication
+  product: windows
+detection:
+  selection_auth_mod:
+    EventID:
+    - 4670
+    - 4738
+    - 4720
+    ObjectName|contains:
+    - MFA
+    - MultiFactor
+    - Authenticator
+  condition: selection_auth_mod
+level: informational
+tags:
+- attack.t1556
