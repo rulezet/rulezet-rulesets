@@ -1,0 +1,28 @@
+{
+  "uuid": "3bab612b-0650-41ff-8fb1-952dcd5cd2b3",
+  "title": "HackTool - Defendnot Default Scheduled Task Activity",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the default scheduled task activity of the hacktool Defendnot, which is used to disable Windows Defender Security.\nIt abuses Microsoft's undocumented WSC API to register itself as a fake antivirus product, allowing it to disable Windows Defender.\nDuring installation, Defendnot creates a scheduled task named 'defendnot' with the argument '--from-autorun' for persistence.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.persistence",
+    "attack.privilege-escalation",
+    "attack.defense-impairment",
+    "attack.t1053.005",
+    "attack.t1685"
+  ],
+  "attack_techniques": [
+    "T1053.005",
+    "T1685"
+  ],
+  "cve": [],
+  "created_at": "2026-10-23",
+  "last_modified": "2026-10-23",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771544"
+}

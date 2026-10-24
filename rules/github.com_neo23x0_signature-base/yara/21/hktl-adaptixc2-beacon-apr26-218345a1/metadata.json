@@ -1,0 +1,19 @@
+{
+  "uuid": "218345a1-fbb6-40fb-8296-4dd0db882ade",
+  "title": "HKTL_AdaptixC2_Beacon_Apr26",
+  "format": "yara",
+  "author": "The Hunters Ledger",
+  "license": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "license_verified": false,
+  "description": "Detects the Windows beacon of the AdaptixC2 post-exploitation framework by its stock Itanium-ABI RTTI type names and default HTTP heartbeat header. Matches an unmodified build regardless of operator.",
+  "source": "https://github.com/Neo23x0/signature-base",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-10-17",
+  "last_modified": "2026-10-17",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771510"
+}

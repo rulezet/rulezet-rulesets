@@ -1,0 +1,29 @@
+{
+  "uuid": "170d4c90-ad3f-40c7-8267-f3e6e0a9a248",
+  "title": "HackTool - GoldenDMSA Execution",
+  "format": "sigma",
+  "author": "Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects execution of GoldenDMSA hacktool used for Directory Service Account manipulation.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.privilege-escalation",
+    "attack.t1098",
+    "attack.credential-access",
+    "attack.t1110.001",
+    "attack.t1558.003"
+  ],
+  "attack_techniques": [
+    "T1098",
+    "T1110.001",
+    "T1558.003"
+  ],
+  "cve": [],
+  "created_at": "2026-10-23",
+  "last_modified": "2026-10-23",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771548"
+}

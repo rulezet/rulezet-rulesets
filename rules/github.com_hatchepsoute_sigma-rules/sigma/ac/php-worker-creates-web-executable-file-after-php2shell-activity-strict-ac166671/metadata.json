@@ -1,0 +1,26 @@
+{
+  "uuid": "ac166671-bdcd-421f-b451-83bddd196685",
+  "title": "PHP Worker Creates Web Executable File After PHP2Shell Activity - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a PHP or web-server worker creating a PHP-family executable file in a web root or temporary directory. This is a high-confidence post-exploitation signal consistent with a PHP webshell drop after PHP2Shell, but it does not identify the initial vulnerability; SOC L1 should verify deployment activity, file content and hash, owner, process lineage, and preceding web requests.\nDétecte un worker PHP ou un serveur web qui crée un fichier exécutable de la famille PHP dans un web root ou un répertoire temporaire. Il s’agit d’un signal post-exploitation à haute confiance cohérent avec le dépôt d’un webshell PHP après PHP2Shell, mais il n’identifie pas la vulnérabilité initiale ; le SOC L1 doit vérifier les déploiements, le contenu et le hash du fichier, son propriétaire, la chaîne de processus et les requêtes web précédentes.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.t1505.003",
+    "attack.execution",
+    "cve.2026-109618",
+    "cve.2026-109619"
+  ],
+  "attack_techniques": [
+    "T1505.003"
+  ],
+  "cve": [],
+  "created_at": "2026-10-23",
+  "last_modified": "2026-10-23",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771553"
+}

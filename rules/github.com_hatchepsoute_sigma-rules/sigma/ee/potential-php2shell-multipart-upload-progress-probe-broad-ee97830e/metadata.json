@@ -1,0 +1,25 @@
+{
+  "uuid": "ee97830e-cd85-4224-b40f-1bb80f2c57af",
+  "title": "Potential PHP2Shell Multipart Upload Progress Probe - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects an unauthenticated POST request using multipart form data together with PHP upload-progress fields, a pattern consistent with public PHP2Shell research. This signal is an early warning and does not prove exploitation; SOC L1 should verify the PHP version, request sequence, source reputation, response codes, and nearby worker or process events.\nDétecte une requête POST non authentifiée utilisant des données multipart avec des champs de progression d’upload PHP, un motif cohérent avec les recherches publiques sur PHP2Shell. Ce signal constitue un avertissement précoce et ne prouve pas une exploitation ; le SOC L1 doit vérifier la version de PHP, la séquence de requêtes, la réputation de la source, les codes de réponse et les événements proches concernant le worker ou les processus.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "cve.2026-109618",
+    "cve.2026-109619"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [],
+  "created_at": "2026-10-23",
+  "last_modified": "2026-10-23",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771556"
+}

@@ -1,0 +1,27 @@
+{
+  "uuid": "559d307c-defb-40da-97ee-acf8f173005f",
+  "title": "Potential PHP2Shell Serialized POST Probe - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects an HTTP POST with PHP serialization markers in a URL-encoded request body, a pattern associated with public PHP2Shell proof-of-concept research against application paths that pass attacker-controlled data to unserialize(). The signal is application-dependent and does not confirm exploitation; SOC L1 should verify the endpoint, request frequency, response errors, PHP logs, and any subsequent child process or file activity.\nDétecte une requête HTTP POST contenant des marqueurs de sérialisation PHP dans un corps encodé pour une URL, un motif associé aux recherches publiques PHP2Shell visant des chemins applicatifs qui transmettent des données contrôlées par l’attaquant à unserialize(). Le signal dépend de l’application et ne confirme pas une exploitation ; le SOC L1 doit vérifier l’endpoint, la fréquence des requêtes, les erreurs de réponse, les journaux PHP et toute activité ultérieure de processus enfant ou de fichier.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.execution",
+    "attack.t1059",
+    "cve.2026-109619"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1190"
+  ],
+  "cve": [],
+  "created_at": "2026-10-23",
+  "last_modified": "2026-10-23",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771557"
+}

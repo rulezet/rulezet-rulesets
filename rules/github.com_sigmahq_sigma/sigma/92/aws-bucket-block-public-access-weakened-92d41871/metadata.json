@@ -1,0 +1,23 @@
+{
+  "uuid": "92d41871-e896-4511-86b1-a64a852767f4",
+  "title": "AWS Bucket Block Public Access Weakened",
+  "format": "sigma",
+  "author": "Shoban Chiddarth",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the weakening of \"Block Public Access\" setting of S3 buckets in CloudTrail logs.\nMonitoring changes to Block Public Access settings is critical, as attackers may disable these safeguards before exposing a bucket through a public ACL or bucket policy.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.defense-impairment",
+    "attack.t1686.001"
+  ],
+  "attack_techniques": [
+    "T1686.001"
+  ],
+  "cve": [],
+  "created_at": "2026-10-23",
+  "last_modified": "2026-10-23",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771550"
+}

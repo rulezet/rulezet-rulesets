@@ -1,0 +1,27 @@
+{
+  "uuid": "577e2b94-512d-44d0-b189-b4b16df2e718",
+  "title": "Potential KDS Root Key Access on Windows System",
+  "format": "sigma",
+  "author": "Panos Gkatziroulis, Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects potential retrieval of KDS Root Key information from Active Directory for the purpose of conducting a Golden dMSA attack.\nThe Golden dMSA technique attempts to read the Master Root Keys by accessing the object type msKds-ProvRootKey.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.credential-access",
+    "attack.t1003.006",
+    "attack.t1558.003",
+    "attack.t1558.004"
+  ],
+  "attack_techniques": [
+    "T1003.006",
+    "T1558.003",
+    "T1558.004"
+  ],
+  "cve": [],
+  "created_at": "2026-10-23",
+  "last_modified": "2026-10-23",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771541"
+}

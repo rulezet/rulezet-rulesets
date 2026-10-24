@@ -1,0 +1,26 @@
+{
+  "uuid": "5fe7d559-913a-42d5-ad88-494f4763be0c",
+  "title": "Potential PHP2Shell Multipart OOM Probe - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a large multipart POST followed by a server-side error, a pattern consistent with public PHP2Shell OOM research against Apache mod_php. This is a low-confidence network signal because legitimate large uploads and application errors can match; SOC L1 should correlate repeated requests, worker restarts, PHP error logs, response headers, and process activity before escalation.\nDétecte une requête POST multipart volumineuse suivie d’une erreur serveur, un motif cohérent avec les recherches publiques PHP2Shell sur Apache mod_php et la gestion OOM. Il s’agit d’un signal réseau à faible confiance, car des uploads légitimes volumineux et des erreurs applicatives peuvent correspondre ; le SOC L1 doit corréler les requêtes répétées, les redémarrages de workers, les journaux d’erreur PHP, les en-têtes de réponse et l’activité des processus avant toute escalade.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.defense-evasion",
+    "cve.2026-109618",
+    "cve.2026-109619"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [],
+  "created_at": "2026-10-23",
+  "last_modified": "2026-10-23",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771554"
+}
