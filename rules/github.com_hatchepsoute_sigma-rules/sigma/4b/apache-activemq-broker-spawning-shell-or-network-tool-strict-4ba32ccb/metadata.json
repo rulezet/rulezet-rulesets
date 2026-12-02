@@ -1,0 +1,28 @@
+{
+  "uuid": "4ba32ccb-0216-474a-97c0-0659d6113edd",
+  "title": "Apache ActiveMQ Broker Spawning Shell or Network Tool - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects an Apache ActiveMQ broker JVM spawning a shell, interpreter, or network utility, consistent with post-exploitation following CVE-2023-46604 OpenWire deserialization RCE. The process event does not prove the protocol exploit was the cause; SOC L1 should correlate the source connection, broker port, command line, file writes, and Java process ancestry. Approved broker administration and maintenance require documented context.\nDétecte le JVM broker Apache ActiveMQ lançant un shell, un interpréteur ou un outil réseau, comportement compatible avec une post-exploitation après la RCE par désérialisation OpenWire CVE-2023-46604. L'événement de processus ne prouve pas que l'exploitation du protocole est la cause ; le SOC L1 doit corréler la connexion source, le port du broker, la ligne de commande, les écritures de fichiers et l'ascendance Java. L'administration et la maintenance approuvées nécessitent un contexte documenté.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059",
+    "attack.t1105",
+    "cve.2023-46604"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1105"
+  ],
+  "cve": [
+    "CVE-2023-46604"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774981"
+}

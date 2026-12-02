@@ -1,0 +1,29 @@
+{
+  "uuid": "be66c895-4d38-4756-a3e8-9ec9682a329d",
+  "title": "MOVEit Transfer Webshell or Sensitive File Staging - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects MOVEit Transfer web or file activity consistent with LEMURLOOT webshell deployment or sensitive file staging after CVE-2023-34362 exploitation. The signal is high confidence on a MOVEit server but does not prove data theft; SOC L1 should preserve the file, hash it, review IIS/application logs, account activity, and outbound transfer evidence. Approved maintenance remains the main legitimate explanation.\nDétecte une activité web ou fichier MOVEit Transfer compatible avec le dépôt du webshell LEMURLOOT ou la préparation de fichiers sensibles après l'exploitation de la CVE-2023-34362. Le signal est à forte confiance sur un serveur MOVEit mais ne prouve pas une exfiltration ; le SOC L1 doit préserver le fichier, calculer son hash et examiner les journaux IIS/applicatifs, les comptes et les preuves de transfert sortant. Une maintenance approuvée reste la principale explication légitime.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.persistence",
+    "attack.t1505.003",
+    "cve.2023-34362"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1505.003"
+  ],
+  "cve": [
+    "CVE-2023-34362"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774996"
+}

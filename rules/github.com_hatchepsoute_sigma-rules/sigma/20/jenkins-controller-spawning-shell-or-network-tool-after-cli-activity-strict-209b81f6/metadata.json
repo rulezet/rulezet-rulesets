@@ -1,0 +1,28 @@
+{
+  "uuid": "209b81f6-85a5-47d6-a394-66c0e1819e91",
+  "title": "Jenkins Controller Spawning Shell or Network Tool After CLI Activity - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the Jenkins controller JVM or service spawning a shell, interpreter, or network utility, consistent with post-exploitation following CVE-2024-23897. The process event does not prove that the CLI vulnerability caused the activity; SOC L1 should correlate the CLI request, account, command line, file access, and network destination. Approved build steps and administration require documented context.\nDétecte le JVM ou service contrôleur Jenkins lançant un shell, un interpréteur ou un outil réseau, comportement compatible avec une post-exploitation après la CVE-2024-23897. L'événement de processus ne prouve pas que la vulnérabilité CLI est à l'origine de l'activité ; le SOC L1 doit corréler la requête CLI, le compte, la ligne de commande, l'accès aux fichiers et la destination réseau. Les étapes de build et l'administration approuvées nécessitent un contexte documenté.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059",
+    "attack.t1105",
+    "cve.2024-23897"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1105"
+  ],
+  "cve": [
+    "CVE-2024-23897"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774991"
+}

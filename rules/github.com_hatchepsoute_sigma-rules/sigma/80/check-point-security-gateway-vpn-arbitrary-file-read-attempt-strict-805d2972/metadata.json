@@ -1,0 +1,29 @@
+{
+  "uuid": "805d2972-af2e-47db-8f60-8bcacf29a987",
+  "title": "Check Point Security Gateway VPN Arbitrary File Read Attempt - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Check Point VPN or Mobile Access request to the MyCRL endpoint containing path traversal, consistent with CVE-2024-24919 arbitrary file disclosure. The event indicates an exploit attempt but does not prove that sensitive content was returned; SOC L1 should preserve the raw request, response size, source, gateway audit logs, VPN configuration exposure, and patch state. Authorized testing is the main expected false positive.\nDétecte une requête VPN ou Mobile Access Check Point vers l'endpoint MyCRL contenant un traversal de chemin, comportement compatible avec la divulgation arbitraire de fichiers CVE-2024-24919. L'événement indique une tentative d'exploitation mais ne prouve pas qu'un contenu sensible a été retourné ; le SOC L1 doit préserver la requête brute, la taille de réponse, la source, les journaux d'audit gateway, l'exposition de la configuration VPN et l'état des correctifs. Un test autorisé est le principal faux positif attendu.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.credential-access",
+    "attack.t1552.001",
+    "cve.2024-24919"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1552.001"
+  ],
+  "cve": [
+    "CVE-2024-24919"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774971"
+}

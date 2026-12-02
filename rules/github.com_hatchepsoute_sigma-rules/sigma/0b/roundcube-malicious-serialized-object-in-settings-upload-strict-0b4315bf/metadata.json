@@ -1,0 +1,30 @@
+{
+  "uuid": "0b4315bf-a516-450b-88c0-70d7e7bec045",
+  "title": "Roundcube Malicious Serialized Object in Settings Upload - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Roundcube settings upload request carrying the vulnerable _from parameter together with a PHP serialized object or Crypt_GPG_Engine marker associated with CVE-2025-49113. The signal indicates a post-authentication exploitation attempt but does not prove command execution; SOC L1 should verify the session, account, response, PHP errors, and child processes.\nDétecte une requête d’upload des paramètres Roundcube contenant le paramètre vulnérable _from avec un objet PHP sérialisé ou le marqueur Crypt_GPG_Engine associé à CVE-2025-49113. Le signal indique une tentative d’exploitation post-authentification mais ne prouve pas l’exécution de commandes ; le SOC L1 doit vérifier la session, le compte, la réponse, les erreurs PHP et les processus enfants.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1078",
+    "attack.t1190",
+    "attack.t1059",
+    "cve.2025-49113"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1078",
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2025-49113"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774978"
+}

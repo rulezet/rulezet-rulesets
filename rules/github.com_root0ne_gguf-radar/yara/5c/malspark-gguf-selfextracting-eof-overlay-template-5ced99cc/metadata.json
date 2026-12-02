@@ -1,0 +1,19 @@
+{
+  "uuid": "5ced99cc-ba39-470e-845e-ec4728701a09",
+  "title": "Malspark_GGUF_SelfExtracting_EOF_Overlay_Template",
+  "format": "yara",
+  "author": "@Root0ne",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects GGUF files embedding a self-extracting PowerShell chat_template reading trailing overlay bytes",
+  "source": "https://github.com/Root0ne/gguf-radar",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774999"
+}

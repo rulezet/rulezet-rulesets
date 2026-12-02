@@ -1,0 +1,26 @@
+{
+  "uuid": "16c5aa9e-09ed-4fbf-9950-f3b99fd63bf6",
+  "title": "FortiWeb Crafted Web UI Path Traversal or Administrative Command Request - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a FortiWeb web-management request containing encoded path traversal together with an administrative command marker, a heuristic consistent with exploitation of CVE-2025-64446. The request indicates suspicious activity but does not prove command execution or match every vendor exploit path; SOC L1 should verify the raw request, FortiWeb audit log, configuration changes, and version status. Authorized testing and proxy normalization are the main expected false positives.\nDétecte une requête vers l'interface web d'administration FortiWeb contenant un traversal de chemin encodé associé à un marqueur de commande administrative, une heuristique compatible avec l'exploitation de la CVE-2025-64446. La requête indique une activité suspecte mais ne prouve pas l'exécution d'une commande et ne couvre pas tous les chemins d'exploitation de l'éditeur ; le SOC L1 doit vérifier la requête brute, le journal d'audit FortiWeb, les changements de configuration et la version. Les tests autorisés et la normalisation du proxy sont les principaux faux positifs attendus.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "cve.2025-64446"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2025-64446"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774986"
+}

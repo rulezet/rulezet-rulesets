@@ -1,0 +1,28 @@
+{
+  "uuid": "dc05e5b0-341c-4a70-b278-bc7def601c79",
+  "title": "Ivanti Connect Secure Web Process Spawning Shell or Network Tool - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects an Ivanti Connect Secure web process spawning a shell, interpreter, or network utility, consistent with post-exploitation after CVE-2024-21887. This signal does not identify the initial request or prove the CVE was the cause; SOC L1 should inspect the command line, volatile paths, account, outbound connection, and appliance support files. Approved maintenance automation must be explicitly documented.\nDétecte un processus web Ivanti Connect Secure lançant un shell, un interpréteur ou un outil réseau, comportement compatible avec une post-exploitation après la CVE-2024-21887. Ce signal n'identifie pas la requête initiale et ne prouve pas que la CVE est la cause ; le SOC L1 doit examiner la ligne de commande, les chemins volatils, le compte, la connexion sortante et les fichiers de support de l'appliance. Une automatisation de maintenance approuvée doit être explicitement documentée.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059",
+    "attack.t1105",
+    "cve.2024-21887"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1105"
+  ],
+  "cve": [
+    "CVE-2024-21887"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774990"
+}

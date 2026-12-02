@@ -1,0 +1,25 @@
+{
+  "uuid": "5389f206-aa98-4b52-8f28-6018ab02833c",
+  "title": "Remote tasklist Fan-Out From One Host",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "tasklist run against many remote machines from one host in ten minutes, how ARTEX agents look for hosts with no endpoint sensor.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.discovery",
+    "attack.t1057",
+    "attack.t1518.001"
+  ],
+  "attack_techniques": [
+    "T1057",
+    "T1518.001"
+  ],
+  "cve": [],
+  "created_at": "2026-11-27",
+  "last_modified": "2026-11-27",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774964"
+}

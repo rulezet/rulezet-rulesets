@@ -1,0 +1,26 @@
+{
+  "uuid": "b786e102-89cb-485e-b660-b01ad348fa81",
+  "title": "Outlook Malicious Reminder UNC Path - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects email or Exchange message metadata containing the Outlook PidLidReminderFileParameter property pointing to a UNC or WebDAV path, a direct exploitation indicator for CVE-2023-23397. This rule requires a pipeline that exposes extended MAPI properties and does not prove that Outlook processed the message; SOC L1 should verify the recipient, external destination, delivery time, and endpoint SMB telemetry.\nDétecte dans les métadonnées d’un message ou d’un e-mail Exchange la propriété Outlook PidLidReminderFileParameter pointant vers un chemin UNC ou WebDAV, indicateur direct d’exploitation de CVE-2023-23397. Cette règle nécessite un pipeline exposant les propriétés MAPI étendues et ne prouve pas qu’Outlook a traité le message ; le SOC L1 doit vérifier le destinataire, la destination externe, l’heure de livraison et la télémétrie SMB endpoint.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.credential-access",
+    "attack.t1187",
+    "cve.2023-23397"
+  ],
+  "attack_techniques": [
+    "T1187"
+  ],
+  "cve": [
+    "CVE-2023-23397"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774970"
+}

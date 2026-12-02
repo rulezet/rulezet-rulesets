@@ -1,0 +1,24 @@
+{
+  "uuid": "f4c1c6f7-8bf1-446f-9618-aaac682e566c",
+  "title": "PHP-CGI Spawning Command Interpreter - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects php-cgi.exe or php.exe spawning a command interpreter or download utility, a high-confidence post-exploitation signal for a web-exposed PHP-CGI service. The event alone does not identify the CVE or prove remote exploitation; SOC L1 should correlate the web request, parent command line, account, file writes, and destination. Application maintenance is the main legitimate explanation.\nDétecte php-cgi.exe ou php.exe lançant un interpréteur de commandes ou un outil de téléchargement, un signal post-exploitation à forte confiance pour un service PHP-CGI exposé sur le web. L'événement seul n'identifie pas la CVE et ne prouve pas une exploitation distante ; le SOC L1 doit corréler la requête web, la ligne de commande parente, le compte, les écritures de fichiers et la destination. La maintenance applicative est la principale explication légitime.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059",
+    "cve.2024-4577"
+  ],
+  "attack_techniques": [
+    "T1059"
+  ],
+  "cve": [],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774979"
+}

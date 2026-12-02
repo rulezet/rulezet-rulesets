@@ -1,0 +1,31 @@
+{
+  "uuid": "258c1dc8-81d5-43e1-8877-ad70c7c4e99f",
+  "title": "SAP NetWeaver Visual Composer Executable Upload Attempt - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects an upload to the SAP NetWeaver Visual Composer metadata uploader carrying a server-side executable filename or content marker, consistent with exploitation of CVE-2025-31324 and the related CVE-2025-42999 chain. The request indicates an exploitation attempt, not confirmed execution; SOC L1 should verify status, source, response, SAP version, and Java webroot changes.\nDétecte un upload vers le metadata uploader de SAP NetWeaver Visual Composer contenant un nom de fichier ou un marqueur de contenu exécutable côté serveur, compatible avec l’exploitation de CVE-2025-31324 et la chaîne associée à CVE-2025-42999. La requête indique une tentative d’exploitation, pas une exécution confirmée ; le SOC L1 doit vérifier le statut, la source, la réponse, la version SAP et les modifications du webroot Java.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.persistence",
+    "attack.t1505.003",
+    "cve.2025-31324",
+    "cve.2025-42999"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1505.003"
+  ],
+  "cve": [
+    "CVE-2025-31324",
+    "CVE-2025-42999"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774982"
+}

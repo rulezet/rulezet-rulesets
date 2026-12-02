@@ -1,0 +1,26 @@
+{
+  "uuid": "87db05db-1fbc-412d-8b16-f171a9b349c5",
+  "title": "FortiManager Unauthorized Unregistered Device Addition - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects FortiManager device-management telemetry showing an unregistered device being added with a zero or absent session context, an indicator associated with exploitation of CVE-2024-47575. The event is high confidence but does not by itself prove code execution; SOC L1 should verify the source device, FGFM exposure, change history, and subsequent configuration or file activity.\nDétecte dans la télémétrie de gestion FortiManager l’ajout d’un équipement non enregistré avec un contexte de session nul ou absent, indicateur associé à l’exploitation de CVE-2024-47575. L’événement est de haute confiance mais ne prouve pas à lui seul une exécution de code ; le SOC L1 doit vérifier l’équipement source, l’exposition FGFM, l’historique des changements et les activités ultérieures de configuration ou de fichiers.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "cve.2024-47575"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2024-47575"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774968"
+}

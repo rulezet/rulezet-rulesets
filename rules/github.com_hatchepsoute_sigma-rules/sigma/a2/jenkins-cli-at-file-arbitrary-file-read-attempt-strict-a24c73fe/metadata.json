@@ -1,0 +1,29 @@
+{
+  "uuid": "a24c73fe-92f5-4128-a5f9-04483308ab0a",
+  "title": "Jenkins CLI At-File Arbitrary File Read Attempt - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Jenkins CLI request carrying an at-file argument such as @/path, consistent with the CVE-2024-23897 arbitrary file read vulnerability. The request indicates an exploit attempt but does not prove that a sensitive file was returned; SOC L1 should preserve the raw request, response, Jenkins version, account context, and follow-on access or process activity. Authorized security testing is the main expected false positive.\nDétecte une requête CLI Jenkins contenant un argument de type at-file tel que @/chemin, comportement compatible avec la vulnérabilité de lecture arbitraire de fichiers CVE-2024-23897. La requête indique une tentative d'exploitation mais ne prouve pas qu'un fichier sensible a été retourné ; le SOC L1 doit préserver la requête brute, la réponse, la version Jenkins, le contexte du compte et les activités d'accès ou de processus suivantes. Un test de sécurité autorisé est le principal faux positif attendu.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.credential-access",
+    "attack.t1552.001",
+    "cve.2024-23897"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1552.001"
+  ],
+  "cve": [
+    "CVE-2024-23897"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774992"
+}

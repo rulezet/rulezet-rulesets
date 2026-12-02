@@ -1,0 +1,29 @@
+{
+  "uuid": "4fc462d0-4413-4535-9bc8-f67f529319d1",
+  "title": "PHP-CGI Argument Injection Request - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a PHP-CGI web request carrying an encoded or explicit command-line option marker, consistent with CVE-2024-4577 argument injection. The request is suspicious only when PHP-CGI is actually exposed and does not prove command execution; SOC L1 should correlate the server mapping, locale, response, php-cgi process, and child activity. Legitimate diagnostic requests and authorized testing are the main false positives.\nDétecte une requête web PHP-CGI contenant un marqueur d'option de ligne de commande explicite ou encodé, comportement compatible avec l'injection d'arguments CVE-2024-4577. La requête est suspecte uniquement lorsque PHP-CGI est réellement exposé et ne prouve pas l'exécution d'une commande ; le SOC L1 doit corréler le mapping serveur, la locale, la réponse, le processus php-cgi et les activités enfants. Les requêtes de diagnostic légitimes et les tests autorisés sont les principaux faux positifs.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.execution",
+    "attack.t1059",
+    "cve.2024-4577"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2024-4577"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774980"
+}

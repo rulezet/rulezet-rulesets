@@ -1,0 +1,27 @@
+{
+  "uuid": "f832e185-d66a-4b85-83c3-13e2f8275676",
+  "title": "Apache Tomcat Suspicious Partial PUT Path Equivalence Attempt - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Tomcat request using partial PUT semantics together with path-equivalence markers or a session/upload path, consistent with CVE-2025-24813 exploitation. The rule is a high-value hunting signal but requires the vulnerable write-enabled servlet and application conditions; it does not prove RCE. SOC L1 should correlate response status, file creation in the Tomcat work directory, session artifacts, process activity, and version/configuration.\nDétecte une requête Tomcat utilisant la sémantique PUT partielle avec des marqueurs de path-equivalence ou un chemin de session/upload, comportement compatible avec l'exploitation de la CVE-2025-24813. La règle est un signal de hunting à forte valeur mais nécessite les conditions applicatives et le servlet en écriture vulnérables ; elle ne prouve pas une RCE. Le SOC L1 doit corréler le statut de réponse, la création de fichiers dans le répertoire de travail Tomcat, les artefacts de session, les processus et la version/configuration.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.persistence",
+    "cve.2025-24813"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2025-24813"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774972"
+}

@@ -1,0 +1,31 @@
+{
+  "uuid": "26f4a5d9-6b94-4ee2-877b-78094f638ab2",
+  "title": "SAP NetWeaver Java Webshell or Suspicious Child Process - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a SAP NetWeaver Java process creating a JSP or WAR artifact in a web application path, or spawning a shell or network utility, consistent with post-exploitation after CVE-2025-31324/CVE-2025-42999. This is a high-confidence endpoint signal but requires correlation with SAP HTTP logs and does not identify the vulnerability by itself; SOC L1 should preserve the file and process ancestry.\nDétecte un processus Java SAP NetWeaver qui crée un artefact JSP ou WAR dans un chemin d’application web, ou lance un shell ou un outil réseau, ce qui est compatible avec une post-exploitation après CVE-2025-31324/CVE-2025-42999. Il s’agit d’un signal endpoint de haute confiance mais il doit être corrélé aux journaux HTTP SAP et n’identifie pas à lui seul la vulnérabilité ; le SOC L1 doit préserver le fichier et l’ascendance du processus.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059",
+    "attack.persistence",
+    "attack.t1505.003",
+    "cve.2025-31324",
+    "cve.2025-42999"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1505.003"
+  ],
+  "cve": [
+    "CVE-2025-31324",
+    "CVE-2025-42999"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774983"
+}

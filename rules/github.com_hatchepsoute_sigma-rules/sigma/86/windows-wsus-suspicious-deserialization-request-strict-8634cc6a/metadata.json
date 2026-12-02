@@ -1,0 +1,29 @@
+{
+  "uuid": "8634cc6a-8082-4aac-a8ad-cf5bda550722",
+  "title": "Windows WSUS Suspicious Deserialization Request - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a request to a Windows Server Update Services reporting or remoting endpoint carrying a known .NET serialization marker associated with CVE-2025-59287. The request is a high-confidence exploitation attempt but does not alone prove code execution; SOC L1 should verify the WSUS role, response, source, IIS errors, and child processes.\nDétecte une requête vers un endpoint de reporting ou de remoting Windows Server Update Services contenant un marqueur de sérialisation .NET associé à CVE-2025-59287. La requête constitue une tentative d’exploitation de haute confiance mais ne prouve pas seule une exécution de code ; le SOC L1 doit vérifier le rôle WSUS, la réponse, la source, les erreurs IIS et les processus enfants.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.execution",
+    "attack.t1059",
+    "cve.2025-59287"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2025-59287"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774987"
+}

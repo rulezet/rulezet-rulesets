@@ -1,0 +1,29 @@
+{
+  "uuid": "d4e3feea-7d63-4822-bd3e-e0ff3c539019",
+  "title": "Roundcube PHP Worker Suspicious Child Process or Webshell - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Roundcube PHP or web-server worker spawning a shell or network utility, or writing a PHP file under the webroot, consistent with post-exploitation after CVE-2025-49113. The endpoint signal does not prove Roundcube was the initial vector; SOC L1 should correlate it with upload.php requests, the authenticated account, file content, and outbound traffic.\nDétecte un worker PHP ou serveur web Roundcube qui lance un shell ou un outil réseau, ou écrit un fichier PHP sous le webroot, ce qui est compatible avec une post-exploitation après CVE-2025-49113. Le signal endpoint ne prouve pas que Roundcube est le vecteur initial ; le SOC L1 doit le corréler aux requêtes upload.php, au compte authentifié, au contenu du fichier et au trafic sortant.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059",
+    "attack.persistence",
+    "attack.t1505.003",
+    "cve.2025-49113"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1505.003"
+  ],
+  "cve": [
+    "CVE-2025-49113"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774977"
+}

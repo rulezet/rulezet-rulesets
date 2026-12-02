@@ -1,0 +1,29 @@
+{
+  "uuid": "1a10d1e8-6fff-4b7d-b2fc-ca60c93e846c",
+  "title": "PAN-OS GlobalProtect Malformed SESSID Command Injection Attempt - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a GlobalProtect request carrying a malformed SESSID value together with a path traversal or shell command marker. A normal GlobalProtect session cookie is GUID-like, so this combination is a high-confidence indicator of CVE-2024-3400 probing or exploitation, but it does not by itself prove root command execution. SOC L1 should preserve the request, source IP, response status, PAN-OS version, Threat Prevention result, and nearby file or outbound activity; legitimate security testing is the main expected false positive.\nDétecte une requête GlobalProtect contenant une valeur SESSID malformée associée à un marqueur de traversal de chemin ou de commande shell. Un cookie de session GlobalProtect normal ressemble à un GUID ; cette combinaison indique donc avec une forte confiance une sonde ou une exploitation de la CVE-2024-3400, mais ne prouve pas à elle seule l'exécution d'une commande root. Le SOC L1 doit préserver la requête, l'adresse IP source, le statut de réponse, la version PAN-OS, le résultat Threat Prevention et les activités de fichiers ou de sortie proches ; un test de sécurité autorisé est le principal faux positif attendu.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "attack.execution",
+    "attack.t1059",
+    "cve.2024-3400"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1190"
+  ],
+  "cve": [
+    "CVE-2024-3400"
+  ],
+  "created_at": "2026-11-28",
+  "last_modified": "2026-11-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774975"
+}
