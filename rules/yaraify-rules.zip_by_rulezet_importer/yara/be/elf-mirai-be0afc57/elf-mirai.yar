@@ -70,9 +70,7 @@ rule ELF_Mirai {
 
                                                                         
     condition:
-	(any of ($mirai*) or
-    	4 of ($arch*) or
-    	4 of ($archx*) or
-    	all of ($shell_script*)) and
-	uint16(0) == 0x457f
+	uint16(0) == 0x457f and
+	(any of ($mirai*) or all of ($shell_script*) or
+	 (filesize < 400KB and (4 of ($arch*) or 4 of ($archx*))))
 }

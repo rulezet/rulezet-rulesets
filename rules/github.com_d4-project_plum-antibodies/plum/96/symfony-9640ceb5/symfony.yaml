@@ -1,0 +1,14 @@
+name: symfony
+description: Detect Symfony framework
+uuid: f85b6b12-4c8a-4939-a109-d25e526540da
+query: http_title:"Welcome to Symfony!" OR http_header:x-debug-token http_headval:x-debug-token-link.lk:"/_profiler/"
+tags:
+- proto:http
+- product:symfony
+- vendor:symfony
+- type:framework
+- lang:php
+references:
+- https://symfony.com/
+- https://github.com/symfony/symfony/blob/8.1/src/Symfony/Bundle/WebProfilerBundle/EventListener/WebDebugToolbarListener.php
+version: 20261023T152318Z

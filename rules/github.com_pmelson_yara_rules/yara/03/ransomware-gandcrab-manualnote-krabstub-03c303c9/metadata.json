@@ -1,0 +1,19 @@
+{
+  "uuid": "03c303c9-5bc2-4574-9cf0-c837a8559012",
+  "title": "Ransomware_GandCrab_ManualNote_KrabStub",
+  "format": "yara",
+  "author": "Paul Melson (@pmelson)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "GandCrab-style ransomware: drops a '-MANUAL.txt' ransom note (wide/UTF-16LE string) and references a fake krab5.dll import name",
+  "source": "https://github.com/pmelson/yara_rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-10-24",
+  "last_modified": "2026-10-24",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771561"
+}

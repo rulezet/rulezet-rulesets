@@ -1,0 +1,14 @@
+name: ez-publish
+description: Detect eZ Publish CMS
+uuid: a8f2f69d-85e9-4472-bf09-0a0e2800731b
+query: http_headval:x-powered-by:"eZ Publish" OR http_cookiename.bg:eZSESSID
+tags:
+- proto:http
+- product:ez-publish
+- vendor:ibexa
+- type:cms
+- lang:php
+references:
+- https://github.com/ezsystems/ezpublish-legacy
+- https://www.ibexa.co/
+version: 20261023T182857Z

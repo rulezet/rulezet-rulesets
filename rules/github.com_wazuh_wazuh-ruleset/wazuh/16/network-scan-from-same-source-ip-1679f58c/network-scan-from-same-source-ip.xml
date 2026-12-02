@@ -1,0 +1,10 @@
+<rule id="40601" level="10" frequency="12" timeframe="90" ignore="90">
+    <if_matched_group>connection_attempt</if_matched_group>
+    <description>Network scan from same source ip.</description>
+    <same_source_ip />
+    <info type="link">http://project.honeynet.org/papers/enemy2/</info>
+    <mitre>
+      <id>T1046</id>
+    </mitre>
+    <group>pci_dss_11.4,gdpr_IV_35.7.d,nist_800_53_SI.4,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>

@@ -1,0 +1,16 @@
+name: resourcespace
+description: Detect ResourceSpace digital asset management
+uuid: 4a1f9eaf-fcf6-4b04-9fb6-3686d9b15b4a
+query: http_title.bg:"ResourceSpace - " OR http_favicon_mmhash:607004931 OR http_favicon_md5:7c3fc43d7a3833bee12547674823627d
+  OR http_favicon_sha256:a6ab0b5d272384dd0beef608496844e23e5bb416874ab731626d1beebf0b6fef
+tags:
+- proto:http
+- product:resourcespace
+- vendor:montala
+- type:asset-management
+- lang:php
+references:
+- https://www.resourcespace.com/
+- https://github.com/resourcespace/resourcespace/blob/master/composer.json
+- https://github.com/resourcespace/resourcespace/blob/master/gfx/interface/favicon.png
+version: 20261023T100421Z

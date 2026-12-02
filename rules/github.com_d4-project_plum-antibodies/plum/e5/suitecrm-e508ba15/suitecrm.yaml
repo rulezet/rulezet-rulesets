@@ -1,0 +1,16 @@
+name: suitecrm
+description: Detect SuiteCRM customer management
+uuid: 6a1e300a-da86-4d2b-bc38-06d40cfac45b
+query: http_title:SuiteCRM OR http_favicon_mmhash:-1551265453 OR http_favicon_md5:ed9a8c7810e8c9fb7035b6c3147c9a3a
+  OR http_favicon_sha256:6e1ab006d2a8e2e930bdd6f4e85ae3f7df8c46cd2062a9f85a7193e0558185bb
+tags:
+- proto:http
+- product:suitecrm
+- vendor:salesagility
+- type:crm
+- lang:php
+references:
+- https://suitecrm.com/
+- https://github.com/salesagility/SuiteCRM-Core
+- https://github.com/salesagility/SuiteCRM-Core/blob/hotfix/public/favicon.ico
+version: 20261023T115140Z

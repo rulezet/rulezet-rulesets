@@ -1,0 +1,19 @@
+{
+  "uuid": "3d5f39ef-dc6a-4c34-9bf1-6375c03fe072",
+  "title": "Ransomware_Phobos_NetShare_WinHTTP_TokenDup",
+  "format": "yara",
+  "author": "Paul Melson (@pmelson)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Phobos-style ransomware: enumerates/mounts network shares via WNet* APIs, duplicates process tokens, enumerates processes, and talks to a C2 over WinHTTP",
+  "source": "https://github.com/pmelson/yara_rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-10-24",
+  "last_modified": "2026-10-24",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771560"
+}

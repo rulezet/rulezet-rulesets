@@ -10,6 +10,7 @@ references:
   - https://www.elastic.co/security-labs/threat-command/php2shell-php-rce-detection
 author: Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a
 date: 2026-10-22
+modified: 2026-11-20
 logsource:
   product: linux
   category: file_event
@@ -29,6 +30,9 @@ detection:
       - '/htdocs/'
       - '/public_html/'
       - '/usr/share/nginx/html/'
+      - '/var/www/html/'
+      - '/var/www/vhosts/'
+      - 'wp-content/uploads/'
   selection_php_extension:
     TargetFilename|endswith:
       - '.php'
@@ -44,11 +48,7 @@ detection:
       - '/tmp/'
       - '/var/tmp/'
       - '/dev/shm/'
-  filter_known_deployment:
-    User|contains:
-      - 'deploy'
-      - 'www-deploy'
-  condition: selection_parent and selection_php_extension and (selection_web_root or selection_temporary_path) and not 1 of filter_*
+  condition: selection_parent and selection_php_extension and (selection_web_root or selection_temporary_path)
 fields:
   - UtcTime
   - Computer
@@ -71,3 +71,5 @@ tags:
   - attack.execution
   - cve.2026-109618
   - cve.2026-109619
+  - cve.2026-115560
+  - cve.2026-126714

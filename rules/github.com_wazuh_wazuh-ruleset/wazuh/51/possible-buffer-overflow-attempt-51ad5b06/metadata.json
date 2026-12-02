@@ -1,0 +1,35 @@
+{
+  "uuid": "51ad5b06-d3c3-439d-8cce-edcc8af65a3a",
+  "title": "Possible buffer overflow attempt.",
+  "format": "wazuh",
+  "author": "wazuh",
+  "license": null,
+  "license_verified": false,
+  "description": "Possible buffer overflow attempt.",
+  "source": "https://github.com/wazuh/wazuh-ruleset",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "exploit_attempt",
+    "pci_dss_6.2",
+    "pci_dss_6.5.2",
+    "pci_dss_11.4",
+    "gdpr_iv_35.7.d",
+    "nist_800_53_si.2",
+    "nist_800_53_sa.11",
+    "nist_800_53_si.4",
+    "tsc_cc6.8",
+    "tsc_cc6.6",
+    "tsc_cc7.1",
+    "tsc_cc6.1",
+    "tsc_cc7.2",
+    "tsc_cc7.3"
+  ],
+  "attack_techniques": [
+    "T1499"
+  ],
+  "cve": [],
+  "created_at": "2026-10-28",
+  "last_modified": "2026-10-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771636"
+}

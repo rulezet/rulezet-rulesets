@@ -1,0 +1,9 @@
+<rule id="40107" level="14">
+    <regex>cachefsd: Segmentation Fault - core dumped</regex>
+    <description>Heap overflow in the Solaris cachefsd service.</description>
+    <info type="cve">2002-0033</info>
+    <mitre>
+      <id>T1210</id>
+    </mitre>
+    <group>exploit_attempt,pci_dss_6.2,pci_dss_6.5.2,pci_dss_11.4,gdpr_IV_35.7.d,nist_800_53_SI.2,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.8,tsc_CC6.6,tsc_CC7.1,tsc_CC6.1,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>

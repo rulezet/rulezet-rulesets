@@ -1,0 +1,13 @@
+<rule id="40501" level="15" timeframe="300" frequency="4">
+    <if_group>adduser</if_group>
+    <if_matched_group>attacks</if_matched_group>
+    <same_location />
+    <description>Attacks followed by the addition </description>
+    <description>of an user.</description>
+    <mitre>
+      <id>T1068</id>
+      <id>T1136</id>
+      <id>T1203</id>
+    </mitre>
+    <group>pci_dss_10.2.7,pci_dss_10.6.1,pci_dss_11.4,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AU.6,nist_800_53_SI.4,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,tsc_CC6.1,</group>
+  </rule>

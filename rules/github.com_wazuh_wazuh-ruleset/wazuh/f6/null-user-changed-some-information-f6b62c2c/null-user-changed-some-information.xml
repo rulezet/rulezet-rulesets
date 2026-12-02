@@ -1,0 +1,8 @@
+<rule id="40105" level="12">
+    <match>changed by \(\(null\)</match>
+    <description>"Null" user changed some information.</description>
+    <mitre>
+      <id>T1098</id>
+    </mitre>
+    <group>exploit_attempt,pci_dss_10.2.7,pci_dss_10.6.1,pci_dss_11.4,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AU.6,nist_800_53_SI.4,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,tsc_CC6.1,</group>
+  </rule>
