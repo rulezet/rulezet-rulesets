@@ -1,0 +1,19 @@
+{
+  "uuid": "4b1ba262-d775-4001-bc7d-ee25ba0e6a38",
+  "title": "20 Artex Console Or Backdoored Image Inside Your Network",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "An ARTEX console or a backdoored ARTEX image inside your network ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Defender XDR advanced hunting. Test before alerting. Someone running ARTEX on your own hosts is either an authorized tester, an insider or an intruder. Backdoored container images (tomicdd/artex, congdonglinux/artex) also hand the host to a third party: BadByte reported the console binary /app/artex spawning sh -c and a login API that accepts a captcha field.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774247"
+}

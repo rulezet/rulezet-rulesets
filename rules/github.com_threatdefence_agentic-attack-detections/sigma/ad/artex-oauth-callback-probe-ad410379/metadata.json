@@ -1,0 +1,26 @@
+{
+  "uuid": "ad410379-b82d-4346-9517-12752abad5f1",
+  "title": "ARTEX OAuth Callback Probe",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects the fixed invalid code and state values ARTEX sends to OAuth callback routes while mapping\nan application.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.reconnaissance",
+    "attack.t1595.002",
+    "attack.initial-access",
+    "attack.t1190"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1595.002"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774289"
+}

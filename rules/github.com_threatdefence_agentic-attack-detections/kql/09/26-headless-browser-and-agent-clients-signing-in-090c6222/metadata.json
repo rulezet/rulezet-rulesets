@@ -1,0 +1,19 @@
+{
+  "uuid": "090c6222-632b-4700-99ad-4d06e5f8abea",
+  "title": "26 Headless Browser And Agent Clients Signing In",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Headless browsers and ARTEX clients signing in, and the pause while a person relays the MFA code ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel. Test and baseline before alerting. From the ARTEX source code. ARTEX has no Entra ID or Okta module of its own. When an agent logs in to an application it drives the bundled Playwright MCP server with headless Chromium (Dockerfile:212-220), whose user agent says \"HeadlessChrome\" unless the operator overrides it. Captcha, email codes and MFA are handed to the operator through the ask_operator tool, which pauses the agent until a person types the answer (agent/worker.go:288-290). Approval gates hold a call for up to 300 seconds (intercept/intercept.go:85). In the sign-in logs that reads as an MFA challenge from a headless or scripted client, a silence of one to fifteen minutes, then success from the same address. Credentials the agents find or create are kept per task and reused across workers (agent/tools_creds.go), so one account can appear from several of these clients in the same hour. \"HeadlessChrome\" disappears if the operator sets a browser user agent. The relay pause does not depend on it.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774264"
+}

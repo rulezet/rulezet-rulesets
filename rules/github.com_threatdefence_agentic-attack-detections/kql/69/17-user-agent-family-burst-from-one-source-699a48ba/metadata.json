@@ -1,0 +1,19 @@
+{
+  "uuid": "699a48ba-4508-404e-b715-fd3e24b64793",
+  "title": "17 User Agent Family Burst From One Source",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "User agent family burst from one source ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel. Test and baseline before alerting. ARTEX runs several workers per task (scanners such as nuclei, httpx, katana, ffuf and sqlmap, plus Python, curl and AWS SDK clients) from the same host, so one source address shows several unrelated user agent families inside a minute. Logic after Elastic Security Labs (November 13, 2026): three or more families and twenty or more requests per minute. Point it at the web, WAF or proxy table you collect. CommonSecurityLog and W3CIISLog are shown.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774246"
+}

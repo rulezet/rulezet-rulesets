@@ -1,0 +1,19 @@
+{
+  "uuid": "1a522c1d-09e8-4ae8-a598-955a3d689d09",
+  "title": "02 Watchlist Indicator Sweep",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Indicator sweep with the agentic watchlist Agentic attack detections by ThreatDefence (Hermes Agent). Source: https://github.com/ThreatDefence/agentic-attack-detections Upload feeds/sentinel-watchlist.csv as a Microsoft Sentinel watchlist with the alias AGENTIC_IOCs and the search key \"value\". A match needs investigation. Addresses are reassigned, so check the reported date and review_by. The Hermes rows cover the Gambit retail campaign, Unit 42, Hunt.io (Hades and VShell hashes) and the Carbonato botnet.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774154"
+}

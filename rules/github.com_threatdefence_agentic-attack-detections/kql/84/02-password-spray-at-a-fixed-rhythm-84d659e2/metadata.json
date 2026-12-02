@@ -1,0 +1,19 @@
+{
+  "uuid": "84d659e2-952f-41c0-9f16-7041a5b5f530",
+  "title": "02 Password Spray At A Fixed Rhythm",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Password spray at a fixed rhythm ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel and Defender XDR advanced hunting. Test and baseline before alerting. Find sources that fail sign-ins for many users with a steady gap of a second or two. In Okta, run the same check on the System Log: failed `user.session.start` events and `user.account.lock` events from one address across many users, at about one attempt a second.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774257"
+}

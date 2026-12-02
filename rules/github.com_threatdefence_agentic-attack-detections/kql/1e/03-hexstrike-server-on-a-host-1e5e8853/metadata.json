@@ -1,0 +1,19 @@
+{
+  "uuid": "1e5e8853-ca22-4160-9a76-ce97a9479c36",
+  "title": "03 Hexstrike Server On A Host",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "HexStrike tool server on a host you monitor Agentic attack detections by ThreatDefence (HexStrike). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting. Test before alerting. From the HexStrike source code. The server is one Python script, hexstrike_server.py, with no installer or container. - It listens on 0.0.0.0:8888 whatever HEXSTRIKE_HOST says (hexstrike_server.py:98-99, 17289), with no authentication. /api/command runs any shell command, so an exposed HexStrike server is remote code execution for anyone who finds it. - Every tool runs through /bin/sh -c with the Python server as parent (subprocess shell=True, :5272, :6876). - Each /health call runs \"which <tool>\" for about 100 tools in a row (:9098-9100), cached for 30 minutes. - Files: hexstrike.log in its working folder, /tmp/hexstrike_files, /tmp/hexstrike_envs, /tmp/hexstrike_screenshot_<epoch>.png, /tmp/mcp_msf_resource.rc and /tmp/pacu_commands.txt. Script and file names can be changed by renaming; the which burst and the shell parentage need a code change.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774191"
+}

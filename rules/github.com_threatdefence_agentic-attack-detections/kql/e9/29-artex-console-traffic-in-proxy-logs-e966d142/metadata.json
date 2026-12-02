@@ -1,0 +1,19 @@
+{
+  "uuid": "e966d142-b50c-4c3b-84cd-5894e8e587bd",
+  "title": "29 Artex Console Traffic In Proxy Logs",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "ARTEX console and side-channel traffic in your outbound proxy logs ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel. Test and baseline before alerting. From the ARTEX source code. Someone on your network who drives a remote ARTEX console, or an ARTEX host behind your proxy, leaves requests a TLS-inspecting proxy can name: - Console API paths on port 8787: /api/auth/status, /api/auth/login (the username is always \"ARTEX\"), /api/health, /api/tasks, and /api/traffic/ingest, where the \"ARTEX Traffic Capture\" browser extension posts captured traffic in batches of ten (server/auth.go:287-293, extension/background.js:10-11,148-151). Development builds put the session token in the query string as ?token= (web/src/lib/api.ts:214-226). - The opt-in update check: GET https://api.github.com/repos/BaaRai/ARTEX/releases/latest with the user agent \"artex-update-check\", at most once a day (server/update_check.go:18-71). - The Keenable search backend, which sends \"X-Keenable-Title: ARTEX\" to api.keenable.ai (agent/worker.go:46). - Finding alerts sent straight to DingTalk, Feishu, WeCom or Telegram, never through the ARTEX proxy, so they show the operator's real address (notify/http.go:111-125). Paths and the port can be changed with a reverse proxy, the update check is off by default, and the Keenable and notification channels are optional. The \"artex-update-check\" user agent needs a code change.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774261"
+}

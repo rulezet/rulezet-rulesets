@@ -1,0 +1,23 @@
+{
+  "uuid": "fb32c707-ea60-4fe8-a4ff-8d6e2b81f3bc",
+  "title": "CyberStrikeAI Implant Run Key Value SystemUpdate",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects a Run value named SystemUpdate, which the CyberStrikeAI implant writes under\nHKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run to start at logon.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.t1547.001"
+  ],
+  "attack_techniques": [
+    "T1547.001"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774055"
+}

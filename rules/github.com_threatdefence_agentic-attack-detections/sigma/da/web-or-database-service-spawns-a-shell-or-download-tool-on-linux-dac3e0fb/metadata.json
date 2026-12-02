@@ -1,0 +1,26 @@
+{
+  "uuid": "dac3e0fb-b601-4c8b-a011-2aa3bb07f479",
+  "title": "Web or Database Service Spawns a Shell or Download Tool on Linux",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects a web server, application runtime or database process starting a shell, download tool or\nnetwork utility. ARTEX agents run discovery and pull tooling this way after exploiting a web\napplication, in quick succession and in short bursts.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.execution",
+    "attack.t1059.004",
+    "attack.persistence",
+    "attack.t1505.003"
+  ],
+  "attack_techniques": [
+    "T1059.004",
+    "T1505.003"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774297"
+}

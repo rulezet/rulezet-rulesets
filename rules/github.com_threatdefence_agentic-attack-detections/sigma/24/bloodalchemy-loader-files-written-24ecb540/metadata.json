@@ -1,0 +1,24 @@
+{
+  "uuid": "24ecb540-0596-4b47-9159-7d0305a3d2a4",
+  "title": "BLOODALCHEMY Loader Files Written",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects the GameHook side-loading file names used to load the BLOODALCHEMY backdoor in the VAPOR\nPANDA ARTEX campaign, outside a legitimate game install.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.stealth",
+    "attack.t1574.001"
+  ],
+  "attack_techniques": [
+    "T1574.001"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774284"
+}

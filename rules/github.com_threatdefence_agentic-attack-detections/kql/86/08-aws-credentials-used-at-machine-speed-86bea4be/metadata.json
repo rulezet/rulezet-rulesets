@@ -1,0 +1,19 @@
+{
+  "uuid": "86bea4be-02fa-4509-9395-9e8fa3ab5c72",
+  "title": "08 Aws Credentials Used At Machine Speed",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "AWS credentials used at machine speed from one outside address Agentic attack detections by ThreatDefence (cross-framework behavior). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Microsoft Sentinel with AWS CloudTrail. Test and baseline before alerting. Elastic traced an intrusion to a CyberStrikeAI server that used eight AWS identities across four accounts from one address in Hong Kong (September 30 to October 16, 2026). What gave it away was speed and spread, not any one call: - GetCallerIdentity for three identities in three accounts in the same second, from one external address. - 56 DescribeInstanceAttribute calls for userData in 141 milliseconds from one assumed-role session. - EC2 instance role credentials (session named after the instance ID) used from outside AWS for GetSecretValue and GetSessionToken. - GetParameter with decryption followed 29 seconds later by SSM SendCommand from the same role. Any agentic framework with stolen keys behaves like this; ARTEX's AWS hunts in frameworks/artex cover more APIs.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774046"
+}

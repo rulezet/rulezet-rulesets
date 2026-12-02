@@ -1,0 +1,23 @@
+{
+  "uuid": "3e6c8c85-b755-46ab-96e8-f690ab7d3f62",
+  "title": "ARTEX User Agent in AWS CloudTrail",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects AWS API calls whose user agent names ARTEX.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.discovery",
+    "attack.t1580"
+  ],
+  "attack_techniques": [
+    "T1580"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774279"
+}

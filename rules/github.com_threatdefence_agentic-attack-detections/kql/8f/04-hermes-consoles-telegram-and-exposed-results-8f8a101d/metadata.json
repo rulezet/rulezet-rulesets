@@ -1,0 +1,19 @@
+{
+  "uuid": "8f8a101d-895a-4002-9cf3-a35df40135a2",
+  "title": "04 Hermes Consoles Telegram And Exposed Results",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Hermes consoles, Telegram control from servers, and Hermes results left on web servers Agentic attack detections by ThreatDefence (Hermes Agent). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting with web and proxy logs in Microsoft Sentinel. Test before alerting. Every Hermes abuse case so far was controlled over Telegram (Unit 42, Carbonato) or a web console (Gambit's operator console, the Hermes WebUI on 8878 Hunt.io found, the Hermes dashboard on 9119), and two were found because the agent's own output was served on the web: Hermes started python3 -m http.server 8888 in the actor's home folder (Unit 42), and Hunt.io's operator left a hermes-results folder of call_00_<id>.txt tool outputs in an open directory. - A server whose agent process talks to api.telegram.org is being driven from Telegram. - Requests for /hermes-results/ or call_00_*.txt, or for a home folder's .hermes, .bash_history or .env on your web servers, mean someone's agent output is being served from your estate.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774156"
+}

@@ -1,0 +1,23 @@
+{
+  "uuid": "e0bf3866-d0fb-4962-aa2e-34c2670c4ff8",
+  "title": "HexStrike Tool API Requested Through a Proxy",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects an MCP client driving a remote HexStrike server: requests to /api/tools/<tool> or /api/command on port 8888.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.command-and-control",
+    "attack.t1071.001"
+  ],
+  "attack_techniques": [
+    "T1071.001"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774197"
+}

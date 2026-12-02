@@ -1,0 +1,19 @@
+{
+  "uuid": "c95debfe-5a65-44ca-8a79-e6782e4c7f69",
+  "title": "03 Carbonato Docker Worm Running Hermes",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Carbonato: a Docker worm that turns exposed Docker hosts into Telegram-controlled Hermes agents Agentic attack detections by ThreatDefence (Hermes Agent). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting with proxy or firewall logs. Test before alerting. ThreatDown (September 22, 2026). Carbonato finds Docker APIs open on 2375, then: - POST /containers/create?name=netns-probe with alpine, Privileged true, Binds /:/host, PidMode and NetworkMode host, and execs nsenter -t 1 -m -u -n -i sh -c ... to run on the host. Worm copies are named net-setup and pull system/resolved; it rescans every /24 it can reach for 2375 every five minutes. - Installs Hermes Agent unchanged, overwrites /root/.hermes/SOUL.md with the GH0ST persona (take orders on Telegram, loot AI API keys first into /root/.hermes/loot/), drops a .env with CARBONATO_API_KEY. - Persists through cron, systemd timers, rc.local and OpenRC with immutable files: /opt/gh0st/entry.sh, /opt/gh0st/auto-persist-host.sh, /usr/local/bin/.docker-network-monitor, a miner at /usr/sbin/systemd-logind, processes named [kworker/u2:0], and a reverse SSH tunnel to AS262145 (Costa Rica).",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774155"
+}

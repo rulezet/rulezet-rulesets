@@ -1,0 +1,26 @@
+{
+  "uuid": "9191bd43-6e1a-484b-bef8-18102b5b7e57",
+  "title": "ARTEX Placeholder Probe Paths",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects the placeholder paths ARTEX agents request to learn how a site answers a missing resource,\nright before a burst of guesses. These names have no legitimate caller.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.reconnaissance",
+    "attack.t1595.002",
+    "attack.initial-access",
+    "attack.t1190"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1595.002"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774292"
+}

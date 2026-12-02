@@ -1,0 +1,23 @@
+{
+  "uuid": "641da2b9-6ae3-407b-883d-11a84fa42fca",
+  "title": "AWS API Call Denied",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects denied AWS API calls. It is the base rule for the access denied sweep correlation, which\nfinds a new identity trying every discovery call it can think of.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.discovery",
+    "attack.t1580"
+  ],
+  "attack_techniques": [
+    "T1580"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774278"
+}

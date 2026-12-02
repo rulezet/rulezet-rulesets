@@ -1,0 +1,19 @@
+{
+  "uuid": "645462de-0fd0-4caf-876b-fbeee3f1e3f9",
+  "title": "01 Hermes In Attack Mode On A Host",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Hermes Agent set up for attack on a host you monitor: yolo mode, jailbreak skill, red-team persona, attack tools Agentic attack detections by ThreatDefence (Hermes Agent). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting. Test and baseline before alerting. Hermes Agent (NousResearch/hermes-agent) is a legitimate general-purpose agent, so its presence is not the finding. Attackers change it in ways ordinary users rarely do: - Approvals off: hermes --yolo, HERMES_YOLO_MODE, or approvals.mode: off in ~/.hermes/config.yaml. Hunt.io's operator ran it unattended this way inside Thailand's Ministry of Finance network (LinPEAS, SUID search, web root search). - The bundled godmode jailbreak skill (optional-skills/security/godmode): ~/.hermes/skills/security/godmode/scripts/ load_godmode.py, auto_jailbreak.py, parseltongue.py, and ~/.hermes/prefill.json with prefill_messages_file set and agent.system_prompt replaced in config.yaml. Unit 42's knaithe/KnYuan actor ran Hermes on DeepSeek with godmode. - A replaced SOUL.md persona: \"SOUL - Red Team Operator\" (Gambit) or the GH0ST persona Carbonato writes to /root/.hermes/SOUL.md, with loot kept in /root/.hermes/loot/. File events show the write; YARA reads the text. - Attack tools started under Hermes, and python3 -m http.server started from the agent's home folder (Unit 42).",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774157"
+}

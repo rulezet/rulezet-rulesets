@@ -1,0 +1,19 @@
+{
+  "uuid": "355fc66b-1d43-49c2-9848-6505492b8f34",
+  "title": "02 Watchlist Indicator Sweep",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Indicator sweep with the agentic watchlist Agentic attack detections by ThreatDefence (Agent Zero). Source: https://github.com/ThreatDefence/agentic-attack-detections Upload feeds/sentinel-watchlist.csv as a Microsoft Sentinel watchlist with the alias AGENTIC_IOCs and the search key \"value\". A match needs investigation. Addresses are reassigned, so check the reported date and review_by. GTIG published no Agent Zero indicators, so these rows are fingerprints of the software and its exposed UIs.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774236"
+}

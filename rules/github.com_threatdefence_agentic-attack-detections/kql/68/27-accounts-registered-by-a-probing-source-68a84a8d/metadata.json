@@ -1,0 +1,19 @@
+{
+  "uuid": "68a84a8d-3931-4fad-9249-17420bb89e42",
+  "title": "27 Accounts Registered By A Probing Source",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Accounts registered by a source that is also probing the application ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel. Test and baseline before alerting. From the ARTEX source code. Workers are told to test on objects they own first and to touch at most three objects that belong to someone else (agent/worker.go:285). In practice they register their own accounts on the target with a strong unique password, store them with save_task_credential and hand them to the next worker (agent/tools_creds.go:92-117), so authenticated testing starts with sign-ups from the same address that is reading the application. The seeded safety rules block HTTP DELETE and paths such as /delete, /remove, /purge and /reset-all (db/db.go:437-720, deleteEndpointPathPattern at :688), so an ARTEX source that creates accounts and objects rarely deletes them. Adjust the registration paths to your applications. Operators can delete the safety rules, so the DELETE check is a hint, not a filter.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774254"
+}

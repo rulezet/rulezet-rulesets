@@ -1,0 +1,19 @@
+{
+  "uuid": "1a5404a9-4ee6-4cb8-84aa-a84a5128889f",
+  "title": "01 Indicator Sweep",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Indicator sweep Agentic attack detections by ThreatDefence (PentAGI). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Microsoft Sentinel and Defender XDR advanced hunting. Test and baseline before alerting. Addresses published for PentAGI so far: the PaperCut exploitation host Hunt.io tied to a PentAGI certificate, and exposed or renamed PentAGI consoles RST Cloud verified on November 2, 2026. An exposed console is not proof of malicious use, so treat those as leads. update.pentagi.com is PentAGI's own update service: a host of yours calling it every three hours is running PentAGI. Hunt from August 1, 2026, the earliest malicious use GTIG reports.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774160"
+}

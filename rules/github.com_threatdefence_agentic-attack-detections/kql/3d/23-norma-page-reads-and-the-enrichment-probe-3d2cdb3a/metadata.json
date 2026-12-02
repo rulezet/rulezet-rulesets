@@ -1,0 +1,19 @@
+{
+  "uuid": "3d2cdb3a-75f2-42c9-806a-f33eedd325dc",
+  "title": "23 Norma Page Reads And The Enrichment Probe",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "ARTEX page reads (norma/0.4) and the enrichment probe that follows ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel. Test and baseline before alerting. From the ARTEX source code. Every WebFetch call the agents make is a plain GET with the user agent \"norma/0.4\", hard-coded in the agent library ARTEX builds against (BaaRai/Norma v0.4.11, tool/webfetch.go:236). WebFetch refuses .js, .css, image, font and media URLs (tool/webfetch.go:177-204), so the source reads pages and API responses but never loads the assets a browser would. When an agent records a new site, ARTEX's enrichment engine sends one more GET to it with Go's default \"Go-http-client/1.1\", Connection: close, redirects not followed and certificate checks off (enrich/enrich.go:104-128, 247). Both leave from the ARTEX host, so they share a source address. Changing \"norma/0.4\" needs a rebuild. ARTEX_TARGET_USER_AGENT does not replace it, because it only fills in requests that carry no user agent (egress/egress.go:459). It does replace the Go default on the enrichment probe, so the second half is the more fragile one. Other tools built on norma share the user agent: treat a match as a lead.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774244"
+}

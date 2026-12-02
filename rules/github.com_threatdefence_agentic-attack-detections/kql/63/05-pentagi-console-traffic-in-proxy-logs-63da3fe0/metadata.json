@@ -1,0 +1,19 @@
+{
+  "uuid": "63da3fe0-d20c-463e-834f-5821b31c695f",
+  "title": "05 Pentagi Console Traffic In Proxy Logs",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "PentAGI console and update traffic in your outbound proxy logs Agentic attack detections by ThreatDefence (PentAGI). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Microsoft Sentinel. Needs a proxy that records full URLs (TLS inspection). Test before alerting. From the PentAGI source code. People on your network driving a remote PentAGI console, or a PentAGI host behind your proxy, leave requests a proxy can name: - The console API under /api/v1: /api/v1/info answers without a session and reports the configured model providers, /api/v1/graphql carries the flows, /api/v1/graphql/playground and the Swagger UI (\"PentAGI Swagger API\") exist in developer builds (backend/pkg/server/router.go:72, 297-301, 522). Default port 8443, HTTPS with a PentAGI CA certificate. - The update check: POST https://update.pentagi.com/api/v1/proxy/updates/pentagi/check every 3 hours, with a proof-of-work ticket fetched first (backend/pkg/server/update/update.go:52). Ports and the update interval are configuration. The API paths and the update endpoint need a code change.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774162"
+}

@@ -1,0 +1,26 @@
+{
+  "uuid": "6195e638-7c76-42e6-b94f-011dafd6d38b",
+  "title": "ARTEX User Agent in Entra ID Sign-In Logs",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects Entra ID sign-ins whose user agent names ARTEX.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1078.004",
+    "attack.credential-access",
+    "attack.t1110.003"
+  ],
+  "attack_techniques": [
+    "T1078.004",
+    "T1110.003"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774286"
+}

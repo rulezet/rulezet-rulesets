@@ -1,0 +1,19 @@
+{
+  "uuid": "7b8cad13-3af5-4864-b3fc-f821da387eaa",
+  "title": "31 Antifox Iis Web Shell Then Aws Enumeration",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "AntiFox intrusion pattern: an IIS web shell, web.config theft, then AWS enumeration from hosting infrastructure Agentic attack detections by ThreatDefence (ARTEX, AntiFox fork). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting and Microsoft Sentinel with AWS CloudTrail. Test and baseline before alerting. Arctic Wolf Labs (November 10, 2026) tied AntiFox consoles on Alibaba Cloud (47.79.4.33, 8.208.101.210) to intrusions: - w3wp.exe wrote an ASPX web shell (pwn*.aspx) into an upload folder and started cmd.exe, powershell.exe, where.exe, whoami.exe and icacls.exe to check the user, list the app folder and test write access to the web root. - PowerShell read web.config connection strings and app settings through System.Web.Configuration (WebConfigurationManager, WebConfigurationFileMap, VirtualDirectoryMapping), and copied config and logs into the upload folder under .txt names (cfg*.txt, wc*.txt, el*.txt). - With AWS keys, one source cycled through several identities and sent hundreds of List, Get and Describe calls across dozens of services in about half an hour (Boto3/Botocore 1.43.125). Most were denied; a GetSecretValue on a production secret and S3 GetObject, CopyObject and DeleteObject calls succeeded. AntiFox is ARTEX's code renamed, so the other ARTEX hunts apply too. Do not dismiss a burst because most calls failed.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774251"
+}

@@ -1,0 +1,26 @@
+{
+  "uuid": "c306dbd9-cd51-46c6-a3ef-2b611cd76cb0",
+  "title": "Unsigned JWT With alg none Sent to a Web Application",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects a JSON Web Token whose header decodes to alg none, sent in a query string. ARTEX sprays the\nsame unsigned token across dozens of SSO paths to test for signature bypass. An alg none token has\nno legitimate use against a production SSO route.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.credential-access",
+    "attack.t1606.001",
+    "attack.initial-access",
+    "attack.t1190"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1606.001"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774295"
+}

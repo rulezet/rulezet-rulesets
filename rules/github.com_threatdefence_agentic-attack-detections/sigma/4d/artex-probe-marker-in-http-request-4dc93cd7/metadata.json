@@ -1,0 +1,26 @@
+{
+  "uuid": "4dc93cd7-f53c-4d93-9aac-82cb2e64b9b8",
+  "title": "ARTEX Probe Marker in HTTP Request",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects the X-ARTX-KEY request header and ARTEX probe marker strings in requests. Community-\nreported, so treat a match as a lead and confirm with other activity from the same source.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.reconnaissance",
+    "attack.t1595.002",
+    "attack.initial-access",
+    "attack.t1190"
+  ],
+  "attack_techniques": [
+    "T1190",
+    "T1595.002"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774291"
+}

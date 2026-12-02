@@ -1,0 +1,19 @@
+{
+  "uuid": "b6728617-d25e-483f-8259-5771787d70cd",
+  "title": "01 Webshell Manager And Os Probe",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "CyberStrikeAI webshell manager driving a webshell on your servers Agentic attack detections by ThreatDefence (CyberStrikeAI). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting with web and proxy logs in Microsoft Sentinel. Test before alerting. From the CyberStrikeAI source code (AIPentest/CyberStrikeAI at af6cf750). Once its agent plants a webshell, the console's webshell manager talks to it directly: - Every request carries the user agent \"Mozilla/5.0 (compatible; CyberStrikeAI-WebShell/1.0)\" (internal/handler/webshell.go:799). - Commands go in a \"cmd\" parameter next to a \"pass\" parameter, POSTed as a form or, in GET mode, in the query string. - The first thing it runs on a new shell is \"echo :OSPROBE_%OS%:END\" to tell Windows from Linux (webshell_probe.go:13). On Windows the web server's shell prints :OSPROBE_Windows_NT:END; on Linux the variable stays unexpanded. The user agent and parameter names are code; the OS probe needs a code change. Elastic lists the user agent and the probe.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774051"
+}

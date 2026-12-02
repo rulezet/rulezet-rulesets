@@ -1,0 +1,23 @@
+{
+  "uuid": "86ebc5e4-7e86-4c99-a1dd-cd5d91edbdf6",
+  "title": "CyberStrikeAI User Agents or Implant Check-in in Proxy Logs",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects CyberStrikeAI traffic leaving your network: the console's own user agents (CyberStrikeAI/<version> to\ninternet search APIs and chat bots, CyberStrikeAI-WebShell/ to webshells) and the implant's default user agent, a\nChrome string cut short after AppleWebKit/537.36 that no browser sends, matched exactly.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.command-and-control",
+    "attack.t1071.001"
+  ],
+  "attack_techniques": [
+    "T1071.001"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774057"
+}

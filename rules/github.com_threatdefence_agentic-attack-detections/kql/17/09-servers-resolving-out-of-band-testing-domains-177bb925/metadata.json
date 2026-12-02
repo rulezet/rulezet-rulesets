@@ -1,0 +1,19 @@
+{
+  "uuid": "177bb925-566e-499c-a432-071d319fefde",
+  "title": "09 Servers Resolving Out Of Band Testing Domains",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Servers resolving out-of-band testing domains: blind bugs being confirmed against you Agentic attack detections by ThreatDefence (cross-framework behavior). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting and Microsoft Sentinel DNS logs. Test and baseline before alerting. Agents confirm blind SQL injection, SSRF, XXE, command injection and log4j-style bugs by making the target look up or fetch a unique name under a callback service, then checking the service for the hit. Strix's sandbox ships interactsh-client and its skills tell the agent to use *.oast.fun; nuclei uses the same interactsh servers; CyberStrikeAI's operators used dnslog.cn; Burp uses oastify.com. When one of YOUR servers resolves or contacts one of these names, a payload ran on it, and the process that did it is the vulnerable one. Pentests and bug bounty hunters do this too.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774043"
+}

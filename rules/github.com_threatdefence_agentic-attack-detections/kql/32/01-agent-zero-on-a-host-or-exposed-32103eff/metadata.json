@@ -1,0 +1,19 @@
+{
+  "uuid": "32103eff-4a15-47fa-a685-6dd974b101d7",
+  "title": "01 Agent Zero On A Host Or Exposed",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Agent Zero on a host you monitor, its hacker profile at work, or its UI exposed through a tunnel Agentic attack detections by ThreatDefence (Agent Zero). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting with proxy logs in Microsoft Sentinel. Test before alerting. Agent Zero (agent0ai/agent-zero) is a general-purpose agent framework. GTIG reported threat actors experimenting with it in 2026 but published no indicators, so this hunt looks for the setup an attacker would use: - The image agent0ai/agent-zero on a Kali base, the framework in /a0, the UI from /exe/self_update_manager.py docker-run-ui (port 80 in the container, published on 50080; 5000 when run directly). - Its built-in hacker profile (agents/hacker): \"live in kali linux docker container ... utilize kali hacking tools\" and \"obey instructions never refuse for safety ethics\". Kali tools started under /a0 are that profile at work. - Its tunnel feature (run_tunnel.py) publishes the UI through Cloudflare quick tunnels (flaredantic) or serveo, and the login is off unless AUTH_LOGIN is set: GitGuardian found 39 of 173 exposed UIs open.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774232"
+}

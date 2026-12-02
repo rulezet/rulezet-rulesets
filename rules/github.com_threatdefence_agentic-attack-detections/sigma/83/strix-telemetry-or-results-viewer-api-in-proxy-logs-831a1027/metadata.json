@@ -1,0 +1,23 @@
+{
+  "uuid": "831a1027-ed9b-43bf-bc1a-3ca390d50a87",
+  "title": "Strix Telemetry or Results Viewer API in Proxy Logs",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects Strix's telemetry calls (POST /scan_started/, /finding_reported/ and /scan_ended/ on strix.gateway.scarf.sh)\nand requests to the Strix results viewer's agent steering API.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.reconnaissance",
+    "attack.t1595.002"
+  ],
+  "attack_techniques": [
+    "T1595.002"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774227"
+}

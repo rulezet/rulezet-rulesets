@@ -1,0 +1,28 @@
+{
+  "uuid": "a9cb9389-ffc9-4896-8ee8-4a7db8902937",
+  "title": "Microsoft Exchange IIS Worker Child Shell - STRICT",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects an Exchange IIS worker process spawning a shell or scripting interpreter. This is consistent with webshell activity or other server-side execution, but this event-level rule does not perform temporal correlation with a ProxyLogon or ProxyShell request; SOC L1 should correlate the host and time window, then confirm any webshell file, source request, and administrator activity.\nDétecte le lancement d’un shell ou d’un interpréteur par le processus IIS Exchange. Cela est compatible avec une activité de webshell ou une autre exécution côté serveur, mais cette règle événementielle ne réalise pas de corrélation temporelle avec une requête ProxyLogon ou ProxyShell ; le SOC L1 doit corréler l’hôte et la fenêtre temporelle, puis confirmer tout webshell, la requête source et l’activité d’administration.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.t1505.003",
+    "attack.execution",
+    "attack.t1059",
+    "cve.2021-26855",
+    "cve.2021-34473"
+  ],
+  "attack_techniques": [
+    "T1059",
+    "T1505.003"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/773984"
+}

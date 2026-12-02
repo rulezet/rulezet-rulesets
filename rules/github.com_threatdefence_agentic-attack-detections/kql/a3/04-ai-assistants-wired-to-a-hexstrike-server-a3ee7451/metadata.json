@@ -1,0 +1,19 @@
+{
+  "uuid": "a3ee7451-03c7-49da-8491-1bd93fecf4fb",
+  "title": "04 Ai Assistants Wired To A Hexstrike Server",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "AI assistants wired to a HexStrike server, and its tool API in proxy logs Agentic attack detections by ThreatDefence (HexStrike). Source: https://github.com/ThreatDefence/agentic-attack-detections Example hunt for Defender XDR advanced hunting and Microsoft Sentinel. Test before alerting. From the HexStrike source code. HexStrike has no model of its own. An AI assistant (Claude Desktop, Claude Code, Cursor, VS Code or any MCP client) starts its MCP client, \"python3 hexstrike_mcp.py --server http://<host>:8888\" (hexstrike-ai-mcp.json), which forwards each tool call to the server as POST /api/tools/<tool> or /api/command with python-requests, after retrying GET /health. So a workstation running an assistant with HexStrike attached shows the client process under the assistant, and its traffic shows calls to a remote :8888 tool API. The MCP client can be renamed; the /api/tools/ and /api/command paths and the /health retry need a code change.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774195"
+}

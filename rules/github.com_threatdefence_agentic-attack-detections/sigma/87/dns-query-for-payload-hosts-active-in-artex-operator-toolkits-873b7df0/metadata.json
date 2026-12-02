@@ -1,0 +1,23 @@
+{
+  "uuid": "873b7df0-0809-45a8-ba95-d7140b75fda7",
+  "title": "DNS Query for Payload Hosts Active in ARTEX Operator Toolkits",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects lookups for payload hosts that ThreatDefence saw active in ARTEX operator toolkits on November 20, 2026.\nFortinet separately reports the vietnam852.com hosts serving Gh0st RAT and an XMRig miner to brute-forced SQL Servers.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.command-and-control",
+    "attack.t1105"
+  ],
+  "attack_techniques": [
+    "T1105"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774303"
+}

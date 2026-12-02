@@ -1,0 +1,19 @@
+{
+  "uuid": "b8279e26-04e6-4c91-b50a-d84e07385c77",
+  "title": "18 Service Principal Secret Failures Then Success",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Service principal secret guessing followed by a success ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel. Test and baseline before alerting. Storm-0940's agents signed in as compromised applications. A source that fails with invalid client secrets (AADSTS7000215) or expired secrets (AADSTS7000222) and then succeeds, or that signs in as three or more service principals, is worth a look.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774260"
+}

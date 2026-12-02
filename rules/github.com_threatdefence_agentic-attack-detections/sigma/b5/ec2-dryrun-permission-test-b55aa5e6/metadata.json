@@ -1,0 +1,23 @@
+{
+  "uuid": "b55aa5e6-0879-49d1-b448-3d58fc64d2ac",
+  "title": "EC2 DryRun Permission Test",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects EC2 calls made with the DryRun flag. On its own this is a weak signal. It is the base rule\nfor the DryRun burst correlation, which looks for many such calls from one identity in a few\nminutes.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.discovery",
+    "attack.t1580"
+  ],
+  "attack_techniques": [
+    "T1580"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774282"
+}

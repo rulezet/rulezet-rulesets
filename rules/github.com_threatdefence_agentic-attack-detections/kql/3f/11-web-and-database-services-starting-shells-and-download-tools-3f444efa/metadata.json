@@ -1,0 +1,19 @@
+{
+  "uuid": "3f444efa-faa0-47c0-a389-3f2aa750d0e1",
+  "title": "11 Web And Database Services Starting Shells And Download Tools",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Web and database services starting shells and download tools ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel and Defender XDR advanced hunting. Test and baseline before alerting. A web shell, a command injection flaw and a database that can run operating system commands all look the same in process data: the service starts a shell. The threshold of five different commands in ten minutes picks out the agent's trial and error. Lower it to find a single careful command.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774252"
+}

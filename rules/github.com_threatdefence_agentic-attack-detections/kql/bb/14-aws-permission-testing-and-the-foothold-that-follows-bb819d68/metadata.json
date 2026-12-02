@@ -1,0 +1,19 @@
+{
+  "uuid": "bb819d68-7d6d-4731-b9b3-fbcecc5128a4",
+  "title": "14 Aws Permission Testing And The Foothold That Follows",
+  "format": "kql",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "AWS permission testing and the foothold that follows ARTEX detections by ThreatDefence. Source: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting Example hunt for Microsoft Sentinel and Defender XDR advanced hunting. Test and baseline before alerting. Check `GetCallerIdentity` from the same identity just before either result. It is the first call most stolen keys make.",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774263"
+}

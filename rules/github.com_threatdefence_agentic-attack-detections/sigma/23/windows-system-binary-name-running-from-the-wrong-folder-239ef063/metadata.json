@@ -1,0 +1,23 @@
+{
+  "uuid": "239ef063-afd4-496f-8d33-0f502936f4d4",
+  "title": "Windows System Binary Name Running From the Wrong Folder",
+  "format": "sigma",
+  "author": "ThreatDefence",
+  "license": "MIT",
+  "license_verified": true,
+  "description": "Detects smss.exe, winlogon.exe, dllhost.exe, sihost.exe and MicrosoftEdgeUpdate.exe started from a folder\nother than their real one. A toolkit active in ARTEX operations ships Gh0st RAT as winlogon.exe and an XMRig\nminer as MicrosoftEdgeUpdate.exe, downloaded into user-writable folders.\n",
+  "source": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.stealth",
+    "attack.t1036.005"
+  ],
+  "attack_techniques": [
+    "T1036.005"
+  ],
+  "cve": [],
+  "created_at": "2026-11-21",
+  "last_modified": "2026-11-21",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/774300"
+}
