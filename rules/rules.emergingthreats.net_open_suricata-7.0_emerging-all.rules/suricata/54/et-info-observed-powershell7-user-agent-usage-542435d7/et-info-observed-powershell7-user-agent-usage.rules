@@ -1,0 +1,1 @@
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"ET INFO Observed PowerShell/7 User Agent Usage"; flow:established,to_server; http.user_agent; content:"powershell/7"; nocase; fast_pattern; classtype:misc-activity; sid:2071745; rev:1; metadata:created_at 2026_08_22, confidence High, signature_severity Unknown, updated_at 2026_08_24;)
