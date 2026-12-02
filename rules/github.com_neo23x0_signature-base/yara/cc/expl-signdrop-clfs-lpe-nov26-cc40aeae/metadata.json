@@ -1,0 +1,19 @@
+{
+  "uuid": "cc40aeae-cd09-4c14-bd8b-13ec03a8df75",
+  "title": "EXPL_SignDrop_CLFS_LPE_Nov26",
+  "format": "yara",
+  "author": "Florian Roth",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects SignDrop (SigDrop.exe), a Windows local privilege escalation exploit by Nightmare-Eclipse (MSNightmare) that abuses the CLFS authentication mitigation. It coerces Microsoft Defender via the signature update RPC into creating a CLFS authentication file (.cnpf) as SYSTEM, redirected to C:\\\\Program Files\\\\Common Files\\\\microsoft shared\\\\ink\\\\hid.dll, and then gets that DLL loaded on the UAC secure desktop.",
+  "source": "https://github.com/Neo23x0/signature-base",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-15",
+  "last_modified": "2026-11-15",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/773607"
+}

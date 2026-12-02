@@ -1,0 +1,19 @@
+{
+  "uuid": "db0753ce-284f-4692-b72a-417e052d9ccc",
+  "title": "EXPL_SignDrop_Payload_DLL_Nov26",
+  "format": "yara",
+  "author": "Florian Roth",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects the hid.dll payload of the SignDrop CLFS privilege escalation exploit, which gets loaded as SYSTEM on the UAC secure desktop, switches to the user's default desktop, starts conhost.exe as SYSTEM and terminates consent.exe. Also matches SignDrop executables that embed the payload as a resource.",
+  "source": "https://github.com/Neo23x0/signature-base",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-15",
+  "last_modified": "2026-11-15",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/773608"
+}
