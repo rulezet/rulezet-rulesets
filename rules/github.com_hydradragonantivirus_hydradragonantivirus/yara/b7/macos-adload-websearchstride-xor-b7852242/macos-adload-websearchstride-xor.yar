@@ -1,0 +1,18 @@
+rule macos_adload_websearchstride_xor {
+  meta:
+    description = "MACOS.ADLOAD"
+
+  strings:
+    $xor = {
+
+      32 0c 18 88 8d ?? f3 ff
+      ff 48 8b ?5 ?8 ?? ?? ??
+      ?? ?? ?? 88 08 48 ff 45
+      b8 eb ?? 4c 89 ff 4c 89
+      ?? [0-1] e8 ?? ?? ?? ??
+      48 ?? ?? ?? 75 ??
+    }
+
+  condition:
+    BINARYALERT_Macho_PRIVATE and all of them
+}

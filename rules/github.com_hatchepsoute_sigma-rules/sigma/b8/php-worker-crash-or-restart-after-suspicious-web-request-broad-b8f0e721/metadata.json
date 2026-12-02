@@ -1,0 +1,31 @@
+{
+  "uuid": "b8f0e721-1e7a-4272-9321-1694e53846ff",
+  "title": "PHP Worker Crash or Restart After Suspicious Web Request - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a PHP runtime or PHP-FPM worker crash, abort, or restart message that may follow a suspicious multipart request. This is an early-warning signal for PHP2Shell-like memory corruption, but it does not prove exploitation because malformed uploads, resource exhaustion, and ordinary service failures can produce the same messages. SOC L1 should correlate the event with web requests, PHP version, worker reuse, process creation, and outbound connections.\nDétecte un crash, un abandon ou un redémarrage d’un runtime PHP ou d’un worker PHP-FPM pouvant suivre une requête multipart suspecte. Il s’agit d’un signal d’alerte précoce compatible avec une corruption mémoire de type PHP2Shell, mais il ne prouve pas une exploitation, car des uploads malformés, une saturation de ressources ou une panne ordinaire peuvent produire les mêmes messages. Le SOC L1 doit corréler l’événement avec les requêtes web, la version de PHP, la réutilisation du worker, la création de processus et les connexions sortantes.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.initial-access",
+    "attack.t1190",
+    "cve.2026-109618",
+    "cve.2026-109619",
+    "cve.2026-115560",
+    "cve.2026-126714",
+    "cve.2026-129182",
+    "cve.2026-129474",
+    "cve.2026-129481",
+    "cve.2026-129496"
+  ],
+  "attack_techniques": [
+    "T1190"
+  ],
+  "cve": [],
+  "created_at": "2026-11-07",
+  "last_modified": "2026-11-07",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/772394"
+}

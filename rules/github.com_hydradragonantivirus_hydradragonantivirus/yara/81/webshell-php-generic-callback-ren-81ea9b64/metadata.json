@@ -1,0 +1,21 @@
+{
+  "uuid": "81ea9b64-58e5-486d-ac28-c336d967b570",
+  "title": "webshell_php_generic_callback_ren",
+  "format": "yara",
+  "author": "Arnim Rupp",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "license_verified": false,
+  "description": "php webshell having some kind of input and using a callback to execute the payload. restricted to small files or would give lots of false positives",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "webshell",
+    "prod"
+  ],
+  "attack_techniques": [],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/772338"
+}

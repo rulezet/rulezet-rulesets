@@ -1,0 +1,25 @@
+{
+  "uuid": "041a78f9-3245-4238-a9f2-69eed01e789b",
+  "title": "DNS Query to Wildcard DNS Services - Windows",
+  "format": "sigma",
+  "author": "MahirAli Khan, Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects DNS queries to public wildcard DNS services that dynamically resolve subdomains to IP addresses embedded in the subdomain.\nAdversaries abuse these services to establish C2 channels or stage phishing infrastructure without registering a custom domain, potentially to evade detection and attribution.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.command-and-control",
+    "attack.t1071.004",
+    "attack.t1568"
+  ],
+  "attack_techniques": [
+    "T1071.004",
+    "T1568"
+  ],
+  "cve": [],
+  "created_at": "2026-11-07",
+  "last_modified": "2026-11-07",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/772391"
+}

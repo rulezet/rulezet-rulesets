@@ -1,0 +1,26 @@
+{
+  "uuid": "106ba285-1e7e-4540-833f-e5f327ad97a9",
+  "title": "Potential PHP2Shell Oversized PHP Session Cookie Disclosure - BROAD",
+  "format": "sigma",
+  "author": "Adama ASSIONGBON (SOC & CTI Consultant), https://linkedin.com/in/adama-assiongbon-9029893a",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects an unusually long PHP session cookie in an HTTP response, a behavior reported during PHP2Shell memory-disclosure research. This is an early-warning signal and does not prove code execution because applications, proxies, or custom session handlers may legitimately emit long cookies; SOC L1 should correlate the response with multipart requests, PHP errors, worker crashes, and the affected PHP version without storing the raw cookie value.\nDétecte un cookie de session PHP anormalement long dans une réponse HTTP, un comportement rapporté lors des recherches sur la divulgation mémoire PHP2Shell. Il s’agit d’un signal d’alerte précoce et non d’une preuve d’exécution de code, car des applications, proxies ou gestionnaires de session personnalisés peuvent légitimement émettre de longs cookies ; le SOC L1 doit corréler la réponse avec des requêtes multipart, des erreurs PHP, des crashes de workers et la version PHP affectée sans stocker la valeur brute du cookie.\n",
+  "source": "https://github.com/Hatchepsoute/sigma-rules",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.credential-access",
+    "attack.collection",
+    "attack.t1212",
+    "cve.2026-109618",
+    "cve.2026-109619"
+  ],
+  "attack_techniques": [
+    "T1212"
+  ],
+  "cve": [],
+  "created_at": "2026-11-07",
+  "last_modified": "2026-11-07",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/772395"
+}

@@ -1,0 +1,24 @@
+rule macos_magicplant_dropper_obfuscated_function: adware {
+  meta:
+    description = "MACOS.ADLOAD"
+
+  strings:
+    $function = {
+      A8 01 75 02 EB 21 C6 03
+      01 48 8D 7D D8 BE 01 00
+      00 00 ?? ?? ?? ?? ?? 48
+      8B 45 D8 48 89 43 08 48
+      89 DF ?? ?? ?? ?? ?? 48
+      89 DF ?? ?? ?? ?? ?? A8
+      01 75 02 EB 4E 48 8B 5B
+      08 48 8B 75 D0 4C 8D 75
+      80 4C 89 F7 ?? ?? ?? ??
+      ?? 48 89 DF 4C 89 F6 ??
+      ?? ?? ?? ?? [0-2] 48 89
+      C3 [0-2] 48 8D 7D 80 ??
+      ?? ?? ?? ??
+    }
+
+  condition:
+    BINARYALERT_Macho_PRIVATE and filesize < 250KB and $function
+}

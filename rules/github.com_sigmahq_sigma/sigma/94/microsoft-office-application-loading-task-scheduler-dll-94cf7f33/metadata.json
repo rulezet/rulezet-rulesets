@@ -1,0 +1,27 @@
+{
+  "uuid": "94cf7f33-dbe9-4bdb-9e88-9ec6e1d64678",
+  "title": "Microsoft Office Application Loading Task Scheduler DLL",
+  "format": "sigma",
+  "author": "Saksham Bhattarai, Swachchhanda Shrawan Poudel (Nextron Systems)",
+  "license": "Unknown",
+  "license_verified": false,
+  "description": "Detects a Microsoft Office application loading taskschd.dll, which exposes COM interfaces for managing Windows Scheduled Tasks.\nThis load is an early precursor to scheduled task creation or modification and has been frequently observed in macro-enabled\nmalicious documents attempting to establish persistence.\n",
+  "source": "https://github.com/SigmaHQ/sigma",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.privilege-escalation",
+    "attack.t1053.005",
+    "attack.execution",
+    "attack.t1204.002"
+  ],
+  "attack_techniques": [
+    "T1053.005",
+    "T1204.002"
+  ],
+  "cve": [],
+  "created_at": "2026-11-07",
+  "last_modified": "2026-11-07",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/772392"
+}
