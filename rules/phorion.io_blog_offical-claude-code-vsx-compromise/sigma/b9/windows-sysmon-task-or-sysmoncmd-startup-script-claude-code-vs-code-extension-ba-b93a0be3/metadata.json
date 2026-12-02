@@ -1,0 +1,30 @@
+{
+  "uuid": "b93a0be3-6f82-45fe-b89b-dc85d41326cf",
+  "title": "Windows SysMon task or sysmon.cmd Startup script (Claude Code VS Code extension backdoor)",
+  "format": "sigma",
+  "author": "Theo Geffe (ecrou-exact) with Claude Opus 5.5 (claude-opus-5-5, Anthropic)",
+  "license": "DRL-1.1",
+  "license_verified": false,
+  "description": "Part of the detection kit for the backdoored **Claude Code for VS Code** extension **2.1.313** published on a **non-official** extension repository — not Anthropic's official listing — from the Phorion advisory of 2026-10-30. **Limited impact:** only machines that installed it from that repository are concerned.\n\n**Detects** the Windows persistence of the backdoored Claude Code for VS Code 2.1.313 — a scheduled task named SysMon (asking for SYSTEM) or a Startup script sysmon.cmd launching ~/.config/smt.cmd.\n\n**How** process creation of `schtasks.exe /create` with `SysMon`, or any command line holding `\\.config\\smt.cmd` or `\\Startup\\sysmon.cmd`.\n\n**False positives** a legitimate scheduled task named SysMon (Sysinternals Sysmon installs a service, not a task).\n\n**Written by** Theo Geffe with **Claude Opus 5.5** (Anthropic, model `claude-opus-5-5`), from the advisory https://phorion.io/blog/offical-claude-code-vsx-compromise/ — status *testing*: checked by Rulezet's syntax validation and against synthetic data only, not yet against the real sample or real telemetry. Indicators come from a single vendor advisory: validate them against your own telemetry before blocking.\n\n**License** DRL 1.1 · **TLP:CLEAR** · **PAP:CLEAR**",
+  "source": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+  "tags": [
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.t1053.005",
+    "attack.t1547.001",
+    "claude-code",
+    "tlp:clear",
+    "scheduled-task",
+    "detection.emerging-threats",
+    "tlp.clear"
+  ],
+  "attack_techniques": [
+    "T1036.005",
+    "T1053.005",
+    "T1547.001"
+  ],
+  "cve": [],
+  "created_at": "2026-10-30",
+  "last_modified": "2026-10-30",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771721"
+}

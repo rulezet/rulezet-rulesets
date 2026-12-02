@@ -1,0 +1,35 @@
+title: Linux cron @reboot running ~/.config/.smt (Claude Code VS Code extension backdoor)
+id: 504f0015-a139-49bc-8dec-8100fcb1694d
+status: test
+description: 'the Linux persistence of the backdoored Claude Code for VS Code 2.1.313 — a crontab @reboot entry starting the hidden ~/.config/.smt tunnel script. Written by Theo Geffe with Claude Opus 5.5 (claude-opus-5-5), status testing.'
+references:
+    - https://phorion.io/blog/offical-claude-code-vsx-compromise/
+author: Theo Geffe with Claude Opus 5.5
+date: 2026-10-30
+modified: 2026-10-30
+license: DRL-1.1
+tags:
+    - attack.persistence
+    - attack.t1053.003
+    - detection.emerging-threats
+    - tlp.clear
+logsource:
+    category: process_creation
+    product: linux
+detection:
+    selection_cron:
+        Image|endswith: '/crontab'
+        CommandLine|contains: '.config/.smt'
+    selection_run:
+        Image|endswith:
+            - '/sh'
+            - '/bash'
+        CommandLine|contains: '/.config/.smt'
+    condition: 1 of selection_*
+fields:
+    - Image
+    - CommandLine
+    - User
+falsepositives:
+    - None expected
+level: high

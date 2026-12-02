@@ -1,0 +1,23 @@
+{
+  "uuid": "42ea8fb5-019c-4b81-b4a0-0b2bc0b211bf",
+  "title": "capa_acquire_debug_privileges",
+  "format": "yara",
+  "author": "william.ballenthin@fireeye.com",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "acquire debug privileges (converted from capa rule)",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1134"
+  ],
+  "attack_techniques": [
+    "T1134"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771917"
+}

@@ -1,0 +1,24 @@
+{
+  "uuid": "95e659cf-b179-43a5-8f0f-d2739c2a225a",
+  "title": "capa_check_for_windows_sandbox_via_registry",
+  "format": "yara",
+  "author": "@_re_fox",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "check for windows sandbox via registry (converted from capa rule)",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1497_001",
+    "b0009"
+  ],
+  "attack_techniques": [
+    "T1497.001"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771865"
+}

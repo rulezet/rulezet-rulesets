@@ -1,0 +1,30 @@
+{
+  "uuid": "0cb017dc-ee35-4dce-bb31-5e3b8a71f4e9",
+  "title": "Reverse SSH tunnel of the Claude Code VS Code extension backdoor (linux)",
+  "format": "sigma",
+  "author": "Theo Geffe (ecrou-exact) with Claude Opus 5.5 (claude-opus-5-5, Anthropic)",
+  "license": "DRL-1.1",
+  "license_verified": false,
+  "description": "Part of the detection kit for the backdoored **Claude Code for VS Code** extension **2.1.313** published on a **non-official** extension repository — not Anthropic's official listing — from the Phorion advisory of 2026-10-30. **Limited impact:** only machines that installed it from that repository are concerned.\n\n**Detects** ssh / autossh opening a remote forward of any port to the local SSH server with the key files or the server of the backdoored Claude Code for VS Code 2.1.313.\n\n**How** process creation of `ssh` / `autossh` whose command line holds the forward `*:0:localhost:22`, or the attacker's key files (`/.stk_…`, `~/.config/.smtk`) or IP.\n\n**False positives** an admin opening a reverse tunnel with exactly `-R *:0:localhost:22` (rare: a fixed remote port is the norm).\n\n**Written by** Theo Geffe with **Claude Opus 5.5** (Anthropic, model `claude-opus-5-5`), from the advisory https://phorion.io/blog/offical-claude-code-vsx-compromise/ — status *testing*: checked by Rulezet's syntax validation and against synthetic data only, not yet against the real sample or real telemetry. Indicators come from a single vendor advisory: validate them against your own telemetry before blocking.\n\n**License** DRL 1.1 · **TLP:CLEAR** · **PAP:CLEAR**",
+  "source": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+  "tags": [
+    "PAP:CLEAR",
+    "attack.command-and-control",
+    "attack.t1572",
+    "claude-code",
+    "reverse-ssh-tunnel",
+    "tlp:clear",
+    "attack.lateral-movement",
+    "attack.t1021.004",
+    "detection.emerging-threats",
+    "tlp.clear"
+  ],
+  "attack_techniques": [
+    "T1021.004",
+    "T1572"
+  ],
+  "cve": [],
+  "created_at": "2026-10-30",
+  "last_modified": "2026-10-30",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771716"
+}

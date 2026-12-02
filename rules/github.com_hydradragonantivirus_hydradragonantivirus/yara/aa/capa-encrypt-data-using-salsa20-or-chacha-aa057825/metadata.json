@@ -1,0 +1,23 @@
+{
+  "uuid": "aa057825-f6d0-4439-86f6-d095a00b4782",
+  "title": "capa_encrypt_data_using_Salsa20_or_ChaCha",
+  "format": "yara",
+  "author": "moritz.raabe@fireeye.com",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "encrypt data using Salsa20 or ChaCha (converted from capa rule)",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1027"
+  ],
+  "attack_techniques": [
+    "T1027"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771905"
+}

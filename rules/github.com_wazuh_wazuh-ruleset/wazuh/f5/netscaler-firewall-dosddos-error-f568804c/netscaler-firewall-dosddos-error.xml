@@ -1,0 +1,6 @@
+<rule id="80129" level="4">
+        <if_sid>80100</if_sid>
+        <match>APPFW APPFW_XML_ERR_DOS|APPFW APPFW_XML_DDOS_ERR|APPFW_RESP APPFW_XML_DDOS_ERR_MSG_SEND_FAI|APPFW_RESP APPFW_XML_DOS_ERR_CHAR_DATA_LENGTH</match>
+        <description>Netscaler: Firewall: DOS\DDOS error</description>
+        <group>netscaler-appfw,pci_dss_1.4,pci_dss_11.4,gpg13_3.5,gdpr_IV_35.7.d,hipaa_164.312.a.1,nist_800_53_SC.7,nist_800_53_SI.4,tsc_CC6.7,tsc_CC6.8,tsc_CC6.1,tsc_CC7.2,tsc_CC7.3,</group>
+    </rule>

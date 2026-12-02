@@ -1,0 +1,10 @@
+<rule id="80106" level="10">
+        <if_sid>80100</if_sid>
+        <match>UI CMD_EXECUTED|API CMD_EXECUTED</match>
+        <regex>Command "(\.*delete\.*)"</regex>
+        <description>Netscaler: UI/API dangerous command</description>
+        <mitre>
+            <id>T1107</id>
+        </mitre>
+        <group>netscaler-cmd,gdpr_IV_35.7.d,</group>
+    </rule>

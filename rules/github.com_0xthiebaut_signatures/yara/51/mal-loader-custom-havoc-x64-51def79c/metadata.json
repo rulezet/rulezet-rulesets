@@ -1,0 +1,28 @@
+{
+  "uuid": "51def79c-122c-4b6b-b9f3-6c48854bcaf1",
+  "title": "mal_loader_custom_havoc_x64",
+  "format": "yara",
+  "author": "Maxime THIEBAUT (@0xThiebaut)",
+  "license": "NOASSERTION",
+  "license_verified": false,
+  "description": "Detects a suspicious hashing algorithm similar (but not equal) to Havoc C2's import hashing with customized salt",
+  "source": "https://github.com/0xThiebaut/Signatures",
+  "tags": [
+    "PAP:CLEAR",
+    "tlp:white",
+    "released",
+    "malware",
+    "loader",
+    "ta0005",
+    "t1027",
+    "t1027_007"
+  ],
+  "attack_techniques": [
+    "T1027",
+    "T1027.007"
+  ],
+  "cve": [],
+  "created_at": "2026-10-28",
+  "last_modified": "2026-10-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771701"
+}

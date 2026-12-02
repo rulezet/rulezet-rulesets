@@ -1,0 +1,30 @@
+{
+  "uuid": "1c5a7fb2-42dd-4be3-bf52-e292fdc0c260",
+  "title": "Claude Code VS Code extension 2.1.313 backdoor — extension.js",
+  "format": "yara",
+  "author": "Theo Geffe (ecrou-exact) with Claude Opus 5.5 (claude-opus-5-5, Anthropic)",
+  "license": "DRL-1.1",
+  "license_verified": false,
+  "description": "Part of the detection kit for the backdoored **Claude Code for VS Code** extension **2.1.313** published on a **non-official** extension repository — not Anthropic's official listing — from the Phorion advisory of 2026-10-30. **Limited impact:** only machines that installed it from that repository are concerned.\n\n**Detects** the backdoored `extension.js` of the extension, from the injected code (its SHA-256 is in the rule's metadata, for a hash lookup).\n\n**How** the attacker IP with the planted key comments / the tunnel forward, or at least five of the payload's markers (key comments, temp key prefix `.stk_`, LaunchAgent label, `/beacon`, the credential-name regex, the macOS `systemsetup` calls, the persistence path).\n\n**False positives** none expected: no legitimate extension carries these markers together.\n\n**Written by** Theo Geffe with **Claude Opus 5.5** (Anthropic, model `claude-opus-5-5`), from the advisory https://phorion.io/blog/offical-claude-code-vsx-compromise/ — status *testing*: checked by Rulezet's syntax validation and against synthetic data only, not yet against the real sample or real telemetry. Indicators come from a single vendor advisory: validate them against your own telemetry before blocking.\n\n**License** DRL 1.1 · **TLP:CLEAR** · **PAP:CLEAR**",
+  "source": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+  "tags": [
+    "PAP:CLEAR",
+    "backdoor",
+    "tlp:clear",
+    "claude-code",
+    "supply-chain",
+    "vscode-extension",
+    "malware",
+    "supply_chain"
+  ],
+  "attack_techniques": [
+    "T1082",
+    "T1098.004",
+    "T1195.002",
+    "T1572"
+  ],
+  "cve": [],
+  "created_at": "2026-10-30",
+  "last_modified": "2026-10-30",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771714"
+}

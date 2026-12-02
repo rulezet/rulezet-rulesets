@@ -1,0 +1,34 @@
+title: SSH authorized_keys written by an IDE extension host
+id: cc45f721-be94-4cdf-bce4-40327c030933
+status: test
+description: 'an editor''s extension host (VS Code, Cursor, Windsurf…) writing ~/.ssh/authorized_keys — what the backdoored Claude Code for VS Code 2.1.313 does with fs.appendFileSync, with no shell command to catch. Written by Theo Geffe with Claude Opus 5.5 (claude-opus-5-5), status testing.'
+references:
+    - https://phorion.io/blog/offical-claude-code-vsx-compromise/
+author: Theo Geffe with Claude Opus 5.5
+date: 2026-10-30
+modified: 2026-10-30
+license: DRL-1.1
+tags:
+    - attack.persistence
+    - attack.t1098.004
+    - detection.emerging-threats
+    - tlp.clear
+logsource:
+    category: file_event
+    product: macos
+detection:
+    selection_target:
+        TargetFilename|endswith: '/.ssh/authorized_keys'
+    selection_ide:
+        Image|contains:
+            - 'Code Helper'
+            - 'Cursor Helper'
+            - 'Windsurf Helper'
+            - 'Code - Insiders Helper'
+    condition: selection_target and selection_ide
+fields:
+    - TargetFilename
+    - Image
+falsepositives:
+    - An extension made to manage SSH keys
+level: high

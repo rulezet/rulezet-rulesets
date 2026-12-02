@@ -1,0 +1,25 @@
+{
+  "uuid": "cd71ceba-58ca-450b-80ee-8899a7564f9d",
+  "title": "capa_encrypt_data_using_DES",
+  "format": "yara",
+  "author": "@_re_fox",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "encrypt data using DES (converted from capa rule)",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1027",
+    "e1027_m05",
+    "c0027_004"
+  ],
+  "attack_techniques": [
+    "T1027"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/772003"
+}

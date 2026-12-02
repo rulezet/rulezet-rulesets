@@ -1,0 +1,6 @@
+<rule id="80120" level="2">
+        <if_sid>80100</if_sid>
+        <match>EVENT STOPSYS</match>
+        <description>Netscaler: Stopped</description>
+        <group>netscaler-event,</group>
+    </rule>

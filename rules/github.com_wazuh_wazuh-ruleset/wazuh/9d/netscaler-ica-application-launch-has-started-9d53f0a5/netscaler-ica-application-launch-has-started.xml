@@ -1,0 +1,6 @@
+<rule id="80109" level="2">
+        <if_sid>80100</if_sid>
+        <match>SSLVPN ICASTART</match>
+        <description>Netscaler: ICA application launch has started</description>
+        <group>netscaler-sslvpn,</group>
+    </rule>

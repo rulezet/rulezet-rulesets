@@ -1,0 +1,28 @@
+{
+  "uuid": "6c0c8842-a5ac-4266-9c18-55f1314145b6",
+  "title": "mal_loader_havoc_x64",
+  "format": "yara",
+  "author": "Maxime THIEBAUT (@0xThiebaut)",
+  "license": "NOASSERTION",
+  "license_verified": false,
+  "description": "Detects Havoc C2's import hashing algorithm",
+  "source": "https://github.com/0xThiebaut/Signatures",
+  "tags": [
+    "PAP:CLEAR",
+    "released",
+    "malware",
+    "loader",
+    "ta0005",
+    "t1027",
+    "t1027_007",
+    "tlp:white"
+  ],
+  "attack_techniques": [
+    "T1027",
+    "T1027.007"
+  ],
+  "cve": [],
+  "created_at": "2026-10-28",
+  "last_modified": "2026-10-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771699"
+}

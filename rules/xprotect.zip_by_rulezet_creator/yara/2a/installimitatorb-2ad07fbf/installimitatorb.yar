@@ -1,0 +1,10 @@
+rule InstallImitatorB
+{
+    
+    meta:
+        description = "OSX.InstallImitator.B"
+    strings:
+        $a = {4989C64C89FF41FFD44889DF41FFD4488B7DC041FFD4488B7DA841FFD4488B5DB84889DF41FFD4488B7DB041FFD44889DF41FFD44C89F74883C4385B415C415D415E415F5D}
+    condition:
+        Macho and $a
+}

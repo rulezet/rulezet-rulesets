@@ -1,0 +1,6 @@
+<rule id="80133" level="2">
+        <if_sid>80100</if_sid>
+        <match>TRANSFORM REQ_PARSE_ERROR|TRANSFORM PCRE_ERROR|TRANSFORM REQ_WRITE_ERROR</match>
+        <description>Netscaler: URL Transformation error</description>
+        <group>netscaler-transform,gdpr_IV_35.7.d,</group>
+    </rule>

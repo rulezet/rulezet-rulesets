@@ -1,0 +1,27 @@
+{
+  "uuid": "2987d04d-21b9-4aea-91d1-b67d533ce3cf",
+  "title": "capa_capture_screenshot_in_Go",
+  "format": "yara",
+  "author": "Rulezet",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "Detects screenshot capability via WinAPI for Go files.",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "collection",
+    "screenshot",
+    "file",
+    "t1113",
+    "e1113_m01"
+  ],
+  "attack_techniques": [
+    "T1113"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/772035"
+}

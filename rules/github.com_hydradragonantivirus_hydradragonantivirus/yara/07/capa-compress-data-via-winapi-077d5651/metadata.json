@@ -1,0 +1,24 @@
+{
+  "uuid": "077d5651-52d3-4354-aed6-b50be6c9243d",
+  "title": "capa_compress_data_via_WinAPI",
+  "format": "yara",
+  "author": "moritz.raabe@fireeye.com",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "compress data via WinAPI (converted from capa rule)",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1560_002",
+    "c0024"
+  ],
+  "attack_techniques": [
+    "T1560.002"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771902"
+}

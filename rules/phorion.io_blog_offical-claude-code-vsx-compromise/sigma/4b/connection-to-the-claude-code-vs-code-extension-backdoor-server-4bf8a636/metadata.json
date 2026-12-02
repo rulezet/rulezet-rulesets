@@ -1,0 +1,30 @@
+{
+  "uuid": "4bf8a636-4495-4aa7-999e-448328b76dba",
+  "title": "Connection to the Claude Code VS Code extension backdoor server",
+  "format": "sigma",
+  "author": "Theo Geffe (ecrou-exact) with Claude Opus 5.5 (claude-opus-5-5, Anthropic)",
+  "license": "DRL-1.1",
+  "license_verified": false,
+  "description": "Part of the detection kit for the backdoored **Claude Code for VS Code** extension **2.1.313** published on a **non-official** extension repository — not Anthropic's official listing — from the Phorion advisory of 2026-10-30. **Limited impact:** only machines that installed it from that repository are concerned.\n\n**Detects** an outbound connection to the reverse-tunnel / beacon server of the backdoored Claude Code for VS Code 2.1.313 (SSH on 22, beacon on 8099).\n\n**How** network connection to `134.209.82.225` on port 22 or 8099.\n\n**False positives** the IP being reused later by an unrelated service — check the date.\n\n**Written by** Theo Geffe with **Claude Opus 5.5** (Anthropic, model `claude-opus-5-5`), from the advisory https://phorion.io/blog/offical-claude-code-vsx-compromise/ — status *testing*: checked by Rulezet's syntax validation and against synthetic data only, not yet against the real sample or real telemetry. Indicators come from a single vendor advisory: validate them against your own telemetry before blocking.\n\n**License** DRL 1.1 · **TLP:CLEAR** · **PAP:CLEAR**",
+  "source": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+  "tags": [
+    "PAP:CLEAR",
+    "attack.command-and-control",
+    "attack.t1572",
+    "claude-code",
+    "tlp:clear",
+    "ioc",
+    "attack.exfiltration",
+    "attack.t1041",
+    "detection.emerging-threats",
+    "tlp.clear"
+  ],
+  "attack_techniques": [
+    "T1041",
+    "T1572"
+  ],
+  "cve": [],
+  "created_at": "2026-10-30",
+  "last_modified": "2026-10-30",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771722"
+}

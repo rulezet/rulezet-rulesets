@@ -1,0 +1,29 @@
+{
+  "uuid": "e03578e7-2315-493d-818d-461738530d8e",
+  "title": "SSH authorized_keys written by an IDE extension host",
+  "format": "sigma",
+  "author": "Theo Geffe (ecrou-exact) with Claude Opus 5.5 (claude-opus-5-5, Anthropic)",
+  "license": "DRL-1.1",
+  "license_verified": false,
+  "description": "Part of the detection kit for the backdoored **Claude Code for VS Code** extension **2.1.313** published on a **non-official** extension repository — not Anthropic's official listing — from the Phorion advisory of 2026-10-30. **Limited impact:** only machines that installed it from that repository are concerned.\n\n**Detects** an editor's extension host (VS Code, Cursor, Windsurf…) writing ~/.ssh/authorized_keys — what the backdoored Claude Code for VS Code 2.1.313 does with fs.appendFileSync, with no shell command to catch.\n\n**How** file write on `~/.ssh/authorized_keys` by a process whose image is an IDE helper (`Code Helper`, `Cursor Helper`, `Windsurf Helper`…).\n\n**False positives** an extension made to manage SSH keys (rare).\n\n**Written by** Theo Geffe with **Claude Opus 5.5** (Anthropic, model `claude-opus-5-5`), from the advisory https://phorion.io/blog/offical-claude-code-vsx-compromise/ — status *testing*: checked by Rulezet's syntax validation and against synthetic data only, not yet against the real sample or real telemetry. Indicators come from a single vendor advisory: validate them against your own telemetry before blocking.\n\n**License** DRL 1.1 · **TLP:CLEAR** · **PAP:CLEAR**",
+  "source": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+  "tags": [
+    "PAP:CLEAR",
+    "attack.persistence",
+    "claude-code",
+    "tlp:clear",
+    "vscode-extension",
+    "attack.t1098.004",
+    "ssh-keys",
+    "detection.emerging-threats",
+    "tlp.clear"
+  ],
+  "attack_techniques": [
+    "T1098.004",
+    "T1195.002"
+  ],
+  "cve": [],
+  "created_at": "2026-10-30",
+  "last_modified": "2026-10-30",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771719"
+}

@@ -1,0 +1,7 @@
+<rule id="80104" level="4">
+        <if_sid>80100</if_sid>
+        <match>UI CMD_EXECUTED|API CMD_EXECUTED</match>
+        <status>Error</status>
+        <description>Netscaler: UI/API command executed failed</description>
+        <group>netscaler-cmd,gpg13_3.5,gdpr_IV_35.7.d,</group>
+    </rule>

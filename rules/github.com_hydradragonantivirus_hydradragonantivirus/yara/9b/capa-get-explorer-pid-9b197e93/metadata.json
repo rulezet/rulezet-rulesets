@@ -1,0 +1,23 @@
+{
+  "uuid": "9b197e93-49cc-48ce-876a-442bff7f1fc2",
+  "title": "capa_get_Explorer_PID",
+  "format": "yara",
+  "author": "michael.hunhoff@fireeye.com",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "get Explorer PID (converted from capa rule)",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1057"
+  ],
+  "attack_techniques": [
+    "T1057"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771884"
+}

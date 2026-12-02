@@ -1,0 +1,25 @@
+{
+  "uuid": "0c9bce5e-f793-4a11-b4cd-6b40876286bf",
+  "title": "Electron Application Search-Order Hijack",
+  "format": "sigma",
+  "author": "Maxime Thiebaut (0xThiebaut)",
+  "license": "NOASSERTION",
+  "license_verified": false,
+  "description": "Detects the creation of an Electron hijack abusing the application search-order for persistence, execution and defense evasion.",
+  "source": "https://github.com/0xThiebaut/Signatures",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "attack.persistence",
+    "attack.execution",
+    "attack.defense_evasion",
+    "attack.t1574"
+  ],
+  "attack_techniques": [
+    "T1574"
+  ],
+  "cve": [],
+  "created_at": "2026-10-28",
+  "last_modified": "2026-10-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771700"
+}

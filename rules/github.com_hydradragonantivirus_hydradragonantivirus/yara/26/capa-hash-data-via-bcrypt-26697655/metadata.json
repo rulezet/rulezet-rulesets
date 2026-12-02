@@ -1,0 +1,24 @@
+{
+  "uuid": "26697655-0453-4a76-9d96-bf1cbe40274a",
+  "title": "capa_hash_data_via_BCrypt",
+  "format": "yara",
+  "author": "michael.hunhoff@fireeye.com",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "hash data via BCrypt (converted from capa rule)",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1027",
+    "c0029"
+  ],
+  "attack_techniques": [
+    "T1027"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771935"
+}

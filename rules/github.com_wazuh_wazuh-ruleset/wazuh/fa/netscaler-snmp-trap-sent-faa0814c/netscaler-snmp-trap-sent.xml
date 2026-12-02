@@ -1,0 +1,6 @@
+<rule id="80130" level="2">
+        <if_sid>80100</if_sid>
+        <match>SNMP TRAP_SENT</match>
+        <description>Netscaler: SNMP Trap Sent</description>
+        <group>netscaler-snmp,</group>
+    </rule>

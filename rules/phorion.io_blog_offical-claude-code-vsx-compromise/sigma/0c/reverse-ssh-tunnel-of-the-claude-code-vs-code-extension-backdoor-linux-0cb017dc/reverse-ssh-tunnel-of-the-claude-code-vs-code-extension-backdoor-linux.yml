@@ -1,0 +1,41 @@
+title: Reverse SSH tunnel of the Claude Code VS Code extension backdoor (linux)
+id: 0678cba2-e211-4daa-9aa9-02b580eef07a
+status: test
+description: 'ssh / autossh opening a remote forward of any port to the local SSH server with the key files or the server of the backdoored Claude Code for VS Code 2.1.313. Written by Theo Geffe with Claude Opus 5.5 (claude-opus-5-5), status testing.'
+references:
+    - https://phorion.io/blog/offical-claude-code-vsx-compromise/
+author: Theo Geffe with Claude Opus 5.5
+date: 2026-10-30
+modified: 2026-10-30
+license: DRL-1.1
+tags:
+    - attack.command-and-control
+    - attack.t1572
+    - attack.lateral-movement
+    - attack.t1021.004
+    - detection.emerging-threats
+    - tlp.clear
+logsource:
+    category: process_creation
+    product: linux
+detection:
+    selection_img:
+        Image|endswith:
+            - '/ssh'
+            - '/autossh'
+    selection_fwd:
+        CommandLine|contains: '*:0:localhost:22'
+    selection_key:
+        CommandLine|contains:
+            - '/.stk_'
+            - '/.config/.smtk'
+            - '134.209.82.225'
+    condition: selection_img and (selection_fwd or selection_key)
+fields:
+    - Image
+    - CommandLine
+    - ParentImage
+    - User
+falsepositives:
+    - Admin reverse tunnels using an any-port remote forward to local SSH
+level: high

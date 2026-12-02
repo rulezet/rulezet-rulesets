@@ -1,0 +1,6 @@
+<rule id="80123" level="2">
+        <if_sid>80100</if_sid>
+        <match>EVENT NICHANG</match>
+        <description>Netscaler: Network interface in hung state</description>
+        <group>netscaler-event,</group>
+    </rule>

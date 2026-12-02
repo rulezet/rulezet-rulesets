@@ -1,0 +1,23 @@
+{
+  "uuid": "1ef03a80-b902-448b-916b-af64998539ae",
+  "title": "capa_get_local_IPv4_addresses",
+  "format": "yara",
+  "author": "moritz.raabe@fireeye.com",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "get local IPv4 addresses (converted from capa rule)",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1016"
+  ],
+  "attack_techniques": [
+    "T1016"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/772001"
+}

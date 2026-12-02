@@ -1,0 +1,23 @@
+{
+  "uuid": "4e825aca-4bd7-4526-b5be-b1cece7e5005",
+  "title": "capa_reference_screen_saver_executable",
+  "format": "yara",
+  "author": "michael.hunhoff@fireeye.com",
+  "license": "Apache-2.0 License",
+  "license_verified": true,
+  "description": "SCRNSAVE.EXE registry value specifies the name of the screen saver executable file",
+  "source": "https://github.com/HydraDragonAntivirus/HydraDragonAntivirus",
+  "tags": [
+    "tlp:clear",
+    "PAP:CLEAR",
+    "capa",
+    "t1546_002"
+  ],
+  "attack_techniques": [
+    "T1546.002"
+  ],
+  "cve": [],
+  "created_at": "2026-11-01",
+  "last_modified": "2026-11-01",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771922"
+}

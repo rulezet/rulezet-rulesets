@@ -1,0 +1,15 @@
+rule XProtect_MACOS_e3548bb {
+  meta:
+    description = "MACOS.e3548bb"
+
+  strings:
+    $a1 = "_IOServiceMatching"
+    $a2 = "_IOServiceGetMatchingService"
+    $a3 = "_IORegistryEntryCreateCFProperty"
+
+    $a4 = { 48 89 ?? ?? 48 89 ?? 4C 89 ?? 48 8D ?? ?? ?? 00 00 41 FF ?? 48 89 ?? E8 37 ?? 00 00 48 89 ?? ?? 48 89 ?? ?? }
+    $a5 = { 44 89 7C ?? ?? C1 E3 ?? C1 E5 ?? 0F B7 ?? 09 D9 41 0F B6 ?? 09 ?? 89 54 ?? ?? 48 8D 74 ?? ?? BF ?? 00 00 00 FF ?? }
+
+  condition:
+    filesize < 500KB and BINARYALERT_Macho_PRIVATE and all of them
+}

@@ -1,0 +1,6 @@
+<rule id="80122" level="2">
+        <if_sid>80100</if_sid>
+        <match>EVENT NICSTOP</match>
+        <description>Netscaler: Network interface stopped</description>
+        <group>netscaler-event,</group>
+    </rule>

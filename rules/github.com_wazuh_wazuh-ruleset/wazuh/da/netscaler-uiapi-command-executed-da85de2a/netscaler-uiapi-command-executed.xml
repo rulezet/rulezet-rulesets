@@ -1,0 +1,7 @@
+<rule id="80103" level="2">
+        <if_sid>80100</if_sid>
+        <match>UI CMD_EXECUTED|API CMD_EXECUTED</match>
+        <status>Success</status>
+        <description>Netscaler: UI/API command executed</description>
+        <group>netscaler-cmd,</group>
+    </rule>

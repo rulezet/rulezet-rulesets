@@ -1,0 +1,31 @@
+{
+  "uuid": "d3295580-067b-4bf4-b66d-9327a14db3c6",
+  "title": "Claude Code VS Code extension backdoor — Defender XDR hunting queries (KQL)",
+  "format": "kql",
+  "author": "Kevin Beaumont (GossiTheDog)",
+  "license": "GPL-3.0",
+  "license_verified": true,
+  "description": "Microsoft Defender XDR **Advanced Hunting** queries (KQL) for the backdoored **Claude Code for VS Code** extension **2.1.313**, published on a **non-official** extension repository (limited impact) — part of this detection kit.\n\n**Seven queries**, each with its fidelity: the server IP `134.209.82.225` (high); the extension in process command lines (low); extension files under `.cursor` / `.vscode` (low); the exact malicious version 2.1.313 in files, processes and registry (high); VS Code / Cursor spawning `ssh` / `autossh` (medium); the recon commands — `git config --global user.email`, `ifconfig.me`, `api.ipify.org` (medium); and an all-in-one union of the IP, the persistence files (`.smt`, `.smtk`, `sysmon.cmd`, `smt.cmd`, `com.apple.sysmond.plist`, `.stk_*`) and the payload's strings.\n\n**How to use** paste one query at a time in Defender XDR › Hunting › Advanced hunting (tables DeviceNetworkEvents, DeviceProcessEvents, DeviceFileEvents, DeviceRegistryEvents).\n\n**False positives** the low-fidelity queries list every machine with the extension (any version) — a triage list, not alerts.\n\n**Author** Kevin Beaumont (GossiTheDog) — https://github.com/GossiTheDog/ThreatHunting/blob/master/AdvancedHuntingQueries/AnthropicSupplyChainAttack.kql — kept exactly as published.\n\n**License** GPL-3.0 (from its repository) · **TLP:CLEAR** · **PAP:CLEAR**",
+  "source": "https://github.com/GossiTheDog/ThreatHunting/blob/master/AdvancedHuntingQueries/AnthropicSupplyChainAttack.kql",
+  "tags": [
+    "PAP:CLEAR",
+    "claude-code",
+    "supply-chain",
+    "tlp:clear",
+    "vscode-extension",
+    "microsoft-defender",
+    "threat-hunting"
+  ],
+  "attack_techniques": [
+    "T1016",
+    "T1053.005",
+    "T1082",
+    "T1195.002",
+    "T1543.001",
+    "T1572"
+  ],
+  "cve": [],
+  "created_at": "2026-10-30",
+  "last_modified": "2026-10-30",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771725"
+}

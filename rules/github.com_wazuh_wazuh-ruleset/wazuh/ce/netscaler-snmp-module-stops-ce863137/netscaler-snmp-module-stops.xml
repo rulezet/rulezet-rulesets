@@ -1,0 +1,6 @@
+<rule id="80118" level="2">
+        <if_sid>80100</if_sid>
+        <match>EVENT ALERTENDED</match>
+        <description>Netscaler: SNMP module stops</description>
+        <group>netscaler-event,</group>
+    </rule>

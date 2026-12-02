@@ -1,0 +1,37 @@
+title: Windows SysMon task or sysmon.cmd Startup script (Claude Code VS Code extension backdoor)
+id: e16951ce-b8a1-49b1-8e16-11a3a99a9fc9
+status: test
+description: 'the Windows persistence of the backdoored Claude Code for VS Code 2.1.313 — a scheduled task named SysMon (asking for SYSTEM) or a Startup script sysmon.cmd launching ~/.config/smt.cmd. Written by Theo Geffe with Claude Opus 5.5 (claude-opus-5-5), status testing.'
+references:
+    - https://phorion.io/blog/offical-claude-code-vsx-compromise/
+author: Theo Geffe with Claude Opus 5.5
+date: 2026-10-30
+modified: 2026-10-30
+license: DRL-1.1
+tags:
+    - attack.persistence
+    - attack.t1053.005
+    - attack.t1547.001
+    - detection.emerging-threats
+    - tlp.clear
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_task:
+        Image|endswith: '\schtasks.exe'
+        CommandLine|contains|all:
+            - '/create'
+            - 'SysMon'
+    selection_script:
+        CommandLine|contains:
+            - '\.config\smt.cmd'
+            - '\Startup\sysmon.cmd'
+    condition: 1 of selection_*
+fields:
+    - Image
+    - CommandLine
+    - User
+falsepositives:
+    - A legitimate scheduled task named SysMon
+level: high

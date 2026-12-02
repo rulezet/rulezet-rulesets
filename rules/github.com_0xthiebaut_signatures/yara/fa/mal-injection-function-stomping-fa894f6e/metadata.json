@@ -1,0 +1,26 @@
+{
+  "uuid": "fa894f6e-10d2-42ec-87e6-94af5c5520ab",
+  "title": "mal_injection_function_stomping",
+  "format": "yara",
+  "author": "Maxime THIEBAUT (@0xThiebaut)",
+  "license": "NOASSERTION",
+  "license_verified": false,
+  "description": "Detects suspicious strings related to the FunctionStomping PoC by Ido Veltzman",
+  "source": "https://github.com/0xThiebaut/Signatures",
+  "tags": [
+    "PAP:CLEAR",
+    "released",
+    "malware",
+    "loader",
+    "ta0005",
+    "t1055",
+    "tlp:white"
+  ],
+  "attack_techniques": [
+    "T1055"
+  ],
+  "cve": [],
+  "created_at": "2026-10-28",
+  "last_modified": "2026-10-28",
+  "rulezet_url": "https://rulezet.org/rule/detail_rule/771702"
+}
